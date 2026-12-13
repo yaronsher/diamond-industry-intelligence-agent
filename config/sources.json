@@ -1,0 +1,16 @@
+[
+  {"id": "rapaport", "name": "Rapaport", "query": "site:rapaport.com when:3d", "trade_publisher": true, "domains": ["rapaport.com"]},
+  {"id": "jck", "name": "JCK", "query": "site:jckonline.com when:3d", "trade_publisher": true, "domains": ["jckonline.com"]},
+  {"id": "national_jeweler", "name": "National Jeweler", "query": "site:nationaljeweler.com when:3d", "trade_publisher": true, "domains": ["nationaljeweler.com"]},
+  {"id": "idex", "name": "IDEX Online", "query": "site:idexonline.com when:3d", "trade_publisher": true, "domains": ["idexonline.com"]},
+  {"id": "jewellery_outlook", "name": "Jewellery Outlook", "query": "site:jewelleryoutlook.com when:3d", "trade_publisher": true, "domains": ["jewelleryoutlook.com"]},
+  {"id": "usa", "name": "Diamond industry USA", "query": "diamond jewelry retail United States when:3d", "market": "USA"},
+  {"id": "belgium", "name": "Diamond industry Belgium", "query": "diamond Antwerp when:3d", "market": "Belgium"},
+  {"id": "india", "name": "Diamond industry India", "query": "diamond exports India when:3d", "market": "India"},
+  {"id": "dubai", "name": "Diamond industry Dubai/UAE", "query": "diamond Dubai when:3d", "market": "Dubai/UAE"},
+  {"id": "israel", "name": "Diamond industry Israel", "query": "diamond Israel when:3d", "market": "Israel"},
+  {"id": "prices", "name": "Diamond prices and trading", "query": "polished diamond prices trading when:3d"},
+  {"id": "supply", "name": "Diamond supply and mining", "query": "rough diamond producer mining sales when:3d"},
+  {"id": "demand", "name": "Diamond demand and retail", "query": "diamond demand lab-grown natural retail when:3d"},
+  {"id": "policy", "name": "Diamond trade policy", "query": "diamond tariff OR sanctions OR \"Kimberley Process\" when:3d"}
+]
