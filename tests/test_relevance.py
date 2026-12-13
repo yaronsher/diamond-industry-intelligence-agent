@@ -62,6 +62,9 @@ GENERAL_DROP = [
     "Jeff Koons Balloon Dog sells for record price",
     "New quantum diamond sensor developed in Israel",
     "Celebrity wears 190 carats at gala",
+    "Gold and silver rate today (December 10, 2026): Check 24k, 22k, 20k and 18k gold jewellery prices from IBJA, Malabar Gold & Diamonds, Joyalukkas, Kalyan Jewellers and Tanishq",
+    "Illegal diamond mining movie set to premiere - Newsday",
+    "Still Time for Custom: Overnight Mountings Offers Seven Business Day Fine Jewelry Production",
 ]
 
 
