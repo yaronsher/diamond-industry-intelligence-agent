@@ -43,6 +43,9 @@ EXCLUDE = (
     "diamond platnumz", "neil diamond", "diamond semiconductor", "quantum diamond",
     "diamond material", "industrial diamond", "balloon dog", "jeff koons",
     "diamonds shine brighter", "gold and silver prices",
+    # daily gold-rate notices, films and advertorials
+    "gold rate", "silver rate", "gold price today", "movie", "film", "premiere",
+    "still time for",
 )
 EXCLUDE_START = ("how ", "why ", "what ", "the secret", "the power of", "the opportunity")
 
