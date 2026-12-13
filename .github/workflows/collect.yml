@@ -1,0 +1,45 @@
+name: Diamond news - free briefing (Sun-Thu)
+
+on:
+  schedule:
+    - cron: '17 4 * * 0-4'
+      timezone: 'Asia/Jerusalem'
+  workflow_dispatch:
+    inputs:
+      hours:
+        description: 'Optional lookback in hours (default: 72 on Sunday, 24 otherwise)'
+        required: false
+        default: ''
+
+permissions:
+  contents: write
+
+concurrency:
+  group: diamond-news-collect
+  cancel-in-progress: false
+
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v5
+
+      - name: Check the filter still behaves
+        run: python3 -m unittest discover -s tests -q
+
+      - name: Collect news
+        run: python3 -m src.collect ${{ inputs.hours && format('--hours {0}', inputs.hours) || '' }}
+
+      - name: Save today's files to the repository
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A data
+          if git diff --cached --quiet; then
+            echo "No changes to save."
+            exit 0
+          fi
+          git commit -m "News collection $(TZ=Asia/Jerusalem date +%Y-%m-%d)"
+          git pull --rebase --quiet
+          git push
