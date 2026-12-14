@@ -1,0 +1,183 @@
+[
+  {
+    "source": "rapaport",
+    "status": "ok",
+    "provider": "google_news",
+    "feed_items": 6,
+    "in_window": 6,
+    "kept": 2,
+    "rejected_headlines": [
+      "Ruby and Diamond Rings Share Top Spot at Sotheby’s",
+      "Mining Archives",
+      "Podcasts Archives",
+      "Video Podcast: Finance and the Diamond Industry"
+    ]
+  },
+  {
+    "source": "jck",
+    "status": "ok",
+    "provider": "google_news",
+    "feed_items": 4,
+    "in_window": 0,
+    "kept": 0,
+    "rejected_headlines": []
+  },
+  {
+    "source": "national_jeweler",
+    "status": "ok",
+    "provider": "google_news",
+    "feed_items": 0,
+    "in_window": 0,
+    "kept": 0,
+    "rejected_headlines": []
+  },
+  {
+    "source": "idex",
+    "status": "ok",
+    "provider": "google_news",
+    "feed_items": 3,
+    "in_window": 2,
+    "kept": 2,
+    "rejected_headlines": []
+  },
+  {
+    "source": "jewellery_outlook",
+    "status": "ok",
+    "provider": "google_news",
+    "feed_items": 5,
+    "in_window": 0,
+    "kept": 0,
+    "rejected_headlines": []
+  },
+  {
+    "source": "usa",
+    "status": "ok",
+    "provider": "google_news",
+    "feed_items": 34,
+    "in_window": 9,
+    "kept": 2,
+    "rejected_headlines": [
+      "The Jewelry Wire Sunday list of links (week of Dec. 13)",
+      "Gem after-the-rough: Luisa Graff retirement may look like anything but",
+      "Gem of a deal! India eyes $2-billion jewellery exports to Canada as trade pact scraps duties",
+      "In 1915, a Kansas City man opened a single jewelry store; 79 years later, his grandson spotted Warren Buffett on a New York street and pitched him a $282 million business",
+      "Sailor Moon Brings Back Usagi's Iconic Engagement Ring With New $15 Release",
+      "Jewelry Store Owner Says A Woman Got Two Different Older Men To Each Leave A Deposit On The Same $40,000 Diamond Necklace, Then Told The Staff Don’t Ask Questions",
+      "Gems exports to Canada may touch $2-bn in 3 years"
+    ]
+  },
+  {
+    "source": "belgium",
+    "status": "ok",
+    "provider": "google_news",
+    "feed_items": 7,
+    "in_window": 2,
+    "kept": 0,
+    "rejected_headlines": [
+      "Antwerp Travel Guide: Plan the Perfect City Break"
+    ]
+  },
+  {
+    "source": "india",
+    "status": "ok",
+    "provider": "google_news",
+    "feed_items": 42,
+    "in_window": 19,
+    "kept": 2,
+    "rejected_headlines": [
+      "Indian Jewellery Exporters Set $2 Billion Canada Goal After Duty Free Trade Deal",
+      "India eyes $2 billion in jewellery exports to Canada within three years",
+      "Gujarat Government Plans Lab Grown Incentives",
+      "Titan Company In Focus With Zero-Duty Access To Canada's $21.67 Billion Jewellery Market",
+      "India-Canada trade deal: Textiles, jewellery, pharma and auto components to get zero-duty access",
+      "Gem of a deal! India eyes $2-billion jewellery exports to Canada as trade pact scraps duties",
+      "Why The India Canada Trade Pact Moved At Breakneck Speed",
+      "India-Canada Trade Deal: How Can New Trade Opportunities Benefit Retail Investors",
+      "India-Canada CEPA: Exporters eye gains in textiles, leather, footwear, jewellery",
+      "India-Canada trade talks: Tariff benefits, agri concessions, and uncertainties",
+      "GJEPC Says India–Canada Pact to Boost Gems & Jewellery Expo…",
+      "Duty-Free Access To Canada To Boost India’s Gem, Jewellery Exports: Industry Body",
+      "India-Canada CEPA Talks Conclude; Both Countries Target CAD 70 Billion Trade by 2030",
+      "India-Canada trade deal: Potash, crude oil, maple syrup to get zero-duty access; dairy, poultry excluded",
+      "India–Canada Trade Pact: Which Indian Exports Stand To Gain Most?",
+      "India-Canada trade deal: Potash, crude oil, maple syrup to get zero-duty access; dairy, poultry excluded"
+    ]
+  },
+  {
+    "source": "dubai",
+    "status": "ok",
+    "provider": "google_news",
+    "feed_items": 10,
+    "in_window": 2,
+    "kept": 0,
+    "rejected_headlines": [
+      "Sky Gold & Diamonds completes subsidiary investments, adds Dubai unit",
+      "Al Muqtadir jewellery fraud: Global manager arrested at Bengaluru airport"
+    ]
+  },
+  {
+    "source": "israel",
+    "status": "ok",
+    "provider": "google_news",
+    "feed_items": 17,
+    "in_window": 3,
+    "kept": 0,
+    "rejected_headlines": [
+      "Israeli architect Avner Yashar, designer of Tel Aviv skyline, dies at 70",
+      "No final Saudi nuclear power deal until Riyadh recognizes Israel, US says",
+      "Dabrow and Stein Establish Alan Dabrow Memorial Scholarship Fund for Aspiring Chefs in Northern Israel"
+    ]
+  },
+  {
+    "source": "prices",
+    "status": "ok",
+    "provider": "google_news",
+    "feed_items": 4,
+    "in_window": 0,
+    "kept": 0,
+    "rejected_headlines": []
+  },
+  {
+    "source": "supply",
+    "status": "ok",
+    "provider": "google_news",
+    "feed_items": 4,
+    "in_window": 1,
+    "kept": 0,
+    "rejected_headlines": [
+      "Gem of a deal! India eyes $2-billion jewellery exports to Canada as trade pact scraps duties"
+    ]
+  },
+  {
+    "source": "demand",
+    "status": "ok",
+    "provider": "google_news",
+    "feed_items": 6,
+    "in_window": 1,
+    "kept": 0,
+    "rejected_headlines": []
+  },
+  {
+    "source": "policy",
+    "status": "ok",
+    "provider": "google_news",
+    "feed_items": 23,
+    "in_window": 14,
+    "kept": 0,
+    "rejected_headlines": [
+      "The Jewelry Wire Sunday list of links (week of Dec. 13)",
+      "India-Canada trade deal: Textiles, auto components likely to gain most from tariff cuts, says GTRI",
+      "Titan Company In Focus With Zero-Duty Access To Canada's $21.67 Billion Jewellery Market",
+      "India-Canada trade talks: Tariff benefits, agri concessions, and uncertainties",
+      "India-Canada trade deal: Textiles, jewellery, pharma and auto components to get zero-duty access",
+      "India-Canada CEPA to Eliminate Tariffs on 97.77% of Canadian Tariff Lines, Boost Bilateral Trade",
+      "India eyes $2 billion in jewellery exports to Canada within three years",
+      "India-Canada Trade Deal: How Can New Trade Opportunities Benefit Retail Investors",
+      "India needs quality-focused manufacturing push to tap Canada market beyond FTA tariff cuts: GTRI",
+      "India-Canada CEPA to open market access across 111 services sectors, pact signing planned for 2027",
+      "Canada trade pact marks another step in India’s expanding global economic engagement",
+      "Apparel, auto components to gain most from India-Canada FTA tariff cuts: GTRI",
+      "India-Canada trade deal: Potash, crude oil, maple syrup to get zero-duty access; dairy, poultry excluded"
+    ]
+  }
+]

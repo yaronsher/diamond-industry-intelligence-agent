@@ -3,48 +3,33 @@
     "source": "rapaport",
     "status": "ok",
     "provider": "google_news",
-    "feed_items": 3,
-    "in_window": 2,
-    "kept": 0,
+    "feed_items": 6,
+    "in_window": 6,
+    "kept": 2,
     "rejected_headlines": [
-      "10ct. Sapphire to Headline Christie’s Sale",
-      "Market Comment: December 10, 2026"
+      "Ruby and Diamond Rings Share Top Spot at Sotheby’s",
+      "Mining Archives",
+      "Podcasts Archives",
+      "Video Podcast: Finance and the Diamond Industry"
     ]
   },
   {
     "source": "jck",
     "status": "ok",
     "provider": "google_news",
-    "feed_items": 6,
-    "in_window": 6,
+    "feed_items": 4,
+    "in_window": 0,
     "kept": 0,
-    "rejected_headlines": [
-      "6 Jewelry Trends That Defined 2026",
-      "The Aftermath of a Fake Psychic’s $90 Million Gem Heist",
-      "Brooklyn STEAM Center Student Wins Inaugural Rio Grande High School Award at NYCJW",
-      "JCK Take 3: Watches of Switzerland, Suna Bros., ASHI Diamonds",
-      "Pinterest Predicts 2027: A Jeweler’s Guide",
-      "Bijules Founder Starts Coworking Space for Young Designers"
-    ]
+    "rejected_headlines": []
   },
   {
     "source": "national_jeweler",
     "status": "ok",
     "provider": "google_news",
-    "feed_items": 13,
-    "in_window": 10,
-    "kept": 1,
-    "rejected_headlines": [
-      "NationalJeweler",
-      "Platinum Born Lives On With Suna Bros.",
-      "Pauline Karpidas’ Jewelry Auction Soars to $25M at Sotheby's",
-      "Lagos Guided by the North Star This Holiday Season",
-      "Watches of Switzerland’s First-Half Sales Up 15%",
-      "Second Man Wanted in Murder of Ohio Jeweler Arrested in NYC",
-      "Arkansas Jeweler Offers Reward for Info on Missing Customer Linda Beall",
-      "Oklahoma’s Huntington Fine Jewelers Fined, Ordered to Pay $414K in Back Wages",
-      "Gem-Set Infinity Gauntlet Sells for Less Than Expected at Auction"
-    ]
+    "feed_items": 0,
+    "in_window": 0,
+    "kept": 0,
+    "rejected_headlines": []
   },
   {
     "source": "idex",
@@ -52,184 +37,115 @@
     "provider": "google_news",
     "feed_items": 3,
     "in_window": 2,
-    "kept": 0,
-    "rejected_headlines": [
-      "DiaCap, Powered by IDEX Online, Helps Diamond Dealers Unlock Working Capital",
-      "Golden Canary: Down From $12.4m to $5.4m in Four Years"
-    ]
+    "kept": 2,
+    "rejected_headlines": []
   },
   {
     "source": "jewellery_outlook",
     "status": "ok",
     "provider": "google_news",
-    "feed_items": 7,
-    "in_window": 5,
+    "feed_items": 5,
+    "in_window": 0,
     "kept": 0,
-    "rejected_headlines": [
-      "INSTA LIVE - Introducing INHORGENTA 2027 .",
-      "TRADE FAIRS – Vicenzaoro January 2027 to present top brands in the ICON community and a revamped Design Room",
-      "INTERVIEW - The true value of beautiful jewellery begins with respect for people and planet - WJI 2030 .",
-      "RETAIL SPOTLIGHT – G. Collins & Sons opens “Townhouse” in Royal Tunbridge Wells featuring Rolex showroom",
-      "PRECIOUS METAL TESTING – Aimgold PRO introduces the Goldanalytix range of gold and silver testing devices to the UK trade"
-    ]
+    "rejected_headlines": []
   },
   {
     "source": "usa",
     "status": "ok",
     "provider": "google_news",
-    "feed_items": 31,
-    "in_window": 31,
+    "feed_items": 34,
+    "in_window": 9,
     "kept": 2,
     "rejected_headlines": [
-      "JCK Take 3: Watches of Switzerland, Suna Bros., ASHI Diamonds",
-      "Watches of Switzerland’s First-Half Sales Up 15%",
-      "A Desert Oasis: LGD Brand CARAXY Opens New Boutique in Shanghai",
-      "I'm a lifelong Harry Potter fan and this magical jewelry collection is all I want for Christmas",
-      "Three New York City jewelers charged in alleged $6.58 million customs duty evasion scheme",
-      "Gem Shop & Diamond Source celebrating 45 years in Rockton",
-      "The Cast of ‘Emily in Paris’ Brings the Glamour For Final Season Premiere",
-      "Fabrikant & Miller Celebrates 10 Years As The Most Trusted Jewelry Buyer in Palm Beach",
-      "Jewelry Grows 20% in H1 at Watches of Switzerland, Fueled by U.S. Women Buying for Themselves",
-      "Wrist Aficionado Opens 8,000-Square-Foot Flagship Boutique on Manhattan’s Madison Avenue",
-      "Platinum Born Lives On With Suna Bros.",
-      "Suitcases Stuffed With Gold At JFK Airport In $119.6M Jewelry Import Scheme: NJ Feds",
-      "Grown Brilliance Partners with Olivia Palermo to Unveil an Exclusive Holiday Edit at Its SoHo Flagship",
-      "Creating the Market",
-      "JewelZ Power List: Building Modern Diamond Narratives",
-      "Vicenzaoro January 2027: The Top Brands in Icon and the New Design Room",
-      "Oklahoma’s Huntington Fine Jewelers Fined, Ordered to Pay $414K in Back Wages",
-      "Second Man Wanted in Murder of Ohio Jeweler Arrested in NYC",
-      "Arkansas Jeweler Offers Reward for Info on Missing Customer Linda Beall",
-      "Boccadamo closes 2026 with revenue up 8.3% and 250,000 pieces of jewellery sold",
-      "PNGS Reva Diamond Jewellery cancels Dec 11 investor meet",
-      "Gold-Related Stocks Outperformed Nifty in Mixed Session",
-      "Sangita Jagani Launches STHAPATYA Collection Inspired by India's Temple Architecture",
-      "‘The Gilded Age’ Set to Sparkle With Tiffany & Co.",
-      "The Gilded Age & Tiffany Jewelry: Every Stunning Diamond Detail"
+      "The Jewelry Wire Sunday list of links (week of Dec. 13)",
+      "Gem after-the-rough: Luisa Graff retirement may look like anything but",
+      "Gem of a deal! India eyes $2-billion jewellery exports to Canada as trade pact scraps duties",
+      "In 1915, a Kansas City man opened a single jewelry store; 79 years later, his grandson spotted Warren Buffett on a New York street and pitched him a $282 million business",
+      "Sailor Moon Brings Back Usagi's Iconic Engagement Ring With New $15 Release",
+      "Jewelry Store Owner Says A Woman Got Two Different Older Men To Each Leave A Deposit On The Same $40,000 Diamond Necklace, Then Told The Staff Don’t Ask Questions",
+      "Gems exports to Canada may touch $2-bn in 3 years"
     ]
   },
   {
     "source": "belgium",
     "status": "ok",
     "provider": "google_news",
-    "feed_items": 5,
-    "in_window": 5,
+    "feed_items": 7,
+    "in_window": 2,
     "kept": 0,
     "rejected_headlines": [
-      "The 34 Best Christmas Markets in Europe, From Monaco to Montreux",
-      "Where to Stay in Antwerp: Best Neighborhoods for Visitors",
-      "Eurostar’s New Direct Route Takes You From London To This Stunning European City In Under Three Hours",
-      "Malawi’s James Woods takes football and gemstones to Europe",
-      "India-EU free trade is coming, it’s time to build trust"
+      "Antwerp Travel Guide: Plan the Perfect City Break"
     ]
   },
   {
     "source": "india",
     "status": "ok",
     "provider": "google_news",
-    "feed_items": 37,
-    "in_window": 37,
-    "kept": 6,
+    "feed_items": 42,
+    "in_window": 19,
+    "kept": 2,
     "rejected_headlines": [
+      "Indian Jewellery Exporters Set $2 Billion Canada Goal After Duty Free Trade Deal",
+      "India eyes $2 billion in jewellery exports to Canada within three years",
+      "Gujarat Government Plans Lab Grown Incentives",
+      "Titan Company In Focus With Zero-Duty Access To Canada's $21.67 Billion Jewellery Market",
       "India-Canada trade deal: Textiles, jewellery, pharma and auto components to get zero-duty access",
-      "The India-Canada trade deal: gains on tariffs, agri concessions, and some unknowns",
+      "Gem of a deal! India eyes $2-billion jewellery exports to Canada as trade pact scraps duties",
       "Why The India Canada Trade Pact Moved At Breakneck Speed",
-      "India-Canada CEPA: Textiles, gems, leather, pharma exporters to gain as Canada offers duty-free access on...",
-      "JewelZ Power List: Building Modern Diamond Narratives",
-      "India-Canada Trade Deal: What's in It for Both Nations",
-      "India-Canada trade pact: 5 key takeaways from the landmark deal | India News",
-      "A 24-carat diamond was sold for more than $14.6 million",
-      "India-Canada trade pact: Key benefits for India, Canada",
-      "Polished LGDs: US tariffs reset to 10%-16.4% in 2026",
-      "Anjali LabTech cut rough-diamond input costs 69% in FY26",
-      "Anjali Labtech IPO: ₹1,225 Crore Mainboard Issue Opens December 18, 2026",
-      "Anjali LabTech jewellery share reaches 18% in Fiscal 2026",
-      "Rajesh Exports (NSE:RAJESHEXPO) Complies With SEBI's Structured Digital Database Rules for FY27",
-      "Anjali LabTech FY26 volumes doubled as realisation halved",
-      "Anjali LabTech plans 1,800 MPCVD machines with ₹524.56 crore",
-      "Anjali LabTech Limited Gets Perpetual Robot Co-Ownership Rights",
-      "Anjali LabTech's 5,635 machines equal 36% global base in FY 2026",
-      "Historic India-Canada Trade Deal Aims At $50 Billion Target, Zero Tariffs",
-      "Anjali LabTech’s top customer contributed 31.90% of FY26 revenue",
-      "Anjali LabTech’s FY26 MPCVD sales went to one customer",
-      "Tanishq expands Diamond Expertise Centre to 250 cities, gets Sachin Tendulkar to endorse it",
-      "Anjali LabTech advances hit Rs 155.70 crore amid FY26 capex",
-      "Rajesh Exports SDD Compliance Certificate FY27 Filing",
-      "CNBCTV18 Analysis | Can zero-duty access help Indian jewellery brands crack Canada's $21.67 billion market"
+      "India-Canada Trade Deal: How Can New Trade Opportunities Benefit Retail Investors",
+      "India-Canada CEPA: Exporters eye gains in textiles, leather, footwear, jewellery",
+      "India-Canada trade talks: Tariff benefits, agri concessions, and uncertainties",
+      "GJEPC Says India–Canada Pact to Boost Gems & Jewellery Expo…",
+      "Duty-Free Access To Canada To Boost India’s Gem, Jewellery Exports: Industry Body",
+      "India-Canada CEPA Talks Conclude; Both Countries Target CAD 70 Billion Trade by 2030",
+      "India-Canada trade deal: Potash, crude oil, maple syrup to get zero-duty access; dairy, poultry excluded",
+      "India–Canada Trade Pact: Which Indian Exports Stand To Gain Most?",
+      "India-Canada trade deal: Potash, crude oil, maple syrup to get zero-duty access; dairy, poultry excluded"
     ]
   },
   {
     "source": "dubai",
     "status": "ok",
     "provider": "google_news",
-    "feed_items": 9,
-    "in_window": 9,
+    "feed_items": 10,
+    "in_window": 2,
     "kept": 0,
     "rejected_headlines": [
-      "Sandstorm (2013) by Bunni Nishimura - For Sale",
-      "123 Students Honored as Cuemath Parent Summit Comes to San Jose",
       "Sky Gold & Diamonds completes subsidiary investments, adds Dubai unit",
-      "Dubai Jewellery Group unveils massive DSF promotion offering 5kg of gold alongside in-store offers and deals",
-      "Sky Gold & Diamonds Approves AED 69.04 Million Subsidiary Investment",
-      "Tanishq Diamond Expertise Centre reaches 250+ stores as Sachin Tendulkar urges buyers to test diamonds",
-      "Beautique Fragrances Showcases New International Perfume Arrivals in Its Dubai Collection",
-      "Dubai gears up for the 32nd Dubai Shopping Festival as winter jewellery season commences",
-      "Dubai luxury boutique announces 12:12 anniversary sale with selected designer bags priced at AED 1,212"
+      "Al Muqtadir jewellery fraud: Global manager arrested at Bengaluru airport"
     ]
   },
   {
     "source": "israel",
     "status": "ok",
     "provider": "google_news",
-    "feed_items": 24,
-    "in_window": 24,
-    "kept": 1,
+    "feed_items": 17,
+    "in_window": 3,
+    "kept": 0,
     "rejected_headlines": [
-      "Netanyahu ousted as rival Gadi Eisenkot forms new Israeli government",
-      "Avner Yashar, the architect who shaped Israel’s skyline, dies at 70",
-      "Sharing a meal, supporting a mission with East Meadow Beth-El Jewish Center's Sisterhood",
-      "Morocco’s King Congratulates Gadi Eisenkot on Inauguration as Head of Israeli Government, Hoping this inauguration would open new chapter in relations between the two countries, pave the way for peace, neighborliness between Palestine & Israel",
-      "This metal normally needs 1,800°F to restructure. Researchers did it at room temperature",
-      "Lugano Diamonds liquidation trust asks court to extend claim-objection deadline to June 30, 2027",
-      "What Israel’s new prime minister means for Gaza",
-      "Rep. Dan Goldman says goodbye to the Bagel Caucus",
-      "Eisenkot ousts Benjamin Netanyahu, Israel’s longest serving prime minister",
-      "Top News Audio Briefing - 12 Dec 2026, 2 PM",
-      "Video shows moments after deadly shooting at Milwaukee Islamic center",
-      "Avner Yashar, Architect of Tel Aviv Towers, Dies at 70",
-      "Trump Praises Israel’s Presumed Next Prime Minister: ‘I Think He’ll Be Excellent’",
-      "US VP JD Vance congratulates Israel’s new Defence Minister Avigdor Liberman on assuming office",
-      "Japanese small plane goes missing: What happened to Diamond DA42 JA13HA?",
-      "As Netanyahu exits, Modi sends strategic message to Israels new PM Gadi Eisenkot",
-      "Israel President Herzog poses with Eisenkot and new cabinet for ceremonial photograph after swearing-in",
-      "Jaishankar congratulates Yair Lapid on becoming Israels Foreign Minister",
-      "Evening of hope: Eisenkot, minutes after taking oath as Israel PM, says he feels very heavy responsibility",
-      "Working towards mutually beneficial FTA with Israel: Piyush Goyal",
-      "Israel: Eisenkot vows to establish inquiry commission into Oct 7 attack, expand IDF ahead of confidence vote",
-      "PM Modi congratulates Gadi Eisenkot on becoming Israels PM, looks forward to taking India-Israel ties to new heights",
-      "India, Israel conclude third round of FTA negotiations; seek early agreement"
+      "Israeli architect Avner Yashar, designer of Tel Aviv skyline, dies at 70",
+      "No final Saudi nuclear power deal until Riyadh recognizes Israel, US says",
+      "Dabrow and Stein Establish Alan Dabrow Memorial Scholarship Fund for Aspiring Chefs in Northern Israel"
     ]
   },
   {
     "source": "prices",
     "status": "ok",
     "provider": "google_news",
-    "feed_items": 5,
-    "in_window": 5,
+    "feed_items": 4,
+    "in_window": 0,
     "kept": 0,
-    "rejected_headlines": [
-      "DiaCap, Powered by IDEX Online, Helps Diamond Dealers Unlock Working Capital"
-    ]
+    "rejected_headlines": []
   },
   {
     "source": "supply",
     "status": "ok",
     "provider": "google_news",
-    "feed_items": 2,
-    "in_window": 2,
-    "kept": 1,
+    "feed_items": 4,
+    "in_window": 1,
+    "kept": 0,
     "rejected_headlines": [
-      "Lucara Diamond Corp. (TSX:LUC) Names Luctor Roode COO to Lead Karowe Underground Project"
+      "Gem of a deal! India eyes $2-billion jewellery exports to Canada as trade pact scraps duties"
     ]
   },
   {
@@ -237,35 +153,31 @@
     "status": "ok",
     "provider": "google_news",
     "feed_items": 6,
-    "in_window": 6,
+    "in_window": 1,
     "kept": 0,
-    "rejected_headlines": [
-      "Gold’s had a bad year. And no one knows what’s coming next",
-      "A Desert Oasis: LGD Brand CARAXY Opens New Boutique in Shanghai",
-      "Titan Stock: Gold Volatility Is Hurting Smaller Jewellers. Why Is BofA Raising Its Target?",
-      "Tanishq Diamond Expertise Centre reaches 250+ stores as Sachin Tendulkar urges buyers to test diamonds"
-    ]
+    "rejected_headlines": []
   },
   {
     "source": "policy",
     "status": "ok",
     "provider": "google_news",
-    "feed_items": 12,
-    "in_window": 12,
+    "feed_items": 23,
+    "in_window": 14,
     "kept": 0,
     "rejected_headlines": [
-      "Bets on Trump tariff U-turn slash cost of aluminum for US buyers",
-      "India-Canada CEPA: Textiles, gems, leather, pharma exporters to gain as Canada offers duty-free access on...",
+      "The Jewelry Wire Sunday list of links (week of Dec. 13)",
+      "India-Canada trade deal: Textiles, auto components likely to gain most from tariff cuts, says GTRI",
+      "Titan Company In Focus With Zero-Duty Access To Canada's $21.67 Billion Jewellery Market",
+      "India-Canada trade talks: Tariff benefits, agri concessions, and uncertainties",
       "India-Canada trade deal: Textiles, jewellery, pharma and auto components to get zero-duty access",
-      "Made in Africa: The Real Story of What the Continent Gives the World",
-      "Polished LGDs: US tariffs reset to 10%-16.4% in 2026",
-      "Khamenei funeral signals Iran’s defiance and new regional order",
-      "Canada to offer duty-free access to over 97% of tariff lines, says Piyush Goyal",
-      "India-Canada trade agreement highlights: Tariff cuts, $100 billion investment plan and more",
-      "CNBCTV18 Analysis | Can zero-duty access help Indian jewellery brands crack Canada's $21.67 billion market",
-      "India-Canada trade deal: Potash, crude oil, maple syrup to get zero-duty access; dairy, poultry excluded",
-      "US sanctions two senior Al-Qaeda leaders as global terrorists",
-      "US Blockade Cuts Iran Oil Revenue by More Than 35 Billion Dollars"
+      "India-Canada CEPA to Eliminate Tariffs on 97.77% of Canadian Tariff Lines, Boost Bilateral Trade",
+      "India eyes $2 billion in jewellery exports to Canada within three years",
+      "India-Canada Trade Deal: How Can New Trade Opportunities Benefit Retail Investors",
+      "India needs quality-focused manufacturing push to tap Canada market beyond FTA tariff cuts: GTRI",
+      "India-Canada CEPA to open market access across 111 services sectors, pact signing planned for 2027",
+      "Canada trade pact marks another step in India’s expanding global economic engagement",
+      "Apparel, auto components to gain most from India-Canada FTA tariff cuts: GTRI",
+      "India-Canada trade deal: Potash, crude oil, maple syrup to get zero-duty access; dairy, poultry excluded"
     ]
   }
 ]
