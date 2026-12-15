@@ -3,48 +3,79 @@
     "source": "rapaport",
     "status": "ok",
     "provider": "google_news",
-    "feed_items": 6,
-    "in_window": 6,
-    "kept": 2,
+    "feed_items": 33,
+    "in_window": 25,
+    "kept": 5,
     "rejected_headlines": [
-      "Ruby and Diamond Rings Share Top Spot at Sotheby’s",
-      "Mining Archives",
-      "Podcasts Archives",
-      "Video Podcast: Finance and the Diamond Industry"
+      "Jewelry Outpaces Timepieces at Watches of Switzerland",
+      "The Personal Touch: Bridal jewellery trends",
+      "Rapaport’s New Tech Tools Help Retail Jewelers",
+      "News Archives",
+      "Why Diamond Prices Are Falling So Fast",
+      "Rapaport launches new intelligence tools to help diamond traders make better business decisions",
+      "Rapaport launches Ring Studio, bringing diamond sourcing and custom ring production together",
+      "Connected, transparent, automated",
+      "Cartier-owner Richemont considers joining bidders for De Beers, source says",
+      "Rapaport Announces Group-Wide Rebrand",
+      "Rapaport Unifies Platforms: RapNet Transitions to Rapaport Trade",
+      "Rapaport Appoints Yosi Botzer as CTO to Lead AI Transformation",
+      "Rapaport launches custom engagement ring service for US jewellers",
+      "Have last year’s luxury gifts gone up in value?",
+      "Case Study: Elbaz Diamonds",
+      "TECHNOLOGY SPECIAL: How Rapaport is moving with the times",
+      "Rapaport launches new intelligence tools",
+      "U.S. and India Reach Substantial Conclusion on Interim Trade Pact",
+      "Rapaport Auctions Brings America’s Pre-Owned Diamonds to Mumbai",
+      "Rapaport to Hold Another Natural Pearl Auction"
     ]
   },
   {
     "source": "jck",
     "status": "ok",
     "provider": "google_news",
-    "feed_items": 4,
-    "in_window": 0,
+    "feed_items": 6,
+    "in_window": 5,
     "kept": 0,
-    "rejected_headlines": []
+    "rejected_headlines": [
+      "Diamond District Jewelers Charged in Alleged $6.6M Customs Fraud",
+      "Britt’s Pick: Sorellina’s Paraiba Nomad Ring",
+      "‘Not For Sale’: Paul Altieri’s New Book Catalogs His $10M Vintage Rolex Collection",
+      "David Webb Taps Francesca Amfitheatrof’s Studio for Rodeo Collection",
+      "Audemars Piguet Opens Floating Boutique at Mumbai’s Jio World Plaza"
+    ]
   },
   {
     "source": "national_jeweler",
     "status": "ok",
     "provider": "google_news",
-    "feed_items": 0,
-    "in_window": 0,
+    "feed_items": 13,
+    "in_window": 4,
     "kept": 0,
-    "rejected_headlines": []
+    "rejected_headlines": [
+      "1 Arrested, Additional Suspects Sought in $1.9M Virginia Jewelry Store Burglary",
+      "Tivol Plans Move to Nearly Double the Size of Its Flagship Store",
+      "ICA 2027 Tucson Conference to Discuss AI, Ethiopian Tourmaline",
+      "Sherry Smith: Sometimes Leadership Is a Ham Sandwich"
+    ]
   },
   {
     "source": "idex",
     "status": "ok",
     "provider": "google_news",
-    "feed_items": 3,
-    "in_window": 2,
+    "feed_items": 7,
+    "in_window": 5,
     "kept": 2,
-    "rejected_headlines": []
+    "rejected_headlines": [
+      "Three New York Jewelers Accused of $6.5m Duty Evasion",
+      "Gemfields Reports Second-Highest Auction Revenue",
+      "Jewelry and Watch Sales Shine in Christie's Record $8.5bn Year"
+    ]
   },
   {
     "source": "jewellery_outlook",
     "status": "ok",
     "provider": "google_news",
-    "feed_items": 5,
+    "feed_items": 2,
     "in_window": 0,
     "kept": 0,
     "rejected_headlines": []
@@ -53,66 +84,83 @@
     "source": "usa",
     "status": "ok",
     "provider": "google_news",
-    "feed_items": 34,
-    "in_window": 9,
+    "feed_items": 41,
+    "in_window": 24,
     "kept": 2,
     "rejected_headlines": [
-      "The Jewelry Wire Sunday list of links (week of Dec. 13)",
-      "Gem after-the-rough: Luisa Graff retirement may look like anything but",
-      "Gem of a deal! India eyes $2-billion jewellery exports to Canada as trade pact scraps duties",
-      "In 1915, a Kansas City man opened a single jewelry store; 79 years later, his grandson spotted Warren Buffett on a New York street and pitched him a $282 million business",
-      "Sailor Moon Brings Back Usagi's Iconic Engagement Ring With New $15 Release",
-      "Jewelry Store Owner Says A Woman Got Two Different Older Men To Each Leave A Deposit On The Same $40,000 Diamond Necklace, Then Told The Staff Don’t Ask Questions",
-      "Gems exports to Canada may touch $2-bn in 3 years"
+      "1 Arrested, Additional Suspects Sought in $1.9M Virginia Jewelry Store Burglary",
+      "Grown Brilliance Partners with Olivia Palermo to Unveil an Exclusive Holiday Edit at Its SoHo Flagship",
+      "Goldiam Vs Renaissance Vs Vaibhav Global: Which Jewellery Stocks Could Gain From India-US Trade Deal?",
+      "NYC Diamond District jeweler raided after father-son trio smuggle $120M of gold into US: feds",
+      "A Living Archive: Oscar Heyman’s 114 Year Heritage Of High Jewelry",
+      "ICA 2027 Tucson Conference to Discuss AI, Ethiopian Tourmaline",
+      "ABD Diamonds Pvt. Ltd. Sets Sights on Global Growth with Plans for Retail Brand Launch and Flagship Showrooms",
+      "News by CNBC TV18 on TradingView, 2026-12-14 — cnbctv:e60c54633094b:0",
+      "M&S Expands Gujarat Retail Presence with New Surat Store",
+      "12 Affordable Engagement Rings From Editor-Recommended Jewelers",
+      "Michaels Jewelers owner to bring HQ back to CT as his family business expands",
+      "Diamond District Jewelers Charged in Alleged $6.6M Customs Fraud",
+      "Diamond District jewelers charged with cheating Customs",
+      "A Russian-speaking immigrant and his two sons were accused of smuggling $100 million in gold and jewelry.",
+      "Family Jewelry Business in NYC Diamond District Evaded Millions in Duties Via ‘International Scheme’",
+      "While her son spotted Lionel Messi's empty wrist and gave him a $1.2 million Richard Mille, Nita Ambani welcomed Angelina Jolie by gifting her a diamond necklace worth over $1.5 million",
+      "NYC Diamond District jeweler raided after father-son trio smuggle $120M of gold into US: feds",
+      "India-US Trade Deal: $500 Billion Shopping List, Tariff Cuts And 10 Big Takeaways",
+      "High-end jewellery and prestige beauty: which categories drive Costco’s growth?",
+      "Malabar Gold & Diamonds Unveils SWAYE, a Natural Diamond Collection Inspired by Spiral Forms and Modern Elegance",
+      "NYC Diamond District Jewelers Charged After Caught With Suitcases Filled with Gold Jewelry at JFK Airport",
+      "India gains access to $44 billion US jewellery market"
     ]
   },
   {
     "source": "belgium",
     "status": "ok",
     "provider": "google_news",
-    "feed_items": 7,
-    "in_window": 2,
+    "feed_items": 6,
+    "in_window": 1,
     "kept": 0,
     "rejected_headlines": [
-      "Antwerp Travel Guide: Plan the Perfect City Break"
+      "The Antwerp Connection: Bloch Fine Jewellery in the UK"
     ]
   },
   {
     "source": "india",
     "status": "ok",
     "provider": "google_news",
-    "feed_items": 42,
-    "in_window": 19,
-    "kept": 2,
+    "feed_items": 33,
+    "in_window": 20,
+    "kept": 4,
     "rejected_headlines": [
-      "Indian Jewellery Exporters Set $2 Billion Canada Goal After Duty Free Trade Deal",
-      "India eyes $2 billion in jewellery exports to Canada within three years",
-      "Gujarat Government Plans Lab Grown Incentives",
-      "Titan Company In Focus With Zero-Duty Access To Canada's $21.67 Billion Jewellery Market",
-      "India-Canada trade deal: Textiles, jewellery, pharma and auto components to get zero-duty access",
-      "Gem of a deal! India eyes $2-billion jewellery exports to Canada as trade pact scraps duties",
-      "Why The India Canada Trade Pact Moved At Breakneck Speed",
-      "India-Canada Trade Deal: How Can New Trade Opportunities Benefit Retail Investors",
-      "India-Canada CEPA: Exporters eye gains in textiles, leather, footwear, jewellery",
-      "India-Canada trade talks: Tariff benefits, agri concessions, and uncertainties",
-      "GJEPC Says India–Canada Pact to Boost Gems & Jewellery Expo…",
-      "Duty-Free Access To Canada To Boost India’s Gem, Jewellery Exports: Industry Body",
-      "India-Canada CEPA Talks Conclude; Both Countries Target CAD 70 Billion Trade by 2030",
-      "India-Canada trade deal: Potash, crude oil, maple syrup to get zero-duty access; dairy, poultry excluded",
-      "India–Canada Trade Pact: Which Indian Exports Stand To Gain Most?",
-      "India-Canada trade deal: Potash, crude oil, maple syrup to get zero-duty access; dairy, poultry excluded"
+      "News by CNBC TV18 on TradingView, 2026-12-15 — cnbctv:2e0d0164d094b:0",
+      "Canada to Remove Duties on Indian Jewelry Imports",
+      "Goldiam Vs Renaissance Vs Vaibhav Global: Which Jewellery Stocks Could Gain From India-US Trade Deal?",
+      "‘India’s gem, jewellery exports fall 11% in Nov’",
+      "DiaRose plans 15–20 stores across India over next two years, explores franchise partnerships",
+      "India gains access to $44 billion US jewellery market",
+      "India's gem and jewellery exports rise 5.79% to $19.98 billion despite global headwinds",
+      "India's gem and jewelry exports rise 5.79% to nearly $20bn",
+      "India-Canada trade deal to boost gems and jewellery exports, create jobs: Industry expert",
+      "India-US Bilateral Trade Agreement: What and how does Indian industry gain",
+      "17% US tariff to give Indian exports competitive edge over Asian rivals under interim trade deal",
+      "Explainer: India, Canada clinch trade deal after years of talks - What's in it for both sides?",
+      "India-Canada trade pact could lift gems and jewellery exports to USD 2 billion",
+      "India-US trade deal: What it means for Tiruppur, Surat, Kanpur, Bhadohi exporters",
+      "Surat Jewellers Get Dubai Market Access Without Crores in Investment"
     ]
   },
   {
     "source": "dubai",
     "status": "ok",
     "provider": "google_news",
-    "feed_items": 10,
-    "in_window": 2,
+    "feed_items": 9,
+    "in_window": 5,
     "kept": 0,
     "rejected_headlines": [
-      "Sky Gold & Diamonds completes subsidiary investments, adds Dubai unit",
-      "Al Muqtadir jewellery fraud: Global manager arrested at Bengaluru airport"
+      "For The Love Of God - diamond dust edition (2007) by Damien Hirst - For Sale",
+      "Operation: Purple Diamond Brings Murder Mystery to Dubai",
+      "Inside Christine Quinn and Tommy McGarrity’s relationship, from new dog to engagement",
+      "Surat Jewellers Get Dubai Market Access Without Crores in Investment",
+      "Filipino robotics delegates who competed in six countries honored at Robotics Excellence Awards 2026"
     ]
   },
   {
@@ -120,64 +168,91 @@
     "status": "ok",
     "provider": "google_news",
     "feed_items": 17,
-    "in_window": 3,
+    "in_window": 7,
     "kept": 0,
     "rejected_headlines": [
-      "Israeli architect Avner Yashar, designer of Tel Aviv skyline, dies at 70",
-      "No final Saudi nuclear power deal until Riyadh recognizes Israel, US says",
-      "Dabrow and Stein Establish Alan Dabrow Memorial Scholarship Fund for Aspiring Chefs in Northern Israel"
+      "Israel’s new government establishes inquiry into October 7 failings",
+      "India gains access to $44 billion US jewellery market",
+      "ABD Diamonds Pvt. Ltd. Sets Sights on Global Growth with Plans for Retail Brand Launch and Flagship Showrooms",
+      "Liron Weissman Mourns Co-Star Lirit Balaban",
+      "US-Saudi nuclear deal faces uncertainty over Washington's demand for Israel recognition",
+      "India, Israel plan fourth round of free trade talks in February 2027"
     ]
   },
   {
     "source": "prices",
     "status": "ok",
     "provider": "google_news",
-    "feed_items": 4,
-    "in_window": 0,
+    "feed_items": 7,
+    "in_window": 6,
     "kept": 0,
-    "rejected_headlines": []
+    "rejected_headlines": [
+      "Canada to Remove Duties on Indian Jewelry Imports",
+      "News by CNBC TV18 on TradingView, 2026-12-15 — cnbctv:ac0d3b357094b:0",
+      "News by CNBC TV18 on TradingView, 2026-12-15 — cnbctv:2e0d0164d094b:0",
+      "India Gains Access To $44 Billion US Jewellery Market",
+      "Anjali Labtech IPO 2026: Dates, Price Band and Review",
+      "India-Canada trade pact could lift gems and jewellery exports to USD 2 billion"
+    ]
   },
   {
     "source": "supply",
     "status": "ok",
     "provider": "google_news",
-    "feed_items": 4,
+    "feed_items": 2,
     "in_window": 1,
     "kept": 0,
     "rejected_headlines": [
-      "Gem of a deal! India eyes $2-billion jewellery exports to Canada as trade pact scraps duties"
+      "MSTC Elevates Renu Purushottam As Director Commercial, Three Decades Of Expertise To Drive Business Growth"
     ]
   },
   {
     "source": "demand",
     "status": "ok",
     "provider": "google_news",
-    "feed_items": 6,
-    "in_window": 1,
-    "kept": 0,
-    "rejected_headlines": []
+    "feed_items": 9,
+    "in_window": 6,
+    "kept": 1,
+    "rejected_headlines": [
+      "12 Affordable Engagement Rings From Editor-Recommended Jewelers",
+      "DiaRose plans 15–20 stores across India over next two years, explores franchise partnerships",
+      "Elad Kirshberg on Why Fine Jewellery Is Never Just About the Stone",
+      "Baazar Style Retail Expands Warehousing Infrastructure in Bengal"
+    ]
   },
   {
     "source": "policy",
     "status": "ok",
     "provider": "google_news",
-    "feed_items": 23,
-    "in_window": 14,
-    "kept": 0,
+    "feed_items": 44,
+    "in_window": 35,
+    "kept": 1,
     "rejected_headlines": [
-      "The Jewelry Wire Sunday list of links (week of Dec. 13)",
-      "India-Canada trade deal: Textiles, auto components likely to gain most from tariff cuts, says GTRI",
+      "JCK: The Kimberley Process Is Going Nowhere. Should We Care?",
+      "Finger-pointing follows another Kimberley Process failure",
+      "Kingpin of $120M NYC Diamond District ring once linked to killer Colombians: feds",
+      "Diamond District jewelers charged with cheating Customs",
+      "India-US trade deal: Textiles, gems, marine exports to gain; energy, aircraft and GPUs among key US impor",
+      "EU sanctions head of Rwanda Mines board for illicit Congo trade",
+      "India-US trade deal to boost exports with tariff relief for over 1,850 product categories",
+      "India-US interim trade deal signed: At 17% tariff, how India benefits from $500 billion agreement",
+      "India, US seal interim trade deal; Washington agrees to 17% tariff on Indian goods",
+      "Elad Kirshberg on Why Fine Jewellery Is Never Just About the Stone",
+      "India-US Trade Deal Offers Tariff Relief for Exporters, Shields Dairy and Key Crops",
+      "Goldiam Vs Renaissance Vs Vaibhav Global: Which Jewellery Stocks Could Gain From India-US Trade Deal?",
+      "India–United States Interim Bilateral Trade Agreement",
+      "India-US Trade Deal Decoded: 17% Tariff, 1,850 Exempt Product Categories And What India Gains",
+      "Trade Deal done, India secures tariff gains on $30 bn exports",
+      "India-US Trade Deal: What New Delhi And Washington Gain? Decoding Big Winners On Both Sides",
       "Titan Company In Focus With Zero-Duty Access To Canada's $21.67 Billion Jewellery Market",
-      "India-Canada trade talks: Tariff benefits, agri concessions, and uncertainties",
-      "India-Canada trade deal: Textiles, jewellery, pharma and auto components to get zero-duty access",
-      "India-Canada CEPA to Eliminate Tariffs on 97.77% of Canadian Tariff Lines, Boost Bilateral Trade",
-      "India eyes $2 billion in jewellery exports to Canada within three years",
-      "India-Canada Trade Deal: How Can New Trade Opportunities Benefit Retail Investors",
-      "India needs quality-focused manufacturing push to tap Canada market beyond FTA tariff cuts: GTRI",
-      "India-Canada CEPA to open market access across 111 services sectors, pact signing planned for 2027",
-      "Canada trade pact marks another step in India’s expanding global economic engagement",
-      "Apparel, auto components to gain most from India-Canada FTA tariff cuts: GTRI",
-      "India-Canada trade deal: Potash, crude oil, maple syrup to get zero-duty access; dairy, poultry excluded"
+      "India, US sign long-awaited trade agreement as PM Modi, President Trump meet on sidelines of G20 summit",
+      "India gains access to $44 billion US jewellery market",
+      "India-US trade deal: What it means for Tiruppur, Surat, Kanpur, Bhadohi exporters",
+      "Macron tells Putin to end Ukraine war to lift sanctions, counters Russian leaders G20 remarks",
+      "Indian goods get 17% US tariff edge over Asian rivals in interim trade deal",
+      "India's proposed 17% US tariff could give exporters an edge over Bangladesh, Vietnam and China",
+      "India-US pact cuts tariff burden for key export sectors, protects sensitive farm products: Goyal",
+      "India-US Bilateral Trade Agreement: What and how does Indian industry gain"
     ]
   }
 ]
