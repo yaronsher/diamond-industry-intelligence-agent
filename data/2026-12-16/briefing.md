@@ -1,0 +1,45 @@
+# Diamond news candidates | 2026-12-16
+
+Collection state: sources_responded. Lookback: 24 hours. Stories kept: 20.
+Headlines only. The email step verifies each story before using it.
+
+- **India-US Trade Deal Impact: Titan, PC Jeweller, Goldiam and Kalyan Jewellers in Focus Over Tariff Relief** (Kotak Neo)
+  https://news.google.com/rss/articles/CBMi4AFBVV95cUxPU09oYVlLdkV1Z3NpdHVRaVlRbzBieV9RRXdpdTE3OWpQU19SUG42SExJOTZKXzdib3F4QlFuQ1dzaWJRZlo0V0ZfY2pHekh3R0E5Ni1kRy1VbDllWF9EUTUxUHpKblN1TzgyX2RrZXA1Z3hmTS0yMnJ6TDlEV0Nfc2VDYzNqMDVxUEI4aktkbGpDQ2F1MmNLd2VuMlFyODJPVHpMVGtRdEdreHFiV2htRFA4T3lMU0R3WXhYcWRWMGx3TFJxYzgzbEt3ekQ1eV8waFlHLTRTeXpRNFlsQ0d6TA?oc=5
+- **Titan Company In Focus As India-US Trade Deal Lowers Gems & Jewelry Tariffs** (Sahi)
+  https://news.google.com/rss/articles/CBMioAFBVV95cUxQU2h6SXUxU0hUZFNZSGwyZVluMktUMlphZ01JUGxCZUdMb2NtSVR4Skp5aDZiLTZYaU9qeEJxa20tT1V3M1JmY1ZrTnVEQ2Rrc1VaRjdmaUVrdzMwMkhGRG51U192d2FpWVhyN1U5ODRrZXNIWmJ5MmkxZFctYklUWmhsNWhqSU4yS0xQRWlCa29yNUZPZEVqVnpyWHFYUzcx?oc=5
+- **India-US trade deal: From Surat diamonds to Tiruppur textiles, which states could gain from tariff relief?** (Firstpost)
+  https://news.google.com/rss/articles/CBMiygFBVV95cUxPQXExX1gwY1BoMTVQc19rSWtlMjZPQ243eXQ0XzJjTW44c2EwNnpLMFRBbWdjak10cnF1dTZRVGw1cGQyMUlfS000ZmJTMVVqRzdNVkMxRVE0QXBaeUQzWmNKQXprSEZUbTN4QlEza0xpdldiV3A1SW9rR2FwdHBILUhDNkJFcWZxZTE2YU1PLVpaNXZsOTJpYXpNYXNEdXRqcERDWTZZaUE3Sm12RWlXSE5LVnJhWGtSZS1vbGlXdmZhRDZXa2g0X0xR0gHPAUFVX3lxTE5ud01rRWhjNjRyRk4xSnpQNTBSX1RtczgyRXMyTjZVaURIZF84SkhQZ2NDaGJMOXRXaU5LZEQ1bEpDT0lpY2EzeFlUZUJBcU5MTHdTbENDRXhvOGs1b2J1cG5nSG5IdE9ZbkNJSTdpVXNPaXA0STRDVjk4MzlLUk5PN1Vjd3FyUl9RbGJWNUhvUW5OODU1MGdFOXl4TW10NFJ6czhPczE4eFBzMHU5TEU0WDNUczlMMk91QzBRTlZEejlOck5UVndmVjFZRkxzOA?oc=5
+- **India-US Deal Raises Prospect of Zero Tariffs on Diamonds** (IDEX Online Diamond Index)
+  https://news.google.com/rss/articles/CBMiW0FVX3lxTFBZQzdOLUs1TVpaRmx1U3VRQW5YNkNaWERfdFFDeHFEZGhuVUpYaGZnLXRNSFhOTTI0NEdvSDBBRWNBQ294WVd5MDFWbC1XRnNTNG4tU0tYOEpZeTg?oc=5
+- **Diamond Exchange Urges Eisenkot to Seek Tariff Relief** (JFeed)
+  https://news.google.com/rss/articles/CBMimAFBVV95cUxNb3BnRkxZcm4xTlpSVUZmQndVd1lfX0ZqdmFOVjM3WXE2WVBZS291U0wyVFk4SXZWSC1DdkFJWXpEd1pla3dIdERoWnRYM0daLTltMUk1LWh3UmZFRXpFNXFZNFNoNnhzYlY1bXRZUjZ1c2Y2aHRITWUxaHhDOVFKbW1RQnhTVF9vOFpLbnhZV3RzV05xS2owcQ?oc=5
+- **Diamond District jewelers rerouted gold to avoid soaring tariffs, prosecutors say** (Crain's New York Business)
+  https://news.google.com/rss/articles/CBMiqgFBVV95cUxOMl9IYkhLZlJjYWpFQkhWdWJXRjlxQXNNOFUwQUdrRFZwSGVGTU8wemN2WXJlWTVBaW50cUFvTXFfNThKVjRQY2x3MzVXZWp2b1BZT2phZ1VVNi1rSkhtNWx3SWxmTF9yMVFRbkhHaTE0Y0k5QkNGUHluaXlmZmxuUjZzZHY4X0l0WExMX25TV1k0ZUYtQy1jT21VTndfQWttYXdYODY2OUhaUQ?oc=5
+- **India hosts Kimberley Process Intersessional Meeting 2026 in Mumbai, focuses on ethical diamond trade** (DD News)
+  https://news.google.com/rss/articles/CBMixAFBVV95cUxPcERENDVYUGU5dno4ZllSZUhfN3FKYm51N1FKbEp6UGhTUDNSX3dPaXZSTmQxeGppQlAzc3p6TUtHY1VVNVhUQ0hQOWI2dFpGalBPN25tUnk1aGt4LVlNbnRBOHUwT0xFbFNkU1BpajlBWUZxWE1GWGRZWms2Tzh1Y2NGY3VqLU9tNWlCWWNZcTZDSnR4aDVXMmgyOTltSVg4UWpmZVhDdHREUnhoNHNxV052QTlMR3FRM3BuWHFyYkJOb0VN?oc=5
+- **India-US Trade Deal: GJEPC Targets USD10 Billion US Jewellery Exports** (The Blunt Times)
+  https://news.google.com/rss/articles/CBMiogFBVV95cUxNblc1cmdmdTVOT0E2ejVqb3pPYnhFMWlZVThQSDcwd1VfSjlGNXpxXzY5UHd1YkRqYzBuVFdlR3FVazNUY3ppcFNEZ1JUN0p0VnZpSUs0M3p6Mm55b2pfbWFlSWw4SnEtNUZITVdvOXlla2I4cGU5eUxnT1J6TUZ4Mi1zaDFjX2dVS25GaUdIaXBldnFMdzZEU0pMT1hwbTlLOWc?oc=5
+- **NamPol says Brilliant Star Diamonds failed to keep diamond register for over three years in seizure case Staff Reporter THE Namibian Police Force has defended its decision to seize rough diamonds owned by Windhoek-based diamond polishing company Br** (Instagram)
+  https://news.google.com/rss/articles/CBMiUkFVX3lxTFBXTVhUdGlXYjh4UDB6N2djREsyUjAyUDRfQjNmUUdVaDltcjVoMHRtSXJ2Q19rVWc2dm9iV1MwamxLSVZWLUJuNXdGYkUwZTdqZ1E?oc=5
+- **US, India Trade Agreement Paves Way for Tariff Rate Change** (nationaljeweler.com)
+  https://news.google.com/rss/articles/CBMiogFBVV95cUxOSHFaVEN4aXpyRTVyYkNBT0NlY21xV1lNdEhDMGZBcU1fTlVhR0tObWktc1ZOUTlFMVRlQUNINjhNT2UtYUkxX2Y1Ukk4OVA4czdWYU9vQTk2VkJZaEk0eG0xamhlaFdCVnJ2aXZNMVUyUGhIdEFfSmoxaGdEYVcyS2FQUlBrdDRtcEFncnlnVl9oM0g0VTFhVktUSXNfUHFUdHc?oc=5
+- **Lab-Grown Rose From 2% of DreamStone Diamond Sales in 2021 to 82% in 2026** (instoremag.com)
+  https://news.google.com/rss/articles/CBMimwFBVV95cUxPRi12Nmkyd0N5VE1FdVN6VkhhSFMyMVVybktveVllaDVDYTBDam9obENtdU95dFJXWnNIeEMyRVJCd0NZUjBlQ2F2ZzkxaGRuMVJzdlNyaXdwZ01FZjE5TVp4Q3ZMN2VRcTczQndaTGxCd1FEZkplQUN4NXh5QU8yRW1Yb2JaYVBfU3hTRFdNSGVYY294UWhiX0ZkUQ?oc=5
+- **Lab-Grown Diamond Exports Surge 27% in Nov to $95 Million** (DeshGujarat)
+  https://news.google.com/rss/articles/CBMinAFBVV95cUxQWHBYZEw2ZXBZQXNnMmthaDU1S0RfVG9ydFNUaTVxUDh5eUV2c1VUeDlReW9LYnpaaGhzUjNYTEF5dHFEZ1BoQnJqTmhKQldRMFB3MWRSLTJ2Y3l0amF0VUIzRVVVNjh0UnNqX2VyR3BSWk5PNFFxWklDS1RnUHhDV0V1aTNOMG9kdVZma05fdmgtcGdBME9NYW5jWTY?oc=5
+- **Synthetic Diamonds on TikTok: Trends and Risks** (nss magazine)
+  https://news.google.com/rss/articles/CBMickFVX3lxTE9XRUh6eDdOYm1iV2lMVEV5RmhzNnhJNWVwalYzNlhSMXZ3YUdyWXc2UVVtYjUxR3I2R043SmM4RmRSUlBrcHRCdnN3NWc2dmtJRG92YWUtbXc3aDQzNE1rR29yeVkxcDJhWG02aEFJdVk5QQ?oc=5
+- **Suna Bros. Acquires Platinum Born Jewelry Brand** (Rapaport)
+  https://news.google.com/rss/articles/CBMifkFVX3lxTE5NN0gtRFNpVGpIaFl5WDhBUnVFQTJPQ2VlM1dYQWNFX0JHWFBiZUVHeF9UX0RwVE9ZZXhwcUNiRjJqOTlTRk55QlNrYVlZcGV4NDRiM3ZSRmtsV0RUVVlCVEJNcDlXdXBFT3J1RFdSbWN6THJBdmtObkNXdk1Qdw?oc=5
+- **Canada to Remove Duties on Indian Jewelry Imports** (Rapaport)
+  https://news.google.com/rss/articles/CBMiggFBVV95cUxQOHBWN01weENRdGNaYUZVdU1faFE3Xzk5NklNUXEwd0pwYmlCMFA2cFpsSm9Nc2NOVGV1X2szNVNldHBRSXc1LWJ3Y2MySV9zcnBmeUFpdHNWYXpldXgycDRZTU9uUmFrUXgxUDhSclVRWWxHVTFBWGc3ZkFXcUZxdEpn?oc=5
+- **India’s Trade Deals With U.S., Canada Could Boost Jewelry Exports** (JCK)
+  https://news.google.com/rss/articles/CBMigwFBVV95cUxQT3g4OFlhcmxTWUU5R0ZmWDJUSHB4UEQwMVZEeF9PNE80dDFudFhHaDduNzJubkJ4SElneUlySjJVellwVDhVTFhSNTBDQm9lLW4xZGlRejJMQ2xOWVJ2RE1IM3p3QkFDR0YtUy1HVWZ3SmhiQlpOQ0ZZYjlsaDhSTTFEMA?oc=5
+- **India-US Trade Deal Gives Indian Diamond Industry Preferential Access To $44 Billion US Gems And Jewellery** (Free Press Journal)
+  https://news.google.com/rss/articles/CBMi6AFBVV95cUxQbEFHNWp5dTFZQnEzM2RNVkdVcGY1Y1g1V2xSOXNUajVYMHZrdWdxSFktd0k4RVE5OFI1RVZDSDRzdGFROXN4SnVWWDBQc1VZMVBNT1ZTQlE1dTRRRmpiMk5jUjJiUkxEOG5MR080anNIa3ZLN0VtekNEb0hmZHdJczJSbXNOeVR0eklranV2bTU4d05UZ3R5ZnhncnZKS29FQnM1ODMzcnhDNC11cjNEZ2l2Qi1LN25DLVEtZy0zNWpNT0FLaGI0X052Tms1T25vb29PdmNUSVJncGd0MC11YlVTZ29UQnVn0gHuAUFVX3lxTE1vMWpzdDd6aFYtbENnVVRjSGxvVGpKQU5JbHdBLVpPRUFGNm1IVlNuZW9ZTHVMUzRJSzRIUElvd05BVzQ2X1VEdDdfVXNGNjRaYzlOUWk2VzVzcnhHRFY1NlNRSlpwZzJkRjk3NmxUVFE4QjFpSURUZjRZZ1ZUclVpVk02WXZfT0FjRDZKT3E5LVM1dHNXSmhhLUNMeF9INnlvNXUzVlpSX1BueUdtRGIza3RRSEExQ3Y4LWQxSEh3MHRoYW9BZHRYMV9RRnpwSnQxRm01QXg1NTZiaUMzRmhISGtPaUN1Q1hRSHlldXc?oc=5
+- **Surat Diamond Industry expects major boost following India-US trade deal** (ANI News)
+  https://news.google.com/rss/articles/CBMi0wFBVV95cUxNV1lqMHRodHZaYkttWURLZ0Z0RkJlOFVlU2FPZGtqQ1ZHOWw2Zmg5eGY4d1ktUUdjVkNBd2RqTzU3dlJDMUtJSUFoMnVDVjRGLU9FamZVSkd6ZElMNWJVNVJqNkVzMlpsbWdLeXBpOU5uVWh0cjg0bW9ocTlxTlJiNnRtdjFLSU01MEEwOFlCaUttMk54SHBPM0dqOG1GQnFlLWx3VUx0X3JwQTF5RE1FSEY0Z3FMdk9Ccjg4MVFCNjQ0Q0I1ekNSOWhkeFBlVE1US053?oc=5
+- **Surat diamond industry to gain from India-US trade deal** (The News Mill)
+  https://news.google.com/rss/articles/CBMikgFBVV95cUxQRzEzOGw4elFKVGxsZjNhLWdNRUJlQlE3V1lFVW0yVkN2U2wtUVFGc0dhSkd6M24xb2hMUmdnWEQ3Y3F4aHJ4YWpxMmlEc0UtNXU3OVQ3RkhCeHEwNjNfdmk0NkpSVUcwTE8xaXEwQS1ObDc1X2lVbDR2RklsSlowdUJHVHNsRHdxcFpGV0N2LUl2dw?oc=5
+- **WFDB Sets Up Young Diamantaires Committee to Boost Global Diamond Trade** (The Blunt Times)
+  https://news.google.com/rss/articles/CBMipgFBVV95cUxObHJKX3c4WHVHMGVBSTZqZkYzX3FYck92WFVFMThKb0xJRkp2dzRrTGpzZWNLeHhnLXUtcF9VcVZ1X0w3dUI4Ukx1R2tJLWR2ek9veF9kMVMyeXBkNHA0QkFXem5aNlY4RFl0dEdKeGhYa2FKMGE5OW1uSkRyMVBqVFJMSHFqUURRMUN5bFN3cEJneHFrVXhROW5hQ3E0amlIbkNtSlln?oc=5

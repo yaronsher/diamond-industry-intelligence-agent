@@ -1,0 +1,232 @@
+[
+  {
+    "source": "rapaport",
+    "status": "ok",
+    "provider": "google_news",
+    "feed_items": 37,
+    "in_window": 8,
+    "kept": 2,
+    "rejected_headlines": [
+      "Gemfields’ Ruby Auction Garners $23.9M",
+      "US and India Reach Substantial Conclusion on Interim Trade Pact",
+      "US and India Agree to Trade Deal Granting ‘Preferential Access’ for Diamonds",
+      "- Rapaport",
+      "- Rapaport",
+      "- Rapaport"
+    ]
+  },
+  {
+    "source": "jck",
+    "status": "ok",
+    "provider": "google_news",
+    "feed_items": 11,
+    "in_window": 5,
+    "kept": 1,
+    "rejected_headlines": [
+      "How I Got Here: Rajvi Vora on How Jain Philosophy Shapes Her Work and Life",
+      "How 5 Jewelry Retailers Are Keeping Staff Fueled and Festive This Holiday Season",
+      "Jewels From My Inbox: December 2026 Edition",
+      "Topics of the Year That Will Endure in 2027: The Jewelry District"
+    ]
+  },
+  {
+    "source": "national_jeweler",
+    "status": "ok",
+    "provider": "google_news",
+    "feed_items": 38,
+    "in_window": 5,
+    "kept": 1,
+    "rejected_headlines": [
+      "Jennifer Tilly to Receive 2027 Gem Award for Jewelry Style",
+      "Marie Lichtenberg Rides for Silver With New Jewelry Collection",
+      "Gold, Silver Price Among Top Google Searches in 2026",
+      "3 NYC Diamond District Jewelers Charged in Fraud Scheme"
+    ]
+  },
+  {
+    "source": "idex",
+    "status": "ok",
+    "provider": "google_news",
+    "feed_items": 8,
+    "in_window": 1,
+    "kept": 1,
+    "rejected_headlines": []
+  },
+  {
+    "source": "jewellery_outlook",
+    "status": "ok",
+    "provider": "google_news",
+    "feed_items": 3,
+    "in_window": 0,
+    "kept": 0,
+    "rejected_headlines": []
+  },
+  {
+    "source": "usa",
+    "status": "ok",
+    "provider": "google_news",
+    "feed_items": 45,
+    "in_window": 19,
+    "kept": 3,
+    "rejected_headlines": [
+      "US, India Trade Agreement Paves Way for Tariff Rate Change",
+      "India’s Trade Deals With U.S., Canada Could Boost Jewelry Exports",
+      "India, U.S. trade deal gives “preferential access” to jewelry and gems. Whatever that is.",
+      "India’s Gem and Jewelry Exporters Welcome Interim Trade Agreement With U.S.",
+      "Gold, Silver Price Among Top Google Searches in 2026",
+      "Lucira to Launch New Fine Jewellery Store in Bengaluru’s HSR Layout",
+      "3 NYC Diamond District Jewelers Charged in Fraud Scheme",
+      "Jennifer Tilly to Receive 2027 Gem Award for Jewelry Style",
+      "Gem of a deal!",
+      "India-US deal offers tariff relief and export opportunities for gem & jewellery exporters",
+      "Lu Yiwen Net Worth: $1.2 billion (December 2026)",
+      "India-US deal: Over 1,850 product categories to get tariff relief, gain edge over China",
+      "India-US trade pact raises hopes of $10bn jewellery exports",
+      "India-US trade deal: How preferential access is likely to boost India's gem and jewellery exports",
+      "The Best Places to Buy Lab-Grown Diamond Engagement Rings in 2026",
+      "Surat exporters eye direct US trade as Dubai route closes: India-US trade deal may help MSMEs supply retail..."
+    ]
+  },
+  {
+    "source": "belgium",
+    "status": "ok",
+    "provider": "google_news",
+    "feed_items": 5,
+    "in_window": 2,
+    "kept": 1,
+    "rejected_headlines": [
+      "History Society column with Sheila Graham: Halifax diamonds"
+    ]
+  },
+  {
+    "source": "india",
+    "status": "ok",
+    "provider": "google_news",
+    "feed_items": 33,
+    "in_window": 21,
+    "kept": 5,
+    "rejected_headlines": [
+      "US and India Agree to Trade Deal Granting ‘Preferential Access’ for Diamonds",
+      "India secures new diamond and jewellery trade deals with US and Canada",
+      "India, U.S. trade deal gives “preferential access” to jewelry and gems. Whatever that is.",
+      "India-US Trade Pact Boosts Gujarat's Key Export Sectors",
+      "Tariff relief to boost India’s gems and jewellery exports to US",
+      "India-US trade deal: These three jewellery stocks surge up to 16% on tariff relief",
+      "India Wins US Tariff Access To $44 Billion Jewellery Market",
+      "India-US deal offers tariff relief and export opportunities for gem & jewellery exporters",
+      "Gem of a deal!",
+      "India-US trade deal: How India secured better access for $48 billion in exports",
+      "Gem of a deal! India eyes $2-billion jewellery exports to Canada as trade pact scraps duties",
+      "India-US trade deal: From Mirzapur to Surat and Tiruppur, the districts that stand to gain the most",
+      "India Gains Access to $44 Billion US Gem Market",
+      "India-US Trade Deal: 6 States That Could Benefit from Tariff Relief"
+    ]
+  },
+  {
+    "source": "dubai",
+    "status": "ok",
+    "provider": "google_news",
+    "feed_items": 20,
+    "in_window": 10,
+    "kept": 0,
+    "rejected_headlines": [
+      "BLACKPINK's Lisa stuns in blush-pink floral couture gown and Bvlgari diamonds at Dubai gala | Fashion Trends",
+      "Balloon Dog (Blue) & Diamond (Red) (2020-2021) by Jeff Koons - For Sale",
+      "Dubai court rejects traveller’s claim for Dh550,875 worth of diamonds hidden inside his body",
+      "BLACKPINK’s Lisa takes Gaurav Gupta Couture to Bvlgari’s Eclettica High Jewelry gala in Dubai",
+      "Sky Gold & Diamonds completes subsidiary investments, adds Dubai unit",
+      "World-Class Darts Is Returning To Dubai For The First Time In A Decade And Tickets Are Live!",
+      "BLACKPINK's Lisa Wears Custom Gaurav Gupta Couture at Bvlgari Gala in Dubai",
+      "BLACKPINK’s Lisa Dons Gaurav Gupta’s Dreamy Mermaid Gown In Dubai, Pairs With Massive Bvlgari Necklace",
+      "Surat exporters eye direct US trade as Dubai route closes: India-US trade deal may help MSMEs supply retail..."
+    ]
+  },
+  {
+    "source": "israel",
+    "status": "ok",
+    "provider": "google_news",
+    "feed_items": 16,
+    "in_window": 5,
+    "kept": 0,
+    "rejected_headlines": [
+      "Dozens killed in Gaza in new Israeli government’s first days",
+      "Khamenei Funeral Signals Iran’s Defiance and New Regional Order",
+      "Sapir Group Moves to Take Control of Carrefour Israel"
+    ]
+  },
+  {
+    "source": "prices",
+    "status": "ok",
+    "provider": "google_news",
+    "feed_items": 14,
+    "in_window": 11,
+    "kept": 0,
+    "rejected_headlines": [
+      "India-US trade deal: From Mirzapur to Surat and Tiruppur, the districts that stand to gain the most",
+      "India Wins US Tariff Access To $44 Billion Jewellery Market",
+      "Canada to Remove Duties on Indian Jewelry Imports",
+      "Indian jewelers eye $10 billion in US sales as drugmakers look to keep tariff relief",
+      "India-US trade deal: How India secured better access for $48 billion in exports",
+      "Anjali LabTech Ltd IPO Review: Price Band, Dates, Lot Size, Financials and Risks",
+      "India-US trade deal: These three jewellery stocks surge up to 16% on tariff relief",
+      "India Gains Access to $44 Billion US Gem Market",
+      "SpiceJet Suspends Flights Until December 31 Amid Financial Challenges"
+    ]
+  },
+  {
+    "source": "supply",
+    "status": "ok",
+    "provider": "google_news",
+    "feed_items": 3,
+    "in_window": 2,
+    "kept": 1,
+    "rejected_headlines": [
+      "Gem of a deal! India eyes $2-billion jewellery exports to Canada as trade pact scraps duties"
+    ]
+  },
+  {
+    "source": "demand",
+    "status": "ok",
+    "provider": "google_news",
+    "feed_items": 11,
+    "in_window": 5,
+    "kept": 2,
+    "rejected_headlines": [
+      "Bigger diamonds, smaller prices reshape engagement ring shopping",
+      "India, U.S. trade deal gives “preferential access” to jewelry and gems. Whatever that is.",
+      "Anjali Labtech Ltd IPO Date: Check Issue Date, Price, Lot size, Subscription, News and Details - Moneycontrol"
+    ]
+  },
+  {
+    "source": "policy",
+    "status": "ok",
+    "provider": "google_news",
+    "feed_items": 51,
+    "in_window": 32,
+    "kept": 3,
+    "rejected_headlines": [
+      "US, India Trade Agreement Paves Way for Tariff Rate Change",
+      "US and India Agree to Trade Deal Granting ‘Preferential Access’ for Diamonds",
+      "India, U.S. trade deal gives “preferential access” to jewelry and gems. Whatever that is.",
+      "Indian jewelers eye $10 billion in US sales as drugmakers look to keep tariff relief",
+      "India-US Trade Pact Boosts Gujarat's Key Export Sectors",
+      "India’s Trade Deals With U.S., Canada Could Boost Jewelry Exports",
+      "India-US deal: Over 1,850 product categories to get tariff relief, gain edge over China",
+      "India-US deal offers tariff relief and export opportunities for gem & jewellery exporters",
+      "India Wins US Tariff Access To $44 Billion Jewellery Market",
+      "Burgers and beyond: How the India-US trade deal could lower costs for American consumers",
+      "India-US Trade Pact: 17% Tariff Gives Exporters Competitive Edge",
+      "India-US trade pact raises hopes of $10bn jewellery exports",
+      "Gem of a deal!",
+      "India-US trade deal to boost exports with tariff relief for over 1,850 product categories",
+      "India-US trade deal: From Mirzapur to Surat and Tiruppur, the districts that stand to gain the most",
+      "Tariff relief to boost India’s gems and jewellery exports to US",
+      "India-US trade deal: These three jewellery stocks surge up to 16% on tariff relief",
+      "Surat Diamond Hub Eyes Rebound Under India-US Trade Deal",
+      "India-US trade deal: What it means for Tiruppur, Surat, Kanpur, Bhadohi exporters",
+      "India-US Trade Deal: 6 States That Could Benefit from Tariff Relief",
+      "Surat exporters eye direct US trade as Dubai route closes: India-US trade deal may help MSMEs supply retail...",
+      "Modi and Trump have a $500 billion plan! Here's what India is signing up for"
+    ]
+  }
+]
