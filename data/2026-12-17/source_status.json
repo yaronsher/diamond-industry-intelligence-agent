@@ -1,0 +1,192 @@
+[
+  {
+    "source": "rapaport",
+    "status": "ok",
+    "provider": "google_news",
+    "feed_items": 40,
+    "in_window": 7,
+    "kept": 4,
+    "rejected_headlines": [
+      "- Rapaport",
+      "- Rapaport",
+      "- Rapaport"
+    ]
+  },
+  {
+    "source": "jck",
+    "status": "ok",
+    "provider": "google_news",
+    "feed_items": 13,
+    "in_window": 5,
+    "kept": 0,
+    "rejected_headlines": [
+      "100 Years On, Why George Daniels Still Matters to Watch Fanatics",
+      "Jewelry Wish List: Our Editors Share Their Holiday Picks",
+      "New Year’s Eve Jewelry: Diamonds and Gemstones Worth Pulling Out of the Vault",
+      "\"Blood Diamond\" Turns 20 With the Conflict Diamond Definition Still Unresolved",
+      "Jennifer Tilly Named 2027 GEM Award for Jewelry Style Honoree"
+    ]
+  },
+  {
+    "source": "national_jeweler",
+    "status": "ok",
+    "provider": "google_news",
+    "feed_items": 48,
+    "in_window": 5,
+    "kept": 0,
+    "rejected_headlines": [
+      "Gemfields Second ‘Trade Select’ Ruby Auction Totals $24M",
+      "Belonging @ Couture Accepting Applications for 2027",
+      "Wrist Aficionado Debuts New Madison Avenue Flagship",
+      "Diamond Club West Coast Honors 2026 Award Winners",
+      "Amanda’s Style File: Oversized Studs Are Having a Moment"
+    ]
+  },
+  {
+    "source": "idex",
+    "status": "ok",
+    "provider": "google_news",
+    "feed_items": 8,
+    "in_window": 1,
+    "kept": 1,
+    "rejected_headlines": []
+  },
+  {
+    "source": "jewellery_outlook",
+    "status": "ok",
+    "provider": "google_news",
+    "feed_items": 4,
+    "in_window": 1,
+    "kept": 1,
+    "rejected_headlines": []
+  },
+  {
+    "source": "usa",
+    "status": "ok",
+    "provider": "google_news",
+    "feed_items": 50,
+    "in_window": 10,
+    "kept": 0,
+    "rejected_headlines": [
+      "Southern District Of New York Denies Motion To Dismiss Putative Securities Class Action Against Diamond Jewelry Retailer, Finding Sufficient Allegations Of False Misstatements Regarding Credit Portfolio And Sexual Harassment Litigation",
+      "Could Grand Theft Auto VI lead to more jewelry crime?",
+      "New foundation aims to secure Argyle pink diamond legacy",
+      "India Trade Deal Could Make Natural Gemstones Duty-Free: AGTA",
+      "India-US Trade Deal Sets New Tariff Terms for US Gems and Jewellery Market",
+      "Palmonas Opens Its First Store in Bathinda, Marking Its Fifth in Punjab",
+      "Gemfields Second ‘Trade Select’ Ruby Auction Totals $24M",
+      "Alyce Jewels Launches Ready-to-Ship Lab-Grown Diamond Jewelry Collection",
+      "Ateliq launches an AI stylist and twelve AI agents for fashion and jewellery brands",
+      "Chandukaka Saraf Jewels Celebrates the Joy of Sparkle with Its Exclusive Diamond Jewellery Fest"
+    ]
+  },
+  {
+    "source": "belgium",
+    "status": "ok",
+    "provider": "google_news",
+    "feed_items": 6,
+    "in_window": 3,
+    "kept": 0,
+    "rejected_headlines": [
+      "India Trade Deal Could Make Natural Gemstones Duty-Free: AGTA",
+      "Eurostar finally has a new destination. I was on board the inaugural service to Antwerp"
+    ]
+  },
+  {
+    "source": "india",
+    "status": "ok",
+    "provider": "google_news",
+    "feed_items": 36,
+    "in_window": 8,
+    "kept": 3,
+    "rejected_headlines": [
+      "India’s Polished Exports Slide 20% in November",
+      "India-US trade deal could bring back the sparkle to India's $10 billion jewellery export ambitions",
+      "India-EU FTA: Gems and jewellery exporters to see biggest bump in business as 'mother of all...",
+      "FTA Gives Booster Shot To India’s Labour-Intensive Exports To EU"
+    ]
+  },
+  {
+    "source": "dubai",
+    "status": "ok",
+    "provider": "google_news",
+    "feed_items": 23,
+    "in_window": 8,
+    "kept": 2,
+    "rejected_headlines": [
+      "Desert Diamond Announces Personal Paint Protection Film Discounts in Dubai Until 15 January 2027",
+      "Van Cleef & Arpels to showcase Middle Eastern jewellery talent",
+      "BLACKPINK’s Lisa turns heads in a dreamy blush-pink floral gown by Gaurav Gupta and Bvlgari diamonds at D",
+      "Empower Named Diamond Sponsor Of International District Energy Association Conferences And Exhibitions",
+      "Meydan’s Festive Friday Draws International Challenge Across Feature Races",
+      "Sky Gold & Diamonds completes ₹153 crore investment in Prithvi Gems"
+    ]
+  },
+  {
+    "source": "israel",
+    "status": "ok",
+    "provider": "google_news",
+    "feed_items": 19,
+    "in_window": 7,
+    "kept": 0,
+    "rejected_headlines": [
+      "Morocco’s landmark move to name first-ever ambassador to Israel prompts calls for new protests",
+      "Israeli strikes ongoing in Gaza despite Eisenkot’s new government",
+      "Could Grand Theft Auto VI lead to more jewelry crime?",
+      "Liberia considers joining stabilization force for Gaza after delegation visits Israel",
+      "Israel PM Eisenkot appoints veteran diplomat Shalom Turgeman as diplomatic advisor",
+      "‘Rednecks Support Palestine’ Activist Patrick Rozas Really Trucked Himself"
+    ]
+  },
+  {
+    "source": "prices",
+    "status": "ok",
+    "provider": "google_news",
+    "feed_items": 19,
+    "in_window": 4,
+    "kept": 0,
+    "rejected_headlines": [
+      "India’s Polished Exports Slide 20% in November",
+      "3 years on, SDB struggling to find its sparkle",
+      "Diamonds To Drugs: What The US Deal Delivers - News Today | First with the news"
+    ]
+  },
+  {
+    "source": "supply",
+    "status": "ok",
+    "provider": "google_news",
+    "feed_items": 3,
+    "in_window": 1,
+    "kept": 0,
+    "rejected_headlines": [
+      "Lucara Diamond Corp. (LUC.TO) Stock Price, News, Quote & History"
+    ]
+  },
+  {
+    "source": "demand",
+    "status": "ok",
+    "provider": "google_news",
+    "feed_items": 14,
+    "in_window": 4,
+    "kept": 2,
+    "rejected_headlines": [
+      "New foundation aims to secure Argyle pink diamond legacy",
+      "Palmonas Opens Its First Store in Bathinda, Marking Its Fifth in Punjab"
+    ]
+  },
+  {
+    "source": "policy",
+    "status": "ok",
+    "provider": "google_news",
+    "feed_items": 51,
+    "in_window": 8,
+    "kept": 0,
+    "rejected_headlines": [
+      "\"Blood Diamond\" Turns 20 With the Conflict Diamond Definition Still Unresolved",
+      "India-US Trade Deal Sets New Tariff Terms for US Gems and Jewellery Market",
+      "Could Grand Theft Auto VI lead to more jewelry crime?",
+      "Diamonds To Drugs: What The US Deal Delivers - News Today | First with the news",
+      "India-US trade deal could bring back the sparkle to India's $10 billion jewellery export ambitions"
+    ]
+  }
+]

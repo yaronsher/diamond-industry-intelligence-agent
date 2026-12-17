@@ -1,0 +1,31 @@
+# Diamond news candidates | 2026-12-17
+
+Collection state: sources_responded. Lookback: 24 hours. Stories kept: 13.
+Headlines only. The email step verifies each story before using it.
+
+- **'India-USA Trade Pact to Boost Gujarat Exports': GCCI PresidentGCCI expects gains for diamond, textile, pharma, chemical and ceramic sectors as tariff competitiveness improves** (Dailyhunt)
+  https://news.google.com/rss/articles/CBMi9wJBVV95cUxONXIyeGgyZ3Bsa0ZuNzRmclZTVmpPTWowaTAzMTR1MWU4cV9xUDhGMGtkQV9kbHZjMVdCWW5idDJ2a2lRN1JOSFhyeG0zZlRxX29JSGV6czlKSzBjM19OZV9YT0FlSnpfeHlfTG9ja2hUVldnT00xNlI2LXctbm9YRnR1N0c2YThYeW0zbGVTbnM0RmFRZjFVR3RrT3ktbWhZc1NOMWtCNmFLVFNxR3dZdkpQLUppZ1RWSDNIbm9MS0lDQXJGNmVwU3RLaFJpalB5Y0prcEtlbUhITVNDRXA2VXFud3gwdE5PbWNWMlVDOF8xcmNRZGd0dGxnTDgxM3Vxa3NieTh0LWd6dzhBeHdtc1c3NFhlN1g5cUJ3bnFYR2ZJRFZ5UlhwRXNvSl9CY0w2TndzWVN6R01BWWFFOWdrcHQ2djFqSmw2NW01eV9idDN3SE95b0dkaFk2dnlnUzBKUUEzYWU0MG0yeXppdWdTaFdnQjgtOEE?oc=5
+- **Israel Diamond Exchange Urges New Prime Minister to Seek US Tariff Exemption** (Rapaport)
+  https://news.google.com/rss/articles/CBMipgFBVV95cUxONlRVX2cwSXcwLTBRT3hZR0JEV3M0OVVZU3BIeW9SOUhUVVpJcWpVSzk0NUxlbFpUcGJYZFE2TTZqOURmSUVtSUxtT1FxNEFTX2lSZjBIZzQ1Q2o5RWlLakpaV0dpakNNZ1VrMXNGbDRWc3pWWnJIakZhVHRwQ25nQ055VHh0aXpDREdOcjQ4OXpsVTZGYlRTTV9uNE1ScjdsdDJHT0hR?oc=5
+- **India’s Polished Exports Slide 20% in November** (Rapaport)
+  https://news.google.com/rss/articles/CBMie0FVX3lxTE1DTDRKOV81S1hkUHZZZ3J4MGgydW1sSU83eWRHUllGanFJeVVhTng0N0szd3RNbEZnV1dEX2J4NmNMbDZOYVp4aVR3Zk5adG5ubkVpdmNkcUNLWERjTGhzdmswWXQzQl9uSDlfbld5OHI4cWRLRFlyTFkxQQ?oc=5
+- **Conflict of Interest Rocks De Beers Takeover** (Botswana Gazette)
+  https://news.google.com/rss/articles/CBMijAFBVV95cUxOUFVPUm12ZjdkaWloNHpaT1B3MG9UdzlqbldEM0s0NFN3elRYeEVHOWJ0SzhNZnhYSDJHUFhPUTBvU2tfWXFiX2dpZUxJNlZSaVhMaVJTOWQ3cmdoaWRqVjZQTlNPeW92aV9MTFZ1V3JteGFPNmtQUzhIN3RwZkYwTU9WeUlsUmpfMWtKcA?oc=5
+- **Lucara’s Karowe Underground Project to Reach Full Production in 2028** (Rapaport)
+  https://news.google.com/rss/articles/CBMimgFBVV95cUxQcmNuR3ZCUXJ3YVNQY0I3OWxqMEpXRzU0c2hsQUhBTVdRZG40cDQwMnIyWUJrTXdCbGhObXdlaklEdThCU1BDZWxsQ21UdVhNUEFQOG14LUZrVjFNSURCSnl0UHJIdDExV1FvN0FhMF95cW8yN3F6YkxwR1owdWpjQmhWaTkxcW1HQ2RuWDJwcVFUWHhnZUVsWVNB?oc=5
+- **India's Natural Diamond Exports Fall 20% in November** (IDEX Online Diamond Index)
+  https://news.google.com/rss/articles/CBMiW0FVX3lxTE9pSXNXM0xVcU9UMU5PNVdWY2k4c0l5SElvbTFQNEY3RDhVSVlrSWRfZHdDQTJPRUZJcFVhcXJIVzRMQUhNdUJYcm15YWZhYjdXdTFHZUpsNEY5QW8?oc=5
+- **India-US Trade Deal Brings Hope for Surat Diamond Industry After Three Years of Slowdown** (Connect Gujarat -)
+  https://news.google.com/rss/articles/CBMitwFBVV95cUxNZVR5SzN1aEcwd1l4Q2xmOERNXzlNbUVXa3h4bTRlYkx4NVowNDhUc0lyNzNRSjl5VzZLdTQzbzdBbkpLTlZCV0YwSVZHb3pDNVhVcERPcmNnZ3ltM2RPTTVZRzNNNER1QkJGYW5RNGotRzJQNUFTSEdWT3oydnpsQUloSDQtTDAwX0RvRWYyYl9kVnNYYmxydjkwWlFYcjVPc3FiUG5WOGtuS1BIU0xoRlMyWEJ6R2s?oc=5
+- **Tanishq launches Festival of Diamonds in the UAE, celebrating the enduring appeal of natural diamonds** (Zawya)
+  https://news.google.com/rss/articles/CBMi9AFBVV95cUxQSWE2VXZWZUFQREp0Y1AybmRzMFhQZnRpb1ZLeFJZcmo0cmxiVTlHSGw4TmtyYkZzWFhMSVkzdmhIZlM2OHo1NkhMaXp1WmVHSGx1QjB2THVjMV9ESEJuMF9VQUxOWkRQR0ZnWnV2QUhOZlMxU2pIdFU5bXBsTktZQ3B2RkpER096Q29jSjRGUkhLOTV5SnlCRVpoNGFZOFpnaVhxRllXMzZOVDBXRUlDeFFaQ3BrVDItUmh0b2JpWEdpRFRKa1J2VEtBcHVlSUVGNUZ6ZW5LWUVOMHN5VUZNTDM5QWtEbFF1Q1BrNTU2RjdmV0M3?oc=5
+- **India-US Trade Pact May Boost Gujarat’s Diamond, Textile and Pharma Exports** (India Business Trade)
+  https://news.google.com/rss/articles/CBMiqwFBVV95cUxQN3VZenp2N2RJb00zUXV2dmtNdWU2TjNYSmloWndCeFVRSlY4YUw1MlduSEFXM1Q0b3d1QlVHOVlTZ1BkN3ZEajZNZzlUOF9Zb1NWOXYwSlJ4OFNyZkVzT0had0VZLUtJaFk2U3JlRnNBekVRZkZyc2UzSEtESGJ6SU9FdkxIU0ZzVWJtTnQ2TjNwcndHbjZqRlR5S2h5aTlCWDM5c0FGNmpCRjA?oc=5
+- **Limelight Lab Grown Diamonds Opens 7th Store in Hyderabad** (Indian Retailer)
+  https://news.google.com/rss/articles/CBMisAFBVV95cUxQQzJPWDBmX2FBNGRnaW5BM2J4X0NGaUU4bW1EdUpWdm95ckkxaEZpbGdBMVlmd2pOUlUxVmZReHlkR2x3Mmc0M21oaFY5N0MwSHlURzlpaURqSURtck5pVDRKS1FJVkpER0oxalRkS25lVUVtUkJ2bHlpY0V6dW9vNjVQMngtcmFRMUhUNkFMMkxCLUEtXzRuVTlUV3lzNUw1Rng4SWRuNy1fOEFHWm5OWg?oc=5
+- **AWARDS – Diamond Club West Coast closes out 2026 with holiday celebration at the Hotel Clark** (Jewellery Outlook)
+  https://news.google.com/rss/articles/CBMivAFBVV95cUxPYUg0T3F5YWZKQ1ZuZU1pNFVwVFM0cjBLdW1HVmFGUFViQTNDcFd1WUI4dEV1MTU3dUNDTU5iVFYyOU1sTDNESzJoaEp2a1Z2TE12S2JDMnJxYVQzUzhPTUgySFJZVkw0QlJKMFNMMFlTSmJVczNyU0Q4dWItSndrMkhtcVFwc0pjaXQtS3RnZ19tZm1zQVhxZ1R3cVlHdDh0MjFtT2Fsa2cyN0trY3paQVltd3c5V2pSekhOcg?oc=5
+- **Desert Diamond Announces Favourable Personal Car Wrapping Discounts in Dubai Until 15 January 2027** (StreetInsider)
+  https://news.google.com/rss/articles/CBMi7gFBVV95cUxQT3pmbHl1blRMUXhFMzhkVmR4NWh5a25XbmFrRFo3TWtpa3RaNk5VSkZ2TlJtSlpQa3VUUGNLZFJmeTU5cTFVWmk2RzZZbS1uaGRMTWdxZ0dsZ3lhU001QmlHdG1kZ3JwTDd1dHBjcFpGWXZ6T0ExZmkwZjZ6LWZuU3dGZ3N3bkQ5a0YxWkV5MVlXNFRZUXZXMWd4SFFmeUJ2Yms5Mmt3a1dDbl85UEwyQUhBZXUwaERoblEyQ3FhdWtwX1dBTWl6UlQxcEdJSDhueEhlTnoxNEQ1T09BRC1NbWZVYzdXVzlRajF6YlNn?oc=5
+- **IPO Values Indian Lab-Grown Producer at Nearly $1B – Reports** (Rapaport)
+  https://news.google.com/rss/articles/CBMijAFBVV95cUxNdDJSTG9DWUg5QWRtUWxVdFNCQnFkcG1wNzJ6YmxtaENTcXBkUlVRejBQOXNyak5sNTRCUGgzTVJOSkFYeXlEZGZQOWVmZHBONjNqazlzX2FRc1hfcm1Wa3R2MHp0QXM2VTlhWXYzSkFxSEdNUHN4a212c2JpQk9rQkNFVDdNcFUtd3oxWA?oc=5
