@@ -56,8 +56,16 @@ def google_url(query: str) -> str:
 
 def bing_url(query: str) -> str:
     q = " ".join(w for w in query.split() if not w.startswith("when:"))
+    # Newest first: Bing's default order is relevance, which returns years-old items.
     return "https://www.bing.com/news/search?" + urllib.parse.urlencode(
-        {"q": q, "format": "rss"})
+        {"q": q, "format": "rss", "qft": 'sortbydate="1"', "setlang": "en"})
+
+
+def bing_target(link: str) -> str:
+    """Bing wraps each story in a click-tracking link; return the publisher's URL."""
+    query = urllib.parse.parse_qs(urllib.parse.urlsplit(link).query)
+    target = (query.get("url") or [""])[0]
+    return target if target.startswith(("https://", "http://")) else link
 
 
 def parse_date(raw: str | None) -> datetime | None:
@@ -86,6 +94,12 @@ def parse_feed(content: bytes, provider: str) -> list[dict]:
         src = item.find("source")
         publisher = (src.text or "").strip() if src is not None else ""
         publisher_url = src.get("url", "") if src is not None else ""
+        if provider == "bing":
+            link = bing_target(link)
+            publisher_url = link
+            for child in item:
+                if child.tag.endswith("Source") and (child.text or "").strip():
+                    publisher = child.text.strip()
         if provider == "google" and publisher and title.endswith(" - " + publisher):
             title = title[: -len(publisher) - 3].strip()
         items.append({
@@ -96,18 +110,20 @@ def parse_feed(content: bytes, provider: str) -> list[dict]:
     return items
 
 
-def read_source(source: dict) -> tuple[list[dict], str]:
-    """Google News first (two tries), then Bing News. Returns items and provider."""
+def read_source(source: dict) -> tuple[list[dict], str, str]:
+    """Google News first (two tries), then Bing News.
+    Returns items, provider and the Google error that caused a fallback (if any)."""
     errors = []
     for attempt in range(2):
         try:
-            return parse_feed(fetch(google_url(source["query"])), "google"), "google_news"
+            return parse_feed(fetch(google_url(source["query"])), "google"), "google_news", ""
         except (urllib.error.URLError, TimeoutError, ET.ParseError, OSError) as exc:
             errors.append(f"Google News: {exc}"[:160])
             if attempt == 0:
                 time.sleep(2)
     try:
-        return parse_feed(fetch(bing_url(source["query"])), "bing"), "bing_news"
+        return (parse_feed(fetch(bing_url(source["query"])), "bing"), "bing_news",
+                "; ".join(errors))
     except (urllib.error.URLError, TimeoutError, ET.ParseError, OSError) as exc:
         errors.append(f"Bing News: {exc}"[:160])
     raise RuntimeError("; ".join(errors))
@@ -121,7 +137,7 @@ def collect(sources: list[dict], start: datetime, end: datetime):
             statuses.append({"source": source["id"], "status": "disabled"})
             continue
         try:
-            items, provider = read_source(source)
+            items, provider, google_error = read_source(source)
         except RuntimeError as exc:
             statuses.append({"source": source["id"], "status": "error", "error": str(exc)})
             continue
@@ -130,9 +146,9 @@ def collect(sources: list[dict], start: datetime, end: datetime):
         in_window = kept_here = 0
         rejected = []
         for item in items:
-            if not item["title"] or not item["url"].startswith("https://"):
+            if not item["title"] or not item["url"].startswith(("https://", "http://")):
                 continue
-            if domains and provider == "google_news" and not domain_ok(item["publisher_url"], domains):
+            if domains and not domain_ok(item["publisher_url"], domains):
                 continue
             if item["published"] is None or not (start <= item["published"] <= end):
                 continue
@@ -152,18 +168,21 @@ def collect(sources: list[dict], start: datetime, end: datetime):
                 "source_name": item["publisher"] or source["name"],
                 "url": item["url"],
                 "link_kind": ("Google News story link (not the publisher's direct URL)"
-                              if provider == "google_news" else "Bing News link"),
+                              if provider == "google_news" else "Publisher's direct URL (via Bing News)"),
                 "published_at": item["published"].isoformat(),
                 "found_by": source["id"],
                 "markets": [m for m, words in MARKETS.items() if any(w in text for w in words)]
                            or ([source["market"]] if source.get("market") else []),
                 "priority_score": score,
             }
-        statuses.append({
+        status = {
             "source": source["id"], "status": "ok", "provider": provider,
             "feed_items": len(items), "in_window": in_window, "kept": kept_here,
             "rejected_headlines": rejected,
-        })
+        }
+        if google_error:
+            status["google_error"] = google_error
+        statuses.append(status)
     articles = sorted(kept.values(), key=lambda a: (-a["priority_score"], a["published_at"]))
     return articles, statuses
 
