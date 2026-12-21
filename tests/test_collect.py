@@ -107,6 +107,23 @@ class BingFallbackTests(unittest.TestCase):
         self.assertEqual(articles[0]["url"], "https://rapaport.com/news/fair-sentiment/")
         self.assertEqual(articles[0]["source_name"], "Rapaport")
 
+    def test_google_skipped_after_two_failures(self):
+        now = datetime.now(timezone.utc)
+        sources = [{"id": f"s{i}", "name": f"S{i}", "query": f"diamond q{i}"} for i in range(5)]
+        google_calls = []
+
+        def fake_fetch(url, timeout=15):
+            if "news.google.com" in url:
+                google_calls.append(url)
+                raise collect.urllib.error.URLError("timed out")
+            return bing_feed(now)
+
+        with mock.patch.object(collect, "fetch", fake_fetch), \
+                mock.patch.object(collect.time, "sleep", lambda s: None):
+            collect.collect(sources, now - timedelta(hours=24), now)
+        # two tries each for the first two feeds, then Google is not asked again
+        self.assertEqual(len(google_calls), 4)
+
 
 if __name__ == "__main__":
     unittest.main()
