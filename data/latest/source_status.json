@@ -2,17 +2,25 @@
   {
     "source": "rapaport",
     "status": "ok",
-    "provider": "bing_news",
-    "feed_items": 12,
-    "in_window": 0,
+    "provider": "google_news",
+    "feed_items": 62,
+    "in_window": 7,
     "kept": 0,
-    "rejected_headlines": []
+    "rejected_headlines": [
+      "Rapaport’s Heard on the Street Dives into a Diamond’s Resale Value",
+      "US Actress’s 24ct. Diamond Nabs over Half a Million at Auction",
+      "Demand in Key Markets Drives Swiss Watch Export Gains",
+      "Signet Jewelers’ Chief Operating and Financial Officer to Exit",
+      "Polished Archives",
+      "Mining Archives",
+      "- Rapaport"
+    ]
   },
   {
     "source": "jck",
     "status": "ok",
-    "provider": "bing_news",
-    "feed_items": 12,
+    "provider": "google_news",
+    "feed_items": 4,
     "in_window": 0,
     "kept": 0,
     "rejected_headlines": []
@@ -20,8 +28,8 @@
   {
     "source": "national_jeweler",
     "status": "ok",
-    "provider": "bing_news",
-    "feed_items": 11,
+    "provider": "google_news",
+    "feed_items": 24,
     "in_window": 0,
     "kept": 0,
     "rejected_headlines": []
@@ -29,17 +37,17 @@
   {
     "source": "idex",
     "status": "ok",
-    "provider": "bing_news",
-    "feed_items": 7,
-    "in_window": 0,
-    "kept": 0,
+    "provider": "google_news",
+    "feed_items": 2,
+    "in_window": 1,
+    "kept": 1,
     "rejected_headlines": []
   },
   {
     "source": "jewellery_outlook",
     "status": "ok",
-    "provider": "bing_news",
-    "feed_items": 0,
+    "provider": "google_news",
+    "feed_items": 4,
     "in_window": 0,
     "kept": 0,
     "rejected_headlines": []
@@ -47,16 +55,22 @@
   {
     "source": "usa",
     "status": "ok",
-    "provider": "bing_news",
-    "feed_items": 7,
-    "in_window": 0,
+    "provider": "google_news",
+    "feed_items": 40,
+    "in_window": 5,
     "kept": 0,
-    "rejected_headlines": []
+    "rejected_headlines": [
+      "Judge the Jewels: Lily James Wears a 204-Carat Chopard Diamond Necklace at Fashion Trust Arabia 2026",
+      "Graff Sets 12.93 Carats of Butterflies Loose in Two Rows Around One Necklace",
+      "Kith x The Lord of the Rings Casts Elijah Wood for the Fellowship's 25th Anniversary on December 21",
+      "Dubai Police traces stolen diamonds from UAE gold souk to a trading firm in Hong Kong",
+      "India's 10 Popular Jewellery Brands: Founders, Owners and Headquarters Explained"
+    ]
   },
   {
     "source": "belgium",
     "status": "ok",
-    "provider": "bing_news",
+    "provider": "google_news",
     "feed_items": 7,
     "in_window": 0,
     "kept": 0,
@@ -65,44 +79,71 @@
   {
     "source": "india",
     "status": "ok",
-    "provider": "bing_news",
-    "feed_items": 11,
-    "in_window": 0,
+    "provider": "google_news",
+    "feed_items": 26,
+    "in_window": 5,
     "kept": 0,
-    "rejected_headlines": []
+    "rejected_headlines": [
+      "Agra Shoes To Surat Diamonds: PM Modi Says Trade Deals Are About Aspirations Of India's Global Market Push",
+      "The Jewelry Wire Sunday list of links (week of Dec. 20)",
+      "Botswana Trade Deficit Hits P3,987 Million in October 2026 - News and Statistics",
+      "From Agra shoes to Surat diamonds: PM Modi says trade deals carry India’s global aspirations",
+      "From Agra shoes to Surat diamonds: PM Modi says trade deals carry India's global aspirations"
+    ]
   },
   {
     "source": "dubai",
     "status": "ok",
-    "provider": "bing_news",
-    "feed_items": 10,
-    "in_window": 0,
+    "provider": "google_news",
+    "feed_items": 13,
+    "in_window": 7,
     "kept": 0,
-    "rejected_headlines": []
+    "rejected_headlines": [
+      "Dubai Police traces stolen diamonds from UAE gold souk to a trading firm in Hong Kong",
+      "Is your diamond truly natural: Tanishq Urges You to Test Your Diamonds and Know for Sure",
+      "GENESIS SELECTS DUBAI'S DMCC TO BUILD SOVEREIGN DIGITAL LUXURY",
+      "Dubai Police recover stolen diamond rings worth AED 45 million from Hong Kong",
+      "Dubai Police Recover 5 Stolen Diamond Rings Worth Dh40 Million From Hong Kong",
+      "LATEST MOBILE PHONES",
+      "LATEST MOBILE PHONES"
+    ]
   },
   {
     "source": "israel",
     "status": "ok",
-    "provider": "bing_news",
-    "feed_items": 5,
-    "in_window": 0,
+    "provider": "google_news",
+    "feed_items": 26,
+    "in_window": 8,
     "kept": 0,
-    "rejected_headlines": []
+    "rejected_headlines": [
+      "New Israeli leader heads to Florida to rebuild US support at high-stakes meeting with Trump",
+      "The Jewelry Wire Sunday list of links (week of Dec. 20)",
+      "A baby dies of hypothermia in Gaza, and other Mideast news",
+      "Israel’s prime minister condemns anti-government protest that turned violent",
+      "Israeli city celebrates interfaith holiday even as Arab-Jewish tensions escalate",
+      "Hezbollah supporters rally in Beirut in biggest anti-government protest in weeks",
+      "Israel protests: Eisenkot vows to stop political violence as Golan warns against “Netanyahu intifada”",
+      "Précieux Solitaire Diamond Ring"
+    ]
   },
   {
     "source": "prices",
     "status": "ok",
-    "provider": "bing_news",
-    "feed_items": 4,
-    "in_window": 0,
+    "provider": "google_news",
+    "feed_items": 7,
+    "in_window": 3,
     "kept": 0,
-    "rejected_headlines": []
+    "rejected_headlines": [
+      "Agra Shoes To Surat Diamonds: PM Modi Says Trade Deals Are About Aspirations Of India's Global Market Push",
+      "Anjali LabTech Limited IPO prices growth at 45 times FY26 earnings",
+      "From Agra shoes to Surat diamonds: PM Modi says trade deals carry India's global aspirations"
+    ]
   },
   {
     "source": "supply",
     "status": "ok",
-    "provider": "bing_news",
-    "feed_items": 6,
+    "provider": "google_news",
+    "feed_items": 0,
     "in_window": 0,
     "kept": 0,
     "rejected_headlines": []
@@ -110,19 +151,26 @@
   {
     "source": "demand",
     "status": "ok",
-    "provider": "bing_news",
-    "feed_items": 12,
-    "in_window": 0,
+    "provider": "google_news",
+    "feed_items": 13,
+    "in_window": 2,
     "kept": 0,
-    "rejected_headlines": []
+    "rejected_headlines": [
+      "A new class of diamonds — manufactured, cheap, and nearly perfect — is upending the internet. Should you buy in? Our Wirecutter journalist investigated.",
+      "Level up your look with some new jewellery"
+    ]
   },
   {
     "source": "policy",
     "status": "ok",
-    "provider": "bing_news",
-    "feed_items": 0,
-    "in_window": 0,
+    "provider": "google_news",
+    "feed_items": 17,
+    "in_window": 3,
     "kept": 0,
-    "rejected_headlines": []
+    "rejected_headlines": [
+      "A baby dies of hypothermia in Gaza, and other Mideast news",
+      "Canada slaps tariff on some imports containing Russian steel, aluminum",
+      "Jaipur’s centuries-old jewellery legacy shines globally as hopes of US tariff relief lift India’s gemstone export sector"
+    ]
   }
 ]
