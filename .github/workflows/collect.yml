@@ -1,8 +1,19 @@
 name: Diamond news - free briefing (Sun-Thu)
 
 on:
+  # GitHub starts scheduled runs on a best-effort basis and sometimes skips or
+  # delays them, so there are backup times. Each run after a successful
+  # collection that day stops straight away.
   schedule:
     - cron: '17 4 * * 0-4'
+      timezone: 'Asia/Jerusalem'
+    - cron: '17 5 * * 0-4'
+      timezone: 'Asia/Jerusalem'
+    - cron: '17 6 * * 0-4'
+      timezone: 'Asia/Jerusalem'
+    - cron: '17 7 * * 0-4'
+      timezone: 'Asia/Jerusalem'
+    - cron: '17 8 * * 0-4'
       timezone: 'Asia/Jerusalem'
   workflow_dispatch:
     inputs:
@@ -25,13 +36,25 @@ jobs:
     steps:
       - uses: actions/checkout@v5
 
+      - name: Skip if today's news is already collected
+        id: done
+        run: |
+          today=$(TZ=Asia/Jerusalem date +%Y-%m-%d)
+          if [ "${{ github.event_name }}" = "schedule" ] && grep -q "\"israel_date\": \"$today\"" data/latest/collection_status.json 2>/dev/null; then
+            echo "Already collected today ($today); nothing to do."
+            echo "skip=true" >> "$GITHUB_OUTPUT"
+          fi
+
       - name: Check the filter still behaves
+        if: steps.done.outputs.skip != 'true'
         run: python3 -m unittest discover -s tests -q
 
       - name: Collect news
+        if: steps.done.outputs.skip != 'true'
         run: python3 -m src.collect ${{ inputs.hours && format('--hours {0}', inputs.hours) || '' }}
 
       - name: Save today's files to the repository
+        if: steps.done.outputs.skip != 'true'
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
