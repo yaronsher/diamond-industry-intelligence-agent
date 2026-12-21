@@ -1,0 +1,128 @@
+[
+  {
+    "source": "rapaport",
+    "status": "ok",
+    "provider": "bing_news",
+    "feed_items": 12,
+    "in_window": 0,
+    "kept": 0,
+    "rejected_headlines": []
+  },
+  {
+    "source": "jck",
+    "status": "ok",
+    "provider": "bing_news",
+    "feed_items": 12,
+    "in_window": 0,
+    "kept": 0,
+    "rejected_headlines": []
+  },
+  {
+    "source": "national_jeweler",
+    "status": "ok",
+    "provider": "bing_news",
+    "feed_items": 11,
+    "in_window": 0,
+    "kept": 0,
+    "rejected_headlines": []
+  },
+  {
+    "source": "idex",
+    "status": "ok",
+    "provider": "bing_news",
+    "feed_items": 7,
+    "in_window": 0,
+    "kept": 0,
+    "rejected_headlines": []
+  },
+  {
+    "source": "jewellery_outlook",
+    "status": "ok",
+    "provider": "bing_news",
+    "feed_items": 0,
+    "in_window": 0,
+    "kept": 0,
+    "rejected_headlines": []
+  },
+  {
+    "source": "usa",
+    "status": "ok",
+    "provider": "bing_news",
+    "feed_items": 7,
+    "in_window": 0,
+    "kept": 0,
+    "rejected_headlines": []
+  },
+  {
+    "source": "belgium",
+    "status": "ok",
+    "provider": "bing_news",
+    "feed_items": 7,
+    "in_window": 0,
+    "kept": 0,
+    "rejected_headlines": []
+  },
+  {
+    "source": "india",
+    "status": "ok",
+    "provider": "bing_news",
+    "feed_items": 11,
+    "in_window": 0,
+    "kept": 0,
+    "rejected_headlines": []
+  },
+  {
+    "source": "dubai",
+    "status": "ok",
+    "provider": "bing_news",
+    "feed_items": 10,
+    "in_window": 0,
+    "kept": 0,
+    "rejected_headlines": []
+  },
+  {
+    "source": "israel",
+    "status": "ok",
+    "provider": "bing_news",
+    "feed_items": 5,
+    "in_window": 0,
+    "kept": 0,
+    "rejected_headlines": []
+  },
+  {
+    "source": "prices",
+    "status": "ok",
+    "provider": "bing_news",
+    "feed_items": 4,
+    "in_window": 0,
+    "kept": 0,
+    "rejected_headlines": []
+  },
+  {
+    "source": "supply",
+    "status": "ok",
+    "provider": "bing_news",
+    "feed_items": 6,
+    "in_window": 0,
+    "kept": 0,
+    "rejected_headlines": []
+  },
+  {
+    "source": "demand",
+    "status": "ok",
+    "provider": "bing_news",
+    "feed_items": 12,
+    "in_window": 0,
+    "kept": 0,
+    "rejected_headlines": []
+  },
+  {
+    "source": "policy",
+    "status": "ok",
+    "provider": "bing_news",
+    "feed_items": 0,
+    "in_window": 0,
+    "kept": 0,
+    "rejected_headlines": []
+  }
+]
