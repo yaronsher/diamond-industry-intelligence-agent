@@ -61,5 +61,52 @@ class CollectorTests(unittest.TestCase):
             self.assertFalse((data / "2000-01-01").exists())
 
 
+def bing_feed(now):
+    recent = format_datetime(now - timedelta(hours=2))
+    old = format_datetime(now - timedelta(days=4000))
+    def item(title, when, target):
+        link = ("http://www.bing.com/news/apiclick.aspx?ref=FexRss&amp;aid=&amp;url="
+                + target.replace(":", "%3a").replace("/", "%2f") + "&amp;mkt=en-ww")
+        return (f"<item><title>{title}</title><link>{link}</link>"
+                f"<pubDate>{when}</pubDate><News:Source>Rapaport</News:Source></item>")
+    return ("<?xml version='1.0'?><rss xmlns:News='https://www.bing.com/news' version='2.0'><channel>"
+            + item("Fair Sentiment at the Hong Kong Shows", recent, "https://rapaport.com/news/fair-sentiment/")
+            + item("Antwerp Banks Agree on Diamonds as Collateral", old, "https://www.reuters.com/x/")
+            + "</channel></rss>").encode()
+
+
+class BingFallbackTests(unittest.TestCase):
+    def test_google_down_bing_used(self):
+        now = datetime.now(timezone.utc)
+        sources = [{"id": "rapaport", "name": "Rapaport", "query": "site:rapaport.com when:3d",
+                    "trade_publisher": True, "domains": ["rapaport.com"]}]
+        seen = []
+
+        def fake_fetch(url, timeout=15):
+            seen.append(url)
+            if "news.google.com" in url:
+                raise collect.urllib.error.URLError("HTTP 503")
+            return bing_feed(now)
+
+        with tempfile.TemporaryDirectory() as tmp, \
+                mock.patch.object(collect, "fetch", fake_fetch), \
+                mock.patch.object(collect.time, "sleep", lambda s: None):
+            cfg = Path(tmp) / "sources.json"
+            cfg.write_text(json.dumps(sources))
+            data = Path(tmp) / "data"
+            collect.main(["--hours", "24", "--config", str(cfg), "--data", str(data)])
+            articles = json.loads((data / "latest" / "articles.json").read_text())
+            status = json.loads((data / "latest" / "source_status.json").read_text())[0]
+
+        self.assertIn("sortbydate", seen[-1])
+        self.assertNotIn("when%3A", seen[-1])
+        self.assertEqual(status["provider"], "bing_news")
+        self.assertIn("503", status["google_error"])
+        self.assertEqual(status["in_window"], 1)
+        self.assertEqual(articles[0]["title"], "Fair Sentiment at the Hong Kong Shows")
+        self.assertEqual(articles[0]["url"], "https://rapaport.com/news/fair-sentiment/")
+        self.assertEqual(articles[0]["source_name"], "Rapaport")
+
+
 if __name__ == "__main__":
     unittest.main()
