@@ -1,0 +1,216 @@
+[
+  {
+    "source": "rapaport",
+    "status": "ok",
+    "provider": "google_news",
+    "feed_items": 47,
+    "in_window": 3,
+    "kept": 1,
+    "rejected_headlines": [
+      "Gem Diamonds Gets $55M Infusion and 10 More Years on Its Letšeng Lease",
+      "- Rapaport"
+    ]
+  },
+  {
+    "source": "jck",
+    "status": "ok",
+    "provider": "google_news",
+    "feed_items": 7,
+    "in_window": 7,
+    "kept": 1,
+    "rejected_headlines": [
+      "This Savannah Jeweler Built a 17-Brand Watch Business in 4 Years",
+      "Diamonds Do Good to Honor Siegel, Borsheims, Landau at JCK 2027",
+      "Fourth-Generation Jeweler Amanda Simmons Joins Detroit’s Simmons & Clark",
+      "My Favorite Jewelry Collections of 2026",
+      "Rolex Warns Customers After Personal Data Is Stolen",
+      "Cold or Not, Snowflake Jewelry Is as Charming as Ever This Winter"
+    ]
+  },
+  {
+    "source": "national_jeweler",
+    "status": "ok",
+    "provider": "google_news",
+    "feed_items": 7,
+    "in_window": 4,
+    "kept": 0,
+    "rejected_headlines": [
+      "Episode 12: Sara Yood on Protecting Your IP",
+      "NAJA Announces 67th ‘Ace It’ Conference Lineup",
+      "Maryland, Virginia Jewelry Stores Hit by Quick Overnight Burglaries",
+      "Vram Shrinks ‘Movement V’ Collection for New Capsule"
+    ]
+  },
+  {
+    "source": "idex",
+    "status": "ok",
+    "provider": "google_news",
+    "feed_items": 4,
+    "in_window": 2,
+    "kept": 0,
+    "rejected_headlines": [
+      "Gem Diamonds Secures Future of Letseng",
+      "Brilliant Star Factory at a Standstill"
+    ]
+  },
+  {
+    "source": "jewellery_outlook",
+    "status": "ok",
+    "provider": "google_news",
+    "feed_items": 2,
+    "in_window": 0,
+    "kept": 0,
+    "rejected_headlines": []
+  },
+  {
+    "source": "usa",
+    "status": "ok",
+    "provider": "google_news",
+    "feed_items": 42,
+    "in_window": 29,
+    "kept": 1,
+    "rejected_headlines": [
+      "Maryland, Virginia Jewelry Stores Hit by Quick Overnight Burglaries",
+      "Chicago’s Gage Diamonds Lands Spot in MrBeast Video With Engagement Ring Sale",
+      "1926: Doniphan man steals ring for Christmas wedding",
+      "IGI D Show 2026 Showcased Over 500,000 Designs, Connecting India's Diamond Jewelry Trade",
+      "Jewelbox raises US $3.9 million to accelerate retail expansion, targets 40 stores across India",
+      "India's trade deals with US, EU, Canada could double textile, jewellery exports: Industry",
+      "V-Bazaar Opens 17 Stores Across 5 States",
+      "Gold, silver prices today, 22 December: Check retail rates of 24K, 22K, 18K gold, 999 fine silver—Chennai, Mumbai, Delhi",
+      "Gem Diamonds Extends Letšeng Lease and Refinances $54.6M - News and Statistics",
+      "Mociun Has Made Cluster Rings in Williamsburg for 20 Years and Still Sets Every Stone by Hand",
+      "Malabar Group Announces ₹200 Crore Five-Year CSR Plan for Keralam",
+      "Rajasthan gems and jewellery industry sees relief after India-US interim trade pact",
+      "Pernod Ricard India, Owner of Royal Stag and Blenders Pride, Eyes $1 Billion IPO",
+      "India’s Beauty and Wellness Industry in 2026: The Rise of Informed Consumers, Science-Led Products and Omnichannel Growth",
+      "Nexus Whitefield Expands Its Retail Portfolio with Just In Time Store",
+      "‘The Edit’ Showcases The Best Of Italian Jewelry Design And Manufacturing",
+      "NAJA Announces 67th ‘Ace It’ Conference Lineup",
+      "Jeweler Spreads Holiday Cheer In Newtown With Dinner, Diamonds And A Surprise",
+      "Sponsored: Explore Jewels on Hampton, a South St. Louis treasure trove offering custom jewelry, rare finds, and high payouts for valuables",
+      "Why do brands such as Apple, LEGO, Topgolf keep choosing Ridgeland, MS?",
+      "Windsor Fine Jewelers Continues 10th Green Box Season With Final 2026 Community Hunt",
+      "‘We lost that customer’: Michael Hill CEO opens up about past missteps",
+      "Vicenzaoro unveils January 2027 events programme",
+      "Anjali Lab Tech IPO subscribed nearly 18 times so far on Day 3. Check allotment date, brokerage reviews an",
+      "More From Retail Insider"
+    ]
+  },
+  {
+    "source": "belgium",
+    "status": "ok",
+    "provider": "google_news",
+    "feed_items": 6,
+    "in_window": 3,
+    "kept": 0,
+    "rejected_headlines": [
+      "Tariff relief in sight for Indian jewellery trade",
+      "Brilliant Star Factory at a Standstill",
+      "Gem Diamonds Extends Letšeng Lease and Refinances $54.6M - News and Statistics"
+    ]
+  },
+  {
+    "source": "india",
+    "status": "ok",
+    "provider": "google_news",
+    "feed_items": 18,
+    "in_window": 6,
+    "kept": 2,
+    "rejected_headlines": [
+      "Tariff relief in sight for Indian jewellery trade",
+      "Rajasthan gems and jewellery industry sees relief after India-US interim trade pact",
+      "India's trade deals with US, EU, Canada could double textile, jewellery exports: Industry",
+      "SEBI board to consider major market reforms at board meeting"
+    ]
+  },
+  {
+    "source": "dubai",
+    "status": "ok",
+    "provider": "google_news",
+    "feed_items": 20,
+    "in_window": 11,
+    "kept": 0,
+    "rejected_headlines": [
+      "Inside Diamond Country Club with Bernd Wiesberger",
+      "Jake Paul gifted 184 carat diamond necklace ahead of Cedric Doumbe showdown",
+      "Harrington heads for Austria",
+      "Is your diamond truly natural: Tanishq Urges You to Test Your Diamonds and Know for Sure",
+      "All that sparkles may not be natural: Tanishq invites consumers to test their diamonds",
+      "All that sparkles may not be natural: Tanishq invites consumers to test their diamonds",
+      "SHRM MENA STAR Awards 2026 Honours the Region’s Leading Organisations in HR Excellence and Workplace Transformation",
+      "Harry Winston illuminates the season of love with sparkling cluster rings and emerald timepieces #giftguide",
+      "Inside ENOC Service Station of the Future in Dubai featuring carbon fibre tree-inspired columns",
+      "LATEST MOBILE PHONES"
+    ]
+  },
+  {
+    "source": "israel",
+    "status": "ok",
+    "provider": "google_news",
+    "feed_items": 23,
+    "in_window": 3,
+    "kept": 0,
+    "rejected_headlines": [
+      "New Israeli leader heads to Florida to rebuild US support at high-stakes meeting with Trump",
+      "Israel’s new prime minister discusses Gaza peace plan before trip to US for a meeting with Trump",
+      "Israel PM rejects Netanyahus claim that new government cancelled planned strike on Iran, calls it lies and falsehoods"
+    ]
+  },
+  {
+    "source": "prices",
+    "status": "ok",
+    "provider": "google_news",
+    "feed_items": 10,
+    "in_window": 4,
+    "kept": 0,
+    "rejected_headlines": [
+      "Hemo Organic seeks approval for diamond and realty entry",
+      "Gem Diamonds Extends Letšeng Lease and Refinances $54.6M - News and Statistics",
+      "Hemo Organic Limited seeks Rs 13.56 crore for diamond capital",
+      "Anjali LabTech IPO Day 2: 10.93x Subscribed; Key Details and Risks"
+    ]
+  },
+  {
+    "source": "supply",
+    "status": "ok",
+    "provider": "google_news",
+    "feed_items": 4,
+    "in_window": 4,
+    "kept": 1,
+    "rejected_headlines": [
+      "Gem Diamonds Secures Future of Letseng",
+      "Gem Diamonds Extends Letšeng Lease and Refinances $54.6M - News and Statistics"
+    ]
+  },
+  {
+    "source": "demand",
+    "status": "ok",
+    "provider": "google_news",
+    "feed_items": 15,
+    "in_window": 10,
+    "kept": 2,
+    "rejected_headlines": [
+      "Anjali Lab Tech IPO subscribed nearly 18 times so far on Day 3. Check allotment date, brokerage reviews an",
+      "IGI D Show 2026 Showcased Over 500,000 Designs, Connecting India's Diamond Jewelry Trade",
+      "China Gold Bar And Coin Sales Rise 28 Per Cent As Gem Buyers Retreat",
+      "Anastasia Beverly Hills Founder Anastasia Soare Visits India for First Time, Plans to Double Retail Presence",
+      "V-Bazaar Opens 17 Stores Across 5 States"
+    ]
+  },
+  {
+    "source": "policy",
+    "status": "ok",
+    "provider": "google_news",
+    "feed_items": 11,
+    "in_window": 5,
+    "kept": 0,
+    "rejected_headlines": [
+      "Trump imposes 100% tariff on US anthracite coal imports",
+      "Tariff relief in sight for Indian jewellery trade",
+      "U.S. Department Of Commerce Launches National Security Investigation Into Battery Imports; Comments Due January 6, 2027",
+      "Rajasthan gems and jewellery industry sees relief after India-US interim trade pact",
+      "Congo approves stock market regulator ahead of planned 2027 launch"
+    ]
+  }
+]
