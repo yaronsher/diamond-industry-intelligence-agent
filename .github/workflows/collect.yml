@@ -1,20 +1,16 @@
 name: Diamond news - free briefing (Sun-Thu)
 
 on:
-  # GitHub starts scheduled runs on a best-effort basis and sometimes skips or
-  # delays them, so there are backup times. Each run after a successful
-  # collection that day stops straight away.
+  # Plain UTC times (GitHub's standard format). GitHub starts scheduled runs on a
+  # best-effort basis, so there are five chances before the 09:00 Israel email:
+  # 03:17-07:17 Israel time in winter (UTC+2), 04:17-08:17 in summer (UTC+3).
+  # Any run after the day's news is already collected stops straight away.
   schedule:
+    - cron: '17 1 * * 0-4'
+    - cron: '17 2 * * 0-4'
+    - cron: '17 3 * * 0-4'
     - cron: '17 4 * * 0-4'
-      timezone: 'Asia/Jerusalem'
     - cron: '17 5 * * 0-4'
-      timezone: 'Asia/Jerusalem'
-    - cron: '17 6 * * 0-4'
-      timezone: 'Asia/Jerusalem'
-    - cron: '17 7 * * 0-4'
-      timezone: 'Asia/Jerusalem'
-    - cron: '17 8 * * 0-4'
-      timezone: 'Asia/Jerusalem'
   workflow_dispatch:
     inputs:
       hours:
