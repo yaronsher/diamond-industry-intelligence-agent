@@ -57,7 +57,7 @@ class CollectorTests(unittest.TestCase):
             self.assertEqual(sources_out[0]["rejected_headlines"],
                              ["Elle Fanning Gets Engaged with Asscher-Cut Diamond"])
             self.assertIn("Bing News", sources_out[1]["error"])
-            self.assertTrue((data / status["israel_date"] / "briefing.md").exists())
+            self.assertTrue((data / status["briefing_date"] / "briefing.md").exists())
             self.assertFalse((data / "2000-01-01").exists())
 
 
@@ -127,3 +127,16 @@ class BingFallbackTests(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class BriefingDateTests(unittest.TestCase):
+    def test_evening_is_for_tomorrow_morning(self):
+        from datetime import datetime
+        evening = datetime(2026, 12, 23, 20, 17, tzinfo=collect.ISRAEL)
+        self.assertEqual(collect.briefing_date(evening).isoformat(), "2026-12-24")
+
+    def test_after_midnight_and_morning_are_for_today(self):
+        from datetime import datetime
+        for hour in (0, 5, 9):
+            t = datetime(2026, 12, 24, hour, 17, tzinfo=collect.ISRAEL)
+            self.assertEqual(collect.briefing_date(t).isoformat(), "2026-12-24")
