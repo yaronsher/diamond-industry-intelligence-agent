@@ -1,16 +1,18 @@
 name: Diamond news - free briefing (Sun-Thu)
 
 on:
-  # Plain UTC times (GitHub's standard format). GitHub starts scheduled runs on a
-  # best-effort basis, so there are five chances before the 09:00 Israel email:
-  # 03:17-07:17 Israel time in winter (UTC+2), 04:17-08:17 in summer (UTC+3).
-  # Any run after the day's news is already collected stops straight away.
+  # Like a newspaper: yesterday's news is gathered in the evening for the next
+  # morning's email. Times are UTC. Evening runs on Saturday to Wednesday nights
+  # (Israel about 20:17-23:17 in winter, 21:17-00:17 in summer) feed the Sunday to
+  # Thursday emails. Two early-morning runs are a safety net if every evening run
+  # was skipped. Any run after the edition is already collected stops straight away.
   schedule:
-    - cron: '17 1 * * 0-4'
+    - cron: '17 18 * * 0-3,6'
+    - cron: '17 19 * * 0-3,6'
+    - cron: '17 20 * * 0-3,6'
+    - cron: '17 21 * * 0-3,6'
     - cron: '17 2 * * 0-4'
-    - cron: '17 3 * * 0-4'
     - cron: '17 4 * * 0-4'
-    - cron: '17 5 * * 0-4'
   workflow_dispatch:
     inputs:
       hours:
@@ -35,9 +37,13 @@ jobs:
       - name: Skip if today's news is already collected
         id: done
         run: |
-          today=$(TZ=Asia/Jerusalem date +%Y-%m-%d)
-          if [ "${{ github.event_name }}" = "schedule" ] && grep -q "\"israel_date\": \"$today\"" data/latest/collection_status.json 2>/dev/null; then
-            echo "Already collected today ($today); nothing to do."
+          if [ "$(TZ=Asia/Jerusalem date +%H)" -ge 15 ]; then
+            edition=$(TZ=Asia/Jerusalem date -d tomorrow +%Y-%m-%d)
+          else
+            edition=$(TZ=Asia/Jerusalem date +%Y-%m-%d)
+          fi
+          if [ "${{ github.event_name }}" = "schedule" ] && grep -q "\"briefing_date\": \"$edition\"" data/latest/collection_status.json 2>/dev/null; then
+            echo "The $edition edition is already collected; nothing to do."
             echo "skip=true" >> "$GITHUB_OUTPUT"
           fi
 
@@ -59,6 +65,6 @@ jobs:
             echo "No changes to save."
             exit 0
           fi
-          git commit -m "News collection $(TZ=Asia/Jerusalem date +%Y-%m-%d)"
+          git commit -m "News collection $(TZ=Asia/Jerusalem date '+%Y-%m-%d %H:%M')"
           git pull --rebase --quiet
           git push
