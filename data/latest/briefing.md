@@ -1,21 +1,19 @@
-# Diamond news candidates | 2026-12-22
+# Diamond news candidates | 2026-12-23
 
-Collection state: sources_responded. Lookback: 24 hours. Stories kept: 8.
+Collection state: sources_responded. Lookback: 24 hours. Stories kept: 7.
 Headlines only. The email step verifies each story before using it.
 
-- **Alrosa Production Nearly Unchanged in 2026 – Reports** (Rapaport)
-  https://news.google.com/rss/articles/CBMigwFBVV95cUxOZVFxMGZtdDVEdENNTlc5SkdveGJvWTNjU1hpdGRoNGhYVmFfeGk5cF9nME9HZThFY3RRVm1aM044M2RIa0hXVGJzRWVyb2NrbGdHdTVldnBZNy1RRzlmS05pX2NwWHlldldPdTcxX0twSVF3VGlDQVBqM1pOWHBCLU9BSQ?oc=5
-- **India opens rough diamond trade to foreign companies: DGFT revises SNZ rules** (Zee Business)
-  https://news.google.com/rss/articles/CBMioAFBVV95cUxOMFBzSTF3TEhqWE1YbjQ3VUZsQmp4NWlYTTZJTkpQanJwVXc0TktRRVBaVUpMQmRDeU5KMmtodkJSdU9YLXNVYVBObS1SRjJjeENJZmUtXzdCVm95cWRNN3NOMndOU0JORkduN3Jyc3ExTWJaZVFWNTJackhCLVM2NU4tMnlNVGh3bjdkVE14QUhGRUdQdE9FR3JaNE9QbTZP?oc=5
-- **At IGI D Show, diamond trade looks beyond the certificate** (The Retail Jeweller India)
-  https://news.google.com/rss/articles/CBMikwFBVV95cUxNTDFCSTQ4OWtONjNNNWpHdUhnTmcyWTBfWjFTRlpOSUFqOVlIVmRoQW1DNmhtMkJIcmdVeTE0TFRZd0xjOEQ0bl80RzZ5ZGJuMUllZVk5eEpGaTgzU0hoWFJlVGZ3M0VCbUNPNk5JQjRrblA5SGFqLTBvcjlDN2lWQ1l5VDVBT0swZHJUd1poOVRHOEE?oc=5
-- **Botswana Economy Shrinks in Third Quarter on Diamond Output Drop** (Bloomberg.com)
-  https://news.google.com/rss/articles/CBMitgFBVV95cUxQelhURzFySmNUcGwyTGJOSlkwU3NvODIweWJPaDlXd2pSUlhZUXFQT1FTcFo3MEZIZmM4VVRGaTlfcWs5RnJYY0ZVaXBmWG5iUVJxMDZxQVpMOTBFb0Y2OXJYeDBmaTYwQXJFekJYV2pNU3p4OWg3SFlMMDA0SlhDU3laQTliVGlUb3BnYnJuY09SVWVNZ1EwbjlzekZNWmVBRTJGcFR1bWE3Q3RONXFBU19Ka0JyUQ?oc=5
-- **Calavera New York Explores the Shift Beyond Romantic Gifting as Research Reveals Non-Romantic Gifts Account for 24% of US Natural Diamond Demand Value** (PR Newswire)
-  https://news.google.com/rss/articles/CBMirgJBVV95cUxPQ3lZNmVwTkhwRGpOY1JUNEthZm1RNjA5dllLTGN5YXpYMDJxM0l6QXBaUV9pLTZYNDVqWC1JNGxWX1ZvVC1odjFkUXE2VnJ1LVdmdmU0akxWb01wUlNSanAwanZQV3NyWUxTRkZDLU80bzV5STBhejIwTWdET0pkNkdjMXFaVFdYUlRKc0R0WE1IbF8tZlNIcmVfU2FnbTN3RkJkWE1ZV0V6aU5KX21tQVp5QXlqSTd3RDNJVlMyRFZGZ1VnLVlFdnhIV0s0YW16VmFjM0hNVGUxSm1TWkNaV0pUSkQtNXVTMzVpMFhpaTBYQ1lRT0FnVmthNTVBbS1TRnlyZ3pYZ1EzS0ZDRHdBdXBSQ2F2UENUZzlNVGlteGhFOUdfZjFrMnZvQlN6dw?oc=5
-- **Astrea London Targets 5 U.S. as Men’s Lab-Grown Diamond Sales Climb in Dubai** (JCK)
-  https://news.google.com/rss/articles/CBMidkFVX3lxTE4waVJXOXlXUDdTck5jWWN6enVmT05VWFVxbE1EQ0oxWkJwVTBzREt6QUlCRC1IZF9qTXpKT0RwSGxzWHBKUkhNQnVKbUJRbjVMV0F2MVBialFNOTd4d2RLTUJ6c2JpRE40dUw4WDRVdWUtcWNpZ2c?oc=5
-- **India-US Deal: Big Opportunity For Surat's Natural & Lab-Grown Diamond Industry** (Business Today)
-  https://news.google.com/rss/articles/CBMi3AFBVV95cUxOU3lHVTRBZUZvOGwyRVVpYV80MUZfUlpvTXFrdWptdE56VVRlTU5VVFFJYjZaSDlId3RkZlZhV2lDaERoMGdRVE9CNjI2Y1lraExycXFoNnE1dGlmNHFUdlBhTnRVVW92SnI0b0phU3dIV3FFUVVfTGJTSTRoOXMtejhZY2d4RzBqRUNrb19sMFdSOTBHcEUwQmRGSDV5TEtIVlNBRkY3akZCdURDczd0VDJJd3BmakFFeHdhOHdObk9uVEtLQm5QRlFJWUhRTWtheTVqMzJPa1BMVFNS0gHiAUFVX3lxTE5rRjRrcThrRUIzOUFNRGd6Yi04V0FWV2RFeE1Cbnhhd2dDNmM2N2E5bzZrZVhBTEtWZUVFeGFlN1FhMTI0SVppNnFudDNqd3lrN0NvYjdWM3dMZTZYZ2lrQnhjTmUza0ZIMzdIeUVZTDNsMzE4dnF0SVNtVnhEU0I4QkZBSy1rSkhHb3lwbUxnYXFtdXYyLURVSHBuQ0NJODIzaXhjMFFkUjNMRTBVVy1QY1ZyUDNlSFVxdjZVcDVHWHRla0pyMUk3UGR0VG9iU3doQngtSmdIWVdfSVdaM1NnUmc?oc=5
+- **DIAMONDS – DMCC and eValuer announce digital rough diamond valuation system for UAE Kimberley Process Office** (Jewellery Outlook)
+  https://news.google.com/rss/articles/CBMi0gFBVV95cUxNRzVDRUlCck1sZ01fOHQ0bFRiU3ctd0lvQXZ0aVI1M01YTWp4ZTExQ1hWWWl0VVlINklJYUM5X0V6V2ttYlJ5elRoMXFfaDYyZXA0dHF2QjFMODBIX0p2Yk5mRTRLTkFxZ0hnUnRtdjMwSkpxSU5vbjFiVndpTFlwNHJEakRVeGw5UkpaRTg3U2Zpc0JFQ1BWY0NFay1nX1kwTmVhOVZiTU12N21UNEM2d0tuU3AzWVRKUXk3NVIxWjczLVdUd2Y5ekVDc1lLbFJtU2c?oc=5
+- **UAE Business: DMCC brings digital valuation to rough diamonds** (Gulf Daily News (Bahrain))
+  https://news.google.com/rss/articles/CBMikwFBVV95cUxOZUZ1RVVkRGdsbmFZSm9hY25aS1lCaHg3SGE3N3BuSUU5MUs3WDNacVBRWjdBTEFObTBUSHBsRkpZdjNUQ1FidDRWaktJaGpSYmVaaTJXY1p1enF2VVNoVWd3SFUyOEJsX0ZCcmN4cjlqNE4wbThqMS1UMEQwQzdzTVRTeWVHeUhmZ2wtOWRfYlkxSjA?oc=5
+- **DMCC brings digital valuation to rough diamonds** (TradeArabia)
+  https://news.google.com/rss/articles/CBMikAFBVV95cUxNUlJEdXI4QVhmTk9ZNEl3bmVSdk15X0NwNDlFZGZ4VzNpc3E5ZEZqQUt6dTFVTENnbmpOYmplam52aUdSUjNBdVRFV1gtSWNfXy1oVVdXZ09LQlBHRTFqOGVaaWdJendSaVdRTHNUVVBONnNlMGREMHduRHdIWVNNdk9mLVdpOG5zcnNmUlhJMWU?oc=5
+- **Henan's $10-Per-Carat Lab-Grown Diamonds: Disrupting De Beers' Century-Old Global Diamond Monopoly** (36Kr)
+  https://news.google.com/rss/articles/CBMiU0FVX3lxTE9ZbTBIdGJqTWpCVk1taEJPN2FjY3VJNXJmOU02M2gtR211cVo5anRxRm1DdmRjMk43aVREbUZsdXhiZWM2Q0xZUVUxS3hIY05NWUNV?oc=5
 - **DiaRose Plans 15–20 Stores as India’s Lab-Grown Diamond Market Gains Consumer Interest** (Indian Retailer)
   https://news.google.com/rss/articles/CBMixAFBVV95cUxPNmtJM2NUc0NFV19DQzhZbW9YX3ROZi1IQnRNM2ppWXAtcE9IbzM5RkJZcHByUFZ5V3hlT2ZRclZNQjJBa3ZGc2M3c1Rqd2VtX3NHQWxFajU0VmVnLTRKMTRMS3UxSEFvWVhBZERfbTE3cDg2dXpQTGR4WkxtM0pVRjRxRXJuVG1mWU80R0tWX3NtOTJZblBlNW1GeGMyNF9fZFp1ckotWmh1amgzUGlITUUtMHp2cnpFaTJBRnRocDRheUla?oc=5
+- **Jos Alukkas sees diamond jewellery demand rise, expects US and EU trade deals to boost exports** (CNBC TV18)
+  https://news.google.com/rss/articles/CBMitAFBVV95cUxPOHE2NUkyQklEZnA5ZloxdVhfTFQ4STQxZFh0UWJyYXFGOElmR01TWVlRSEgzc293cW1pVnVnZDV6d2tIeDBqVDRUczJadHdGZmkyenZVdGpOY3R2Nk5TdFMzZ3lPbmhtc1FUUUVYZkZvSWZNV2VsTjZXT3dxenVmbHpEVGk5c3R1WEtibkdIT3YxdEE2Nzhnd3hyQ1N6aWFoR043RXp3TFZNRmw4UlpuUDdYTU_SAboBQVVfeXFMT1lsblJNbG5TMjlQN0puZnYyeHh2NTJRVnBzcFJVYWZjdVlvVnlvbEhEa1RfMDh1dnJJSHZpYTF3SkJRNmEySVZUYWlQMEFoZXJUU21ZNHVmWHhqQVhDVkJ4UnJMRTBjaDJ3d0FKOElZYUM3ZmVOTTJrTHg3YmpPdDByY21jRi1rc3Bsa1RCaFU3REJubndCdEwzeUhESWk4VHpWaFRwY29fcEQ0TVRRZlJHSjRJZjY2MXJB?oc=5
+- **Lab-Grown Diamonds Account for 55 Pc of India's Diamond Export Volume, but Just 10.5 Pc of Value** (Indian Retailer)
+  https://news.google.com/rss/articles/CBMiyAFBVV95cUxNeGx1Q2RSeVl3X2NSaGM0SGFqWXZ0MHpWUGVObmxpdTlkckxfckdTMVBJVXBQTzZQRWNNczRYQXRuYkROZG1sd1M1eF9Bdk1NUUVKOXNiaW5XMDE3RXVLQUd6ZEtOc1psSk5BWVVmWGtlVnAtaHZEbG95dV8xTzMzUHQzamhSSmFvMkptdXJ5cXllU2FkT3RGNkRKRXpfRUxYRWZwZDdHbFFFd3puVlppUVFTMlRIUm40OE93RkpUYkpNaWJNNE1LVw?oc=5

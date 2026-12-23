@@ -1,0 +1,228 @@
+[
+  {
+    "source": "rapaport",
+    "status": "ok",
+    "provider": "google_news",
+    "feed_items": 19,
+    "in_window": 6,
+    "kept": 0,
+    "rejected_headlines": [
+      "Rachael Taylor",
+      "News Archives",
+      "Philanthropist’s Jewelry Collection Sells Out at Freeman’s",
+      "Diamonds Do Good Reveals 2027 Award Recipients",
+      "28ct. Diamond Shoots Past Estimate at Doyle",
+      "- Rapaport"
+    ]
+  },
+  {
+    "source": "jck",
+    "status": "ok",
+    "provider": "google_news",
+    "feed_items": 18,
+    "in_window": 12,
+    "kept": 0,
+    "rejected_headlines": [
+      "Alex Monroe, Swatch, & Piaget Gear Up for the Year of the Fire Goat",
+      "2026: The Year in Social Media",
+      "Sierra Leone Still Struggles to Escape “Blood Diamond” Stigma",
+      "Year in Review: The 14 Best Jewelry Collaborations of 2026",
+      "GIA’s John Koivula on 6 Decades of Collecting Gem Inclusions",
+      "Antique Diamonds, Colored Stones, Imperfect Gems Drive 2027’s Engagement Ring Trends",
+      "40 Best Jewelry-Related Quotes of 2026",
+      "When the Hammer Surprises: Colored Stones’ Strangest Auction Results",
+      "Khadijah Fulton on the Parsons–to–Fine Jewelry Path She Carved",
+      "Birks Brings Its Concept Store Format to Vancouver’s Oakridge Park",
+      "Test Drive: Can BLNG’s AI Turn a Napkin Sketch Into Castable Jewelry?",
+      "A Year of Imagination in Jewelry: Britt’s Picks of 2026"
+    ]
+  },
+  {
+    "source": "national_jeweler",
+    "status": "ok",
+    "provider": "google_news",
+    "feed_items": 16,
+    "in_window": 4,
+    "kept": 0,
+    "rejected_headlines": [
+      "Rolex Cyberattack: What We Know, What Jewelers Can Do",
+      "Effy Wraps NYC Flagship for the Holidays",
+      "Diamonds Do Good Names 2027 Award Honorees",
+      "Shape Your 2027 Marketing Calendar With This Simple Exercise"
+    ]
+  },
+  {
+    "source": "idex",
+    "status": "ok",
+    "provider": "google_news",
+    "feed_items": 6,
+    "in_window": 2,
+    "kept": 0,
+    "rejected_headlines": [
+      "Indian Court Declares Choksi a Fugitive Offender",
+      "Argyle Partners Launch Pink Diamond Foundation"
+    ]
+  },
+  {
+    "source": "jewellery_outlook",
+    "status": "ok",
+    "provider": "google_news",
+    "feed_items": 3,
+    "in_window": 2,
+    "kept": 1,
+    "rejected_headlines": [
+      "PEARLS – DNA traces confirm identity of nautilus pearl: first verification of a pearl produced by a cephalopod"
+    ]
+  },
+  {
+    "source": "usa",
+    "status": "ok",
+    "provider": "google_news",
+    "feed_items": 40,
+    "in_window": 21,
+    "kept": 2,
+    "rejected_headlines": [
+      "Breakfast at Tiffany’s: How the New York jeweler came to Japan in 1972",
+      "IGI D Show 2026 Showcased Over 500,000 Designs, Connecting Indias Diamond Jewelry Trade",
+      "Anjali Lab Tech IPO allotment today: How to check if you got shares on NSE, BSE and registrar?",
+      "Shape Your 2027 Marketing Calendar With This Simple Exercise",
+      "Diamonds Do Good Names 2027 Award Honorees",
+      "Rolex Cyberattack: What We Know, What Jewelers Can Do",
+      "2026: The Year in Social Media",
+      "Casio is reportedly the latest hack victim; what can jewelers do?",
+      "Six simple words that put 2026 into perspective",
+      "Rosec Jewels Highlights Engagement Rings and Milestone Jewelry Ahead of New Year’s Eve",
+      "Diamond Wedding Bands and Solitaire Engagement Rings Named the Heirlooms of the Future",
+      "Gold holds ground ahead of US inflation data",
+      "What Indian shoppers can expect at Dubai's Gold Souk this shopping festival season",
+      "Chandukaka Saraf Jewels Brings Festive Cheer with VYBE and AG+ across 27 Stores",
+      "SNITCH Opens 150th Store in Bengaluru, Adds 50 Outlets in Under a Year",
+      "D P Abhushan Postal Ballot Notice December 2026",
+      "Messi Jewelry Expands Custom and Ready-to-Ship Lab-Grown",
+      "Precious Jewelry Market Forecast to Reach USD 514.1 Billion by 2033 at 4.7% CAGR | Metastat Insights",
+      "'CARATLANE' Declared a Well-Known Trademark Under the Trade Marks Act, 1999"
+    ]
+  },
+  {
+    "source": "belgium",
+    "status": "ok",
+    "provider": "google_news",
+    "feed_items": 5,
+    "in_window": 0,
+    "kept": 0,
+    "rejected_headlines": []
+  },
+  {
+    "source": "india",
+    "status": "ok",
+    "provider": "google_news",
+    "feed_items": 34,
+    "in_window": 22,
+    "kept": 2,
+    "rejected_headlines": [
+      "India-US trade deal to expand market access, but tariff differentials may influence export competitiveness: GTRI",
+      "News by CNBC TV18 on TradingView, 2026-12-22 — cnbctv:1b71833cb094b:0",
+      "Sierra Leone - Resources, Power, Economy",
+      "India’s latest trade pacts may generate USD 6.6 billion in additional exports by FY31: ICRA",
+      "From Trend Adoption to Spending Patterns: How Regional Preferences Are Reshaping India’s Fashion Market",
+      "India-US trade deal could boost Indias manufacturing and exports, help American firms diversify supply chains: EYs Gregory Daco",
+      "The Collective's Journey in India's Luxury Retail Market",
+      "India’s millet exports hit USD 61.57 million in 2025-26; shipments cross 100 countries",
+      "Trade pacts with US, EU and Canada to boost exports of Indian goods, says PM Modi",
+      "DMCC and eValuer Plan UAE Diamond Valuation Platform - News and Statistics",
+      "IGI launches Diamond Trust Center to boost consumer confidence while buying diamonds",
+      "Top Ceiling Fan Brands in India",
+      "Carrefour Bets Big on India, Targets 50 Stores as It Rebuilds Retail Presence",
+      "Vidyaranya PU College celebrates diamond jubilee",
+      "Christmas Gifting Ideas 2026: Best Festive Treats and Picks to Make the Season Special",
+      "GST refund overhaul: Why jewellers once sought higher GST rates and how new rules could unlock working capital",
+      "India's trade policy in 2026: A year of landmark deals and bigger export ambitions",
+      "IGI D Show 2026 Showcased Over 500,000 Designs, Connecting India's Diamond Jewelry Trade"
+    ]
+  },
+  {
+    "source": "dubai",
+    "status": "ok",
+    "provider": "google_news",
+    "feed_items": 26,
+    "in_window": 9,
+    "kept": 1,
+    "rejected_headlines": [
+      "Rare Bvlgari necklace steals spotlight on Blackpink’s Lisa in Dubai",
+      "Dubai unveils world’s first digital system for valuing rough diamonds",
+      "A Dubai Jeweller Just Gifted Jake Paul A 184-Carat Diamond Chain",
+      "What Indian shoppers can expect at Dubai's Gold Souk this shopping festival season",
+      "Is your diamond truly natural: Tanishq Urges You to Test Your Diamonds and Know for Sure",
+      "DMCC and eValuer Plan UAE Diamond Valuation Platform - News and Statistics",
+      "Dubai Introduces Adoption Leave For Government Employees For The First Time!",
+      "Last-Minute Delta Mileage Run to Dubai: Worth It?"
+    ]
+  },
+  {
+    "source": "israel",
+    "status": "ok",
+    "provider": "google_news",
+    "feed_items": 20,
+    "in_window": 8,
+    "kept": 0,
+    "rejected_headlines": [
+      "Trump meets new Israeli PM Gadi Eisenkot at Mar-a-Lago",
+      "Minnesota Family Finds 3.82-Carat Diamond in Arkansas",
+      "Trump says Israel no longer needs or expects US aid after Eisenkot talks",
+      "New Israeli PM Gadi Eisenkot to present Trump with personal gift at Mar-a-Lago meeting",
+      "Chinese chip uses diamond cooling, draws 2x Nvidia B300 power",
+      "Trump Set to Meet Israel’s New Prime Minister Gadi Eisenkot",
+      "Namaste-Shalom India: Israels Ambassador-designate Sharon Bar-li to arrive in India to succeed Reuven Azar",
+      "Two LNG Carriers Reportedly Hit During Transfer Off Fujairah"
+    ]
+  },
+  {
+    "source": "prices",
+    "status": "ok",
+    "provider": "google_news",
+    "feed_items": 11,
+    "in_window": 1,
+    "kept": 0,
+    "rejected_headlines": []
+  },
+  {
+    "source": "supply",
+    "status": "ok",
+    "provider": "google_news",
+    "feed_items": 4,
+    "in_window": 0,
+    "kept": 0,
+    "rejected_headlines": []
+  },
+  {
+    "source": "demand",
+    "status": "ok",
+    "provider": "google_news",
+    "feed_items": 16,
+    "in_window": 9,
+    "kept": 0,
+    "rejected_headlines": [
+      "Antique Diamonds, Colored Stones, Imperfect Gems Drive 2027’s Engagement Ring Trends",
+      "Anjali Lab Tech IPO subscribed nearly 18 times so far on Day 3. Check allotment date, brokerage reviews an",
+      "IGI D Show 2026 Showcased Over 500,000 Designs, Connecting India's Diamond Jewelry Trade",
+      "From Trend Adoption to Spending Patterns: How Regional Preferences Are Reshaping India’s Fashion Market",
+      "The Collective's Journey in India's Luxury Retail Market",
+      "Top Ceiling Fan Brands in India",
+      "Christmas Gifting Ideas 2026: Best Festive Treats and Picks to Make the Season Special"
+    ]
+  },
+  {
+    "source": "policy",
+    "status": "ok",
+    "provider": "google_news",
+    "feed_items": 16,
+    "in_window": 5,
+    "kept": 1,
+    "rejected_headlines": [
+      "Sierra Leone Still Struggles to Escape “Blood Diamond” Stigma",
+      "DMCC and eValuer Plan UAE Diamond Valuation Platform - News and Statistics",
+      "Dubai unveils world’s first digital system for valuing rough diamonds",
+      "India-US trade deal to expand market access, but tariff differentials may influence export competitiveness: GTRI"
+    ]
+  }
+]
