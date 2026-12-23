@@ -221,17 +221,26 @@ def prune(data_dir: Path, today: datetime) -> None:
             shutil.rmtree(child)
 
 
+def briefing_date(local: datetime):
+    """Like a newspaper: news gathered in the evening is for the next morning's edition.
+    A collection from 15:00 Israel time onwards is for tomorrow; earlier ones (a late-night
+    or early-morning catch-up run) are for today."""
+    return (local + timedelta(days=1)).date() if local.hour >= 15 else local.date()
+
+
 def main(argv=None) -> int:
     parser = argparse.ArgumentParser()
     parser.add_argument("--hours", type=int, default=0,
-                        help="Lookback in hours; default 72 on Sunday, 24 otherwise")
+                        help="Lookback in hours; default 72 for the Sunday briefing, 24 otherwise")
     parser.add_argument("--config", type=Path, default=ROOT / "config" / "sources.json")
     parser.add_argument("--data", type=Path, default=ROOT / "data")
     args = parser.parse_args(argv)
 
     now = datetime.now(timezone.utc)
     local = now.astimezone(ISRAEL)
-    hours = args.hours or (72 if local.weekday() == 6 else 24)
+    bdate = briefing_date(local)
+    # Sunday's briefing covers Thursday to Saturday, as there is no Friday or Saturday edition.
+    hours = args.hours or (72 if bdate.weekday() == 6 else 24)
     if not 1 <= hours <= 240:
         parser.error("--hours must be between 1 and 240")
     sources = json.loads(args.config.read_text(encoding="utf-8"))
@@ -242,6 +251,7 @@ def main(argv=None) -> int:
     state = "source_outage" if ok == 0 else ("partial_coverage" if errors else "sources_responded")
     status = {
         "state": state,
+        "briefing_date": bdate.isoformat(),
         "israel_date": local.strftime("%Y-%m-%d"),
         "collected_at_utc": now.isoformat(timespec="seconds"),
         "collected_at_israel": local.isoformat(timespec="seconds"),
@@ -252,10 +262,10 @@ def main(argv=None) -> int:
         "note": "No stories does not mean no market activity. A source outage is never a market summary.",
     }
     write_outputs(args.data / "latest", articles, statuses, status)
-    write_outputs(args.data / status["israel_date"], articles, statuses, status)
+    write_outputs(args.data / status["briefing_date"], articles, statuses, status)
     prune(args.data, now)
     print(f"{state}: {len(articles)} stories kept from {ok} feeds ({errors} failed), "
-          f"lookback {hours}h, Israel date {status['israel_date']}")
+          f"lookback {hours}h, for the {status['briefing_date']} morning briefing")
     return 0
 
 
