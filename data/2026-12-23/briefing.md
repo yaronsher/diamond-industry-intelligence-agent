@@ -3,14 +3,14 @@
 Collection state: sources_responded. Lookback: 24 hours. Stories kept: 7.
 Headlines only. The email step verifies each story before using it.
 
-- **DIAMONDS – DMCC and eValuer announce digital rough diamond valuation system for UAE Kimberley Process Office** (Jewellery Outlook)
-  https://news.google.com/rss/articles/CBMi0gFBVV95cUxNRzVDRUlCck1sZ01fOHQ0bFRiU3ctd0lvQXZ0aVI1M01YTWp4ZTExQ1hWWWl0VVlINklJYUM5X0V6V2ttYlJ5elRoMXFfaDYyZXA0dHF2QjFMODBIX0p2Yk5mRTRLTkFxZ0hnUnRtdjMwSkpxSU5vbjFiVndpTFlwNHJEakRVeGw5UkpaRTg3U2Zpc0JFQ1BWY0NFay1nX1kwTmVhOVZiTU12N21UNEM2d0tuU3AzWVRKUXk3NVIxWjczLVdUd2Y5ekVDc1lLbFJtU2c?oc=5
 - **UAE Business: DMCC brings digital valuation to rough diamonds** (Gulf Daily News (Bahrain))
   https://news.google.com/rss/articles/CBMikwFBVV95cUxOZUZ1RVVkRGdsbmFZSm9hY25aS1lCaHg3SGE3N3BuSUU5MUs3WDNacVBRWjdBTEFObTBUSHBsRkpZdjNUQ1FidDRWaktJaGpSYmVaaTJXY1p1enF2VVNoVWd3SFUyOEJsX0ZCcmN4cjlqNE4wbThqMS1UMEQwQzdzTVRTeWVHeUhmZ2wtOWRfYlkxSjA?oc=5
 - **DMCC brings digital valuation to rough diamonds** (TradeArabia)
   https://news.google.com/rss/articles/CBMikAFBVV95cUxNUlJEdXI4QVhmTk9ZNEl3bmVSdk15X0NwNDlFZGZ4VzNpc3E5ZEZqQUt6dTFVTENnbmpOYmplam52aUdSUjNBdVRFV1gtSWNfXy1oVVdXZ09LQlBHRTFqOGVaaWdJendSaVdRTHNUVVBONnNlMGREMHduRHdIWVNNdk9mLVdpOG5zcnNmUlhJMWU?oc=5
 - **Henan's $10-Per-Carat Lab-Grown Diamonds: Disrupting De Beers' Century-Old Global Diamond Monopoly** (36Kr)
   https://news.google.com/rss/articles/CBMiU0FVX3lxTE9ZbTBIdGJqTWpCVk1taEJPN2FjY3VJNXJmOU02M2gtR211cVo5anRxRm1DdmRjMk43aVREbUZsdXhiZWM2Q0xZUVUxS3hIY05NWUNV?oc=5
+- **Alrosa: Suspended Mines Won't Reopen Until 2028** (IDEX Online)
+  https://news.google.com/rss/articles/CBMiW0FVX3lxTE8yd0ZFc0ZocnJJSkFGMnNVM182RmdudFRCYndaZ1k4dlUyMzctbjJkMGZnZDhKN3FqTEx1ZmVhbHFVOXpzSUxMMDZhRjNYcmVLQ3ZIOGpHVEJ6YUU?oc=5
 - **DiaRose Plans 15–20 Stores as India’s Lab-Grown Diamond Market Gains Consumer Interest** (Indian Retailer)
   https://news.google.com/rss/articles/CBMixAFBVV95cUxPNmtJM2NUc0NFV19DQzhZbW9YX3ROZi1IQnRNM2ppWXAtcE9IbzM5RkJZcHByUFZ5V3hlT2ZRclZNQjJBa3ZGc2M3c1Rqd2VtX3NHQWxFajU0VmVnLTRKMTRMS3UxSEFvWVhBZERfbTE3cDg2dXpQTGR4WkxtM0pVRjRxRXJuVG1mWU80R0tWX3NtOTJZblBlNW1GeGMyNF9fZFp1ckotWmh1amgzUGlITUUtMHp2cnpFaTJBRnRocDRheUla?oc=5
 - **Jos Alukkas sees diamond jewellery demand rise, expects US and EU trade deals to boost exports** (CNBC TV18)
