@@ -3,109 +3,62 @@
     "source": "rapaport",
     "status": "ok",
     "provider": "google_news",
-    "feed_items": 17,
-    "in_window": 4,
+    "feed_items": 16,
+    "in_window": 7,
     "kept": 0,
     "rejected_headlines": [
-      "News Archives",
-      "Philanthropist’s Jewelry Collection Sells Out at Freeman’s",
-      "Diamonds Do Good Reveals 2027 Award Recipients",
-      "28ct. Diamond Shoots Past Estimate at Doyle"
+      "Rachael Taylor",
+      "Polished Archives",
+      "Rapaport Intelligence Report: New Routes for Russian Diamonds",
+      "Jewelry Spending Edges Up During Holiday Season – Mastercard",
+      "Leah Meirovich",
+      "Block Party: 2026’s Highest-Priced Auction Jewels",
+      "Swiss Lab Identifies First Natural Pearl from Nautilus Sea Creature"
     ]
   },
   {
     "source": "jck",
     "status": "ok",
     "provider": "google_news",
-    "feed_items": 18,
-    "in_window": 12,
+    "feed_items": 20,
+    "in_window": 3,
     "kept": 0,
     "rejected_headlines": [
-      "Alex Monroe, Swatch, & Piaget Gear Up for the Year of the Fire Goat",
-      "2026: The Year in Social Media",
-      "Sierra Leone Still Struggles to Escape “Blood Diamond” Stigma",
-      "Year in Review: The 14 Best Jewelry Collaborations of 2026",
-      "GIA’s John Koivula on 6 Decades of Collecting Gem Inclusions",
-      "Antique Diamonds, Colored Stones, Imperfect Gems Drive 2027’s Engagement Ring Trends",
-      "40 Best Jewelry-Related Quotes of 2026",
-      "When the Hammer Surprises: Colored Stones’ Strangest Auction Results",
-      "Khadijah Fulton on the Parsons–to–Fine Jewelry Path She Carved",
-      "Birks Brings Its Concept Store Format to Vancouver’s Oakridge Park",
-      "Test Drive: Can BLNG’s AI Turn a Napkin Sketch Into Castable Jewelry?",
-      "A Year of Imagination in Jewelry: Britt’s Picks of 2026"
+      "How I Got Here: Duvall O’Steen on Her Love for Acting, PR, and Jewelry",
+      "JCK Jewelry Agenda: Week of January 3, 2027",
+      "10 Experts Predict What Jewelry and Watches Will Look Like in 2027"
     ]
   },
   {
     "source": "national_jeweler",
     "status": "ok",
     "provider": "google_news",
-    "feed_items": 17,
-    "in_window": 4,
-    "kept": 0,
+    "feed_items": 25,
+    "in_window": 5,
+    "kept": 1,
     "rejected_headlines": [
-      "Rolex Cyberattack: What We Know, What Jewelers Can Do",
-      "Effy Wraps NYC Flagship for the Holidays",
-      "Diamonds Do Good Names 2027 Award Honorees",
-      "Shape Your 2027 Marketing Calendar With This Simple Exercise"
+      "New Study Reveals First ‘Conclusive Proof’ of Cephalopod-Produced Pearl",
+      "Pascal Rolls Out Lab-Grown Collection for The Rolling Stones",
+      "How Online Shopping Scams Are Evolving in the AI Era",
+      "New Study Provides First Conclusive Proof of Cephalopod-Produced Pearl"
     ]
   },
   {
     "source": "idex",
     "status": "ok",
     "provider": "google_news",
-    "feed_items": 7,
-    "in_window": 4,
+    "feed_items": 9,
+    "in_window": 5,
     "kept": 1,
     "rejected_headlines": [
-      "Indian Court Declares Choksi a Fugitive Offender",
-      "Argyle Partners Launch Pink Diamond Foundation",
-      "Swiss Watch Exports Rise 16%, China Slumps"
+      "Swiss Watch Exports Rise 16%, China Slumps",
+      "The Diamond Industry: 2026 in Review",
+      "IGI Plans \"World's Biggest Grading Lab\" in Surat",
+      "Auction of Abbe Lane Jewelry Raises $2.8m"
     ]
   },
   {
     "source": "jewellery_outlook",
-    "status": "ok",
-    "provider": "google_news",
-    "feed_items": 3,
-    "in_window": 1,
-    "kept": 0,
-    "rejected_headlines": [
-      "PEARLS – DNA traces confirm identity of nautilus pearl: first verification of a pearl produced by a cephalopod"
-    ]
-  },
-  {
-    "source": "usa",
-    "status": "ok",
-    "provider": "google_news",
-    "feed_items": 43,
-    "in_window": 23,
-    "kept": 2,
-    "rejected_headlines": [
-      "Breakfast at Tiffany’s: How the New York jeweler came to Japan in 1972",
-      "Suspects rehearsed getaway before Tacoma jewelry store robbery, detective says",
-      "Ax-wielding, masked crew arrested after robbing North Tacoma jewelry store at gunpoint",
-      "Shape Your 2027 Marketing Calendar With This Simple Exercise",
-      "Six simple words that put 2026 into perspective",
-      "IGI D Show 2026 Showcased Over 500,000 Designs, Connecting Indias Diamond Jewelry Trade",
-      "2 more suspects taken into custody in Tacoma jewelry store robbery",
-      "Casio is reportedly the latest hack victim; what can jewelers do?",
-      "Anjali Lab Tech IPO allotment today: How to check if you got shares on NSE, BSE and registrar?",
-      "Dolce & Gabbana opens new boutique on Palm Beach's Worth Avenue",
-      "Diamonds Do Good Names 2027 Award Honorees",
-      "Rosec Jewels Highlights Engagement Rings and Milestone Jewelry Ahead of New Year’s Eve",
-      "Gold holds ground ahead of US inflation data",
-      "What Indian shoppers can expect at Dubai's Gold Souk this shopping festival season",
-      "More From Retail Insider",
-      "Chandukaka Saraf Jewels Brings Festive Cheer with VYBE and AG+ across 27 Stores",
-      "SNITCH Opens 150th Store in Bengaluru, Adds 50 Outlets in Under a Year",
-      "D P Abhushan Postal Ballot Notice December 2026",
-      "Messi Jewelry Expands Custom and Ready-to-Ship Lab-Grown",
-      "Precious Jewelry Market Forecast to Reach USD 514.1 Billion by 2033 at 4.7% CAGR | Metastat Insights",
-      "2 Seattle men arrested in $300K Tacoma jewelry store robbery"
-    ]
-  },
-  {
-    "source": "belgium",
     "status": "ok",
     "provider": "google_news",
     "feed_items": 3,
@@ -114,66 +67,88 @@
     "rejected_headlines": []
   },
   {
+    "source": "usa",
+    "status": "ok",
+    "provider": "google_news",
+    "feed_items": 51,
+    "in_window": 17,
+    "kept": 0,
+    "rejected_headlines": [
+      "It looks like the holiday won’t meet industry expectations",
+      "Six simple words that put 2026 into perspective",
+      "Anjali Lab Tech IPO allotment today: How to check if you got shares on NSE, BSE and registrar?",
+      "Creating the Market",
+      "Retail India News: Lava Expands Its Affordable 5G Smartphone Portfolio",
+      "Maharashtra: Thieves Break Into CaratLane Showroom In Pune, Flee With Jewellery Worth Rs 3.5 Crore",
+      "New Shop Expands Mumbai Footprint with Andheri West Outlet",
+      "Pascal Rolls Out Lab-Grown Collection for The Rolling Stones",
+      "2 more suspects taken into custody in Tacoma jewelry store robbery",
+      "USA Cabinet Store Fairfax Adopts Project Proof Record as Its 2027 Standard for Every Kitchen Remodeling Project",
+      "Gold holds ground ahead of US inflation data",
+      "More From Retail Insider",
+      "What Indian shoppers can expect at Dubai's Gold Souk this shopping festival season",
+      "Steadview Capital sells 18.94 lakh BlueStone shares worth Rs 139 crore via block deal; Franklin Templeton",
+      "Chandukaka Saraf Jewels Brings Festive Cheer with VYBE and AG+ across 27 Stores",
+      "Messi Jewelry Expands Custom and Ready-to-Ship Lab-Grown",
+      "2 Seattle men arrested in $300K Tacoma jewelry store robbery"
+    ]
+  },
+  {
+    "source": "belgium",
+    "status": "ok",
+    "provider": "google_news",
+    "feed_items": 4,
+    "in_window": 1,
+    "kept": 0,
+    "rejected_headlines": [
+      "Mastek appoints Ms. Rupa Vora as independent woman director"
+    ]
+  },
+  {
     "source": "india",
     "status": "ok",
     "provider": "google_news",
-    "feed_items": 33,
-    "in_window": 21,
-    "kept": 2,
+    "feed_items": 34,
+    "in_window": 6,
+    "kept": 0,
     "rejected_headlines": [
-      "From Trend Adoption to Spending Patterns: How Regional Preferences Are Reshaping India’s Fashion Market",
-      "The Collective's Journey in India's Luxury Retail Market",
+      "Rapaport Intelligence Report: New Routes for Russian Diamonds",
+      "India’s new trade deals could lift key sector exports to $63 bn, but Rs 45,000 cr influx needed—ICRA",
       "India’s latest trade pacts may generate USD 6.6 billion in additional exports by FY31: ICRA",
-      "News by CNBC TV18 on TradingView, 2026-12-22 — cnbctv:1b71833cb094b:0",
-      "India-US trade deal to expand market access, but tariff differentials may influence export competitiveness: GTRI",
-      "Carrefour Bets Big on India, Targets 50 Stores as It Rebuilds Retail Presence",
-      "India-US trade deal could boost Indias manufacturing and exports, help American firms diversify supply chains: EYs Gregory Daco",
-      "Top Ceiling Fan Brands in India",
-      "India’s millet exports hit USD 61.57 million in 2025-26; shipments cross 100 countries",
-      "Christmas Gifting Ideas 2026: Best Festive Treats and Picks to Make the Season Special",
-      "Trade pacts with US, EU and Canada to boost exports of Indian goods, says PM Modi",
-      "DMCC and eValuer Plan UAE Diamond Valuation Platform - News and Statistics",
+      "Indias exports to FTA partners surge nearly 89 pc over nine years: Commerce Ministry",
       "IGI launches Diamond Trust Center to boost consumer confidence while buying diamonds",
-      "Vidyaranya PU College celebrates diamond jubilee",
-      "GST refund overhaul: Why jewellers once sought higher GST rates and how new rules could unlock working capital",
-      "India's trade policy in 2026: A year of landmark deals and bigger export ambitions",
-      "IGI D Show 2026 Showcased Over 500,000 Designs, Connecting India's Diamond Jewelry Trade"
+      "GST refund overhaul: Why jewellers once sought higher GST rates and how new rules could unlock working capital"
     ]
   },
   {
     "source": "dubai",
     "status": "ok",
     "provider": "google_news",
-    "feed_items": 26,
+    "feed_items": 21,
     "in_window": 9,
-    "kept": 1,
+    "kept": 0,
     "rejected_headlines": [
-      "Rare Bvlgari necklace steals spotlight on Blackpink’s Lisa in Dubai",
-      "Dubai unveils world’s first digital system for valuing rough diamonds",
-      "A Dubai Jeweller Just Gifted Jake Paul A 184-Carat Diamond Chain",
+      "Hailey Bieber Put the Dangling Diamond Charm Ring on the Map",
+      "It looks like the holiday won’t meet industry expectations",
       "What Indian shoppers can expect at Dubai's Gold Souk this shopping festival season",
-      "Is your diamond truly natural: Tanishq Urges You to Test Your Diamonds and Know for Sure",
-      "DMCC and eValuer Plan UAE Diamond Valuation Platform - News and Statistics",
-      "Dubai Introduces Adoption Leave For Government Employees For The First Time!",
-      "Last-Minute Delta Mileage Run to Dubai: Worth It?"
+      "From UAE’s Year Of Resilience To Christmas Eve Supermoon, 5 GCC Updates",
+      "Jack Diamond: Wrexham interest revealed before January 2027",
+      "GenZone highlights three-tier Dubai residency service with next-day Emirates ID processing option",
+      "The UAE Announces 2027 As The Year Of Resilience",
+      "Last-Minute Delta Mileage Run to Dubai: Worth It?",
+      "Sharjah Road Accident: Indian Consul General Meets Injured Nationals, Assures Support After 14 Killed,"
     ]
   },
   {
     "source": "israel",
     "status": "ok",
     "provider": "google_news",
-    "feed_items": 19,
-    "in_window": 8,
+    "feed_items": 10,
+    "in_window": 2,
     "kept": 0,
     "rejected_headlines": [
-      "Trump meets new Israeli PM Gadi Eisenkot at Mar-a-Lago",
-      "Minnesota Family Finds 3.82-Carat Diamond in Arkansas",
-      "Trump says Israel no longer needs or expects US aid after Eisenkot talks",
-      "New Israeli PM Gadi Eisenkot to present Trump with personal gift at Mar-a-Lago meeting",
-      "Chinese chip uses diamond cooling, draws 2x Nvidia B300 power",
-      "Trump Set to Meet Israel’s New Prime Minister Gadi Eisenkot",
-      "Namaste-Shalom India: Israels Ambassador-designate Sharon Bar-li to arrive in India to succeed Reuven Azar",
-      "Two LNG Carriers Reportedly Hit During Transfer Off Fujairah"
+      "Hadassah to house Israel's quantum computing center",
+      "Minnesota Family Finds 3.82-Carat Diamond in Arkansas Park"
     ]
   },
   {
@@ -181,34 +156,34 @@
     "status": "ok",
     "provider": "google_news",
     "feed_items": 10,
-    "in_window": 1,
+    "in_window": 2,
     "kept": 0,
-    "rejected_headlines": []
+    "rejected_headlines": [
+      "Rapaport Intelligence Report: New Routes for Russian Diamonds",
+      "India’s new trade deals could lift key sector exports to $63 bn, but Rs 45,000 cr influx needed—ICRA"
+    ]
   },
   {
     "source": "supply",
     "status": "ok",
     "provider": "google_news",
-    "feed_items": 5,
-    "in_window": 1,
+    "feed_items": 4,
+    "in_window": 2,
     "kept": 0,
-    "rejected_headlines": []
+    "rejected_headlines": [
+      "Unearthing Africa’s Untapped Carbon Assets"
+    ]
   },
   {
     "source": "demand",
     "status": "ok",
     "provider": "google_news",
-    "feed_items": 16,
-    "in_window": 9,
+    "feed_items": 20,
+    "in_window": 2,
     "kept": 0,
     "rejected_headlines": [
-      "Antique Diamonds, Colored Stones, Imperfect Gems Drive 2027’s Engagement Ring Trends",
-      "IGI D Show 2026 Showcased Over 500,000 Designs, Connecting India's Diamond Jewelry Trade",
-      "From Trend Adoption to Spending Patterns: How Regional Preferences Are Reshaping India’s Fashion Market",
-      "The Collective's Journey in India's Luxury Retail Market",
-      "Top Ceiling Fan Brands in India",
-      "Christmas Gifting Ideas 2026: Best Festive Treats and Picks to Make the Season Special",
-      "D’Decor Adds Third Retail Destination in Pune with New Showroom"
+      "10 Experts Predict What Jewelry and Watches Will Look Like in 2027",
+      "Anjali Labtech Ltd IPO Date: Check Issue Date, Price, Lot size, Subscription, News and Details - Moneycontrol"
     ]
   },
   {
@@ -216,12 +191,12 @@
     "status": "ok",
     "provider": "google_news",
     "feed_items": 15,
-    "in_window": 4,
-    "kept": 1,
+    "in_window": 3,
+    "kept": 0,
     "rejected_headlines": [
-      "Sierra Leone Still Struggles to Escape “Blood Diamond” Stigma",
-      "DMCC and eValuer Plan UAE Diamond Valuation Platform - News and Statistics",
-      "Dubai unveils world’s first digital system for valuing rough diamonds"
+      "Rapaport Intelligence Report: New Routes for Russian Diamonds",
+      "From UAE’s Year Of Resilience To Christmas Eve Supermoon, 5 GCC Updates",
+      "Minnesota Family Finds 3.82-Carat Diamond in Arkansas Park"
     ]
   }
 ]

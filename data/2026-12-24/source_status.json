@@ -1,0 +1,202 @@
+[
+  {
+    "source": "rapaport",
+    "status": "ok",
+    "provider": "google_news",
+    "feed_items": 16,
+    "in_window": 7,
+    "kept": 0,
+    "rejected_headlines": [
+      "Rachael Taylor",
+      "Polished Archives",
+      "Rapaport Intelligence Report: New Routes for Russian Diamonds",
+      "Jewelry Spending Edges Up During Holiday Season – Mastercard",
+      "Leah Meirovich",
+      "Block Party: 2026’s Highest-Priced Auction Jewels",
+      "Swiss Lab Identifies First Natural Pearl from Nautilus Sea Creature"
+    ]
+  },
+  {
+    "source": "jck",
+    "status": "ok",
+    "provider": "google_news",
+    "feed_items": 20,
+    "in_window": 3,
+    "kept": 0,
+    "rejected_headlines": [
+      "How I Got Here: Duvall O’Steen on Her Love for Acting, PR, and Jewelry",
+      "JCK Jewelry Agenda: Week of January 3, 2027",
+      "10 Experts Predict What Jewelry and Watches Will Look Like in 2027"
+    ]
+  },
+  {
+    "source": "national_jeweler",
+    "status": "ok",
+    "provider": "google_news",
+    "feed_items": 25,
+    "in_window": 5,
+    "kept": 1,
+    "rejected_headlines": [
+      "New Study Reveals First ‘Conclusive Proof’ of Cephalopod-Produced Pearl",
+      "Pascal Rolls Out Lab-Grown Collection for The Rolling Stones",
+      "How Online Shopping Scams Are Evolving in the AI Era",
+      "New Study Provides First Conclusive Proof of Cephalopod-Produced Pearl"
+    ]
+  },
+  {
+    "source": "idex",
+    "status": "ok",
+    "provider": "google_news",
+    "feed_items": 9,
+    "in_window": 5,
+    "kept": 1,
+    "rejected_headlines": [
+      "Swiss Watch Exports Rise 16%, China Slumps",
+      "The Diamond Industry: 2026 in Review",
+      "IGI Plans \"World's Biggest Grading Lab\" in Surat",
+      "Auction of Abbe Lane Jewelry Raises $2.8m"
+    ]
+  },
+  {
+    "source": "jewellery_outlook",
+    "status": "ok",
+    "provider": "google_news",
+    "feed_items": 3,
+    "in_window": 0,
+    "kept": 0,
+    "rejected_headlines": []
+  },
+  {
+    "source": "usa",
+    "status": "ok",
+    "provider": "google_news",
+    "feed_items": 51,
+    "in_window": 17,
+    "kept": 0,
+    "rejected_headlines": [
+      "It looks like the holiday won’t meet industry expectations",
+      "Six simple words that put 2026 into perspective",
+      "Anjali Lab Tech IPO allotment today: How to check if you got shares on NSE, BSE and registrar?",
+      "Creating the Market",
+      "Retail India News: Lava Expands Its Affordable 5G Smartphone Portfolio",
+      "Maharashtra: Thieves Break Into CaratLane Showroom In Pune, Flee With Jewellery Worth Rs 3.5 Crore",
+      "New Shop Expands Mumbai Footprint with Andheri West Outlet",
+      "Pascal Rolls Out Lab-Grown Collection for The Rolling Stones",
+      "2 more suspects taken into custody in Tacoma jewelry store robbery",
+      "USA Cabinet Store Fairfax Adopts Project Proof Record as Its 2027 Standard for Every Kitchen Remodeling Project",
+      "Gold holds ground ahead of US inflation data",
+      "More From Retail Insider",
+      "What Indian shoppers can expect at Dubai's Gold Souk this shopping festival season",
+      "Steadview Capital sells 18.94 lakh BlueStone shares worth Rs 139 crore via block deal; Franklin Templeton",
+      "Chandukaka Saraf Jewels Brings Festive Cheer with VYBE and AG+ across 27 Stores",
+      "Messi Jewelry Expands Custom and Ready-to-Ship Lab-Grown",
+      "2 Seattle men arrested in $300K Tacoma jewelry store robbery"
+    ]
+  },
+  {
+    "source": "belgium",
+    "status": "ok",
+    "provider": "google_news",
+    "feed_items": 4,
+    "in_window": 1,
+    "kept": 0,
+    "rejected_headlines": [
+      "Mastek appoints Ms. Rupa Vora as independent woman director"
+    ]
+  },
+  {
+    "source": "india",
+    "status": "ok",
+    "provider": "google_news",
+    "feed_items": 34,
+    "in_window": 6,
+    "kept": 0,
+    "rejected_headlines": [
+      "Rapaport Intelligence Report: New Routes for Russian Diamonds",
+      "India’s new trade deals could lift key sector exports to $63 bn, but Rs 45,000 cr influx needed—ICRA",
+      "India’s latest trade pacts may generate USD 6.6 billion in additional exports by FY31: ICRA",
+      "Indias exports to FTA partners surge nearly 89 pc over nine years: Commerce Ministry",
+      "IGI launches Diamond Trust Center to boost consumer confidence while buying diamonds",
+      "GST refund overhaul: Why jewellers once sought higher GST rates and how new rules could unlock working capital"
+    ]
+  },
+  {
+    "source": "dubai",
+    "status": "ok",
+    "provider": "google_news",
+    "feed_items": 21,
+    "in_window": 9,
+    "kept": 0,
+    "rejected_headlines": [
+      "Hailey Bieber Put the Dangling Diamond Charm Ring on the Map",
+      "It looks like the holiday won’t meet industry expectations",
+      "What Indian shoppers can expect at Dubai's Gold Souk this shopping festival season",
+      "From UAE’s Year Of Resilience To Christmas Eve Supermoon, 5 GCC Updates",
+      "Jack Diamond: Wrexham interest revealed before January 2027",
+      "GenZone highlights three-tier Dubai residency service with next-day Emirates ID processing option",
+      "The UAE Announces 2027 As The Year Of Resilience",
+      "Last-Minute Delta Mileage Run to Dubai: Worth It?",
+      "Sharjah Road Accident: Indian Consul General Meets Injured Nationals, Assures Support After 14 Killed,"
+    ]
+  },
+  {
+    "source": "israel",
+    "status": "ok",
+    "provider": "google_news",
+    "feed_items": 10,
+    "in_window": 2,
+    "kept": 0,
+    "rejected_headlines": [
+      "Hadassah to house Israel's quantum computing center",
+      "Minnesota Family Finds 3.82-Carat Diamond in Arkansas Park"
+    ]
+  },
+  {
+    "source": "prices",
+    "status": "ok",
+    "provider": "google_news",
+    "feed_items": 10,
+    "in_window": 2,
+    "kept": 0,
+    "rejected_headlines": [
+      "Rapaport Intelligence Report: New Routes for Russian Diamonds",
+      "India’s new trade deals could lift key sector exports to $63 bn, but Rs 45,000 cr influx needed—ICRA"
+    ]
+  },
+  {
+    "source": "supply",
+    "status": "ok",
+    "provider": "google_news",
+    "feed_items": 4,
+    "in_window": 2,
+    "kept": 0,
+    "rejected_headlines": [
+      "Unearthing Africa’s Untapped Carbon Assets"
+    ]
+  },
+  {
+    "source": "demand",
+    "status": "ok",
+    "provider": "google_news",
+    "feed_items": 20,
+    "in_window": 2,
+    "kept": 0,
+    "rejected_headlines": [
+      "10 Experts Predict What Jewelry and Watches Will Look Like in 2027",
+      "Anjali Labtech Ltd IPO Date: Check Issue Date, Price, Lot size, Subscription, News and Details - Moneycontrol"
+    ]
+  },
+  {
+    "source": "policy",
+    "status": "ok",
+    "provider": "google_news",
+    "feed_items": 15,
+    "in_window": 3,
+    "kept": 0,
+    "rejected_headlines": [
+      "Rapaport Intelligence Report: New Routes for Russian Diamonds",
+      "From UAE’s Year Of Resilience To Christmas Eve Supermoon, 5 GCC Updates",
+      "Minnesota Family Finds 3.82-Carat Diamond in Arkansas Park"
+    ]
+  }
+]

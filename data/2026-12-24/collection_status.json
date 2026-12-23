@@ -1,0 +1,12 @@
+{
+  "state": "sources_responded",
+  "briefing_date": "2026-12-24",
+  "israel_date": "2026-12-24",
+  "collected_at_utc": "2026-12-23T22:54:43+00:00",
+  "collected_at_israel": "2026-12-24T00:54:43+02:00",
+  "lookback_hours": 24,
+  "articles": 2,
+  "responsive_sources": 14,
+  "failed_sources": 0,
+  "note": "No stories does not mean no market activity. A source outage is never a market summary."
+}
