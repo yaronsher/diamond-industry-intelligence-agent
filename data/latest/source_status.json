@@ -3,58 +3,52 @@
     "source": "rapaport",
     "status": "ok",
     "provider": "google_news",
-    "feed_items": 16,
-    "in_window": 7,
+    "feed_items": 11,
+    "in_window": 10,
     "kept": 0,
     "rejected_headlines": [
-      "Rachael Taylor",
-      "Polished Archives",
-      "Rapaport Intelligence Report: New Routes for Russian Diamonds",
-      "Jewelry Spending Edges Up During Holiday Season – Mastercard",
-      "Leah Meirovich",
-      "Block Party: 2026’s Highest-Priced Auction Jewels",
-      "Swiss Lab Identifies First Natural Pearl from Nautilus Sea Creature"
+      "Market Comment: December 24, 2026",
+      "News Archives",
+      "DMCC, eValuer Launch Digital Rough-Diamond Valuation System",
+      "Diamond Board of Namibia Names New Board Members",
+      "Frauds, Crimes, Scams and Scandals: The Cases That Headlined 2026",
+      "News Archives",
+      "- Rapaport",
+      "- Rapaport",
+      "- Rapaport",
+      "- Rapaport"
     ]
   },
   {
     "source": "jck",
     "status": "ok",
     "provider": "google_news",
-    "feed_items": 20,
-    "in_window": 3,
+    "feed_items": 1,
+    "in_window": 1,
     "kept": 0,
     "rejected_headlines": [
-      "How I Got Here: Duvall O’Steen on Her Love for Acting, PR, and Jewelry",
-      "JCK Jewelry Agenda: Week of January 3, 2027",
-      "10 Experts Predict What Jewelry and Watches Will Look Like in 2027"
+      "Product Details"
     ]
   },
   {
     "source": "national_jeweler",
     "status": "ok",
     "provider": "google_news",
-    "feed_items": 25,
-    "in_window": 5,
-    "kept": 1,
-    "rejected_headlines": [
-      "New Study Reveals First ‘Conclusive Proof’ of Cephalopod-Produced Pearl",
-      "Pascal Rolls Out Lab-Grown Collection for The Rolling Stones",
-      "How Online Shopping Scams Are Evolving in the AI Era",
-      "New Study Provides First Conclusive Proof of Cephalopod-Produced Pearl"
-    ]
+    "feed_items": 10,
+    "in_window": 0,
+    "kept": 0,
+    "rejected_headlines": []
   },
   {
     "source": "idex",
     "status": "ok",
     "provider": "google_news",
-    "feed_items": 9,
-    "in_window": 5,
-    "kept": 1,
+    "feed_items": 2,
+    "in_window": 2,
+    "kept": 0,
     "rejected_headlines": [
-      "Swiss Watch Exports Rise 16%, China Slumps",
-      "The Diamond Industry: 2026 in Review",
-      "IGI Plans \"World's Biggest Grading Lab\" in Surat",
-      "Auction of Abbe Lane Jewelry Raises $2.8m"
+      "Auction of Abbe Lane Jewelry Raises $2.8m",
+      "IGI Plans \"World's Biggest Grading Lab\" in Surat"
     ]
   },
   {
@@ -70,133 +64,165 @@
     "source": "usa",
     "status": "ok",
     "provider": "google_news",
-    "feed_items": 51,
-    "in_window": 17,
-    "kept": 0,
+    "feed_items": 28,
+    "in_window": 28,
+    "kept": 7,
     "rejected_headlines": [
-      "It looks like the holiday won’t meet industry expectations",
-      "Six simple words that put 2026 into perspective",
-      "Anjali Lab Tech IPO allotment today: How to check if you got shares on NSE, BSE and registrar?",
-      "Creating the Market",
-      "Retail India News: Lava Expands Its Affordable 5G Smartphone Portfolio",
-      "Maharashtra: Thieves Break Into CaratLane Showroom In Pune, Flee With Jewellery Worth Rs 3.5 Crore",
-      "New Shop Expands Mumbai Footprint with Andheri West Outlet",
-      "Pascal Rolls Out Lab-Grown Collection for The Rolling Stones",
-      "2 more suspects taken into custody in Tacoma jewelry store robbery",
+      "Lab-Grown Diamond Price Plunge Reshapes US Engagement Rings",
+      "Melania Trump ditches diamond wedding ring for $200 ruby sparkler from defunct QVC line",
+      "Lab-Grown Diamond Prices Fall 30% in a Year; American Couples Buy Bigger Engagement Rings — Will Smaller Natural Diamonds Make a Comeback?",
+      "Frank & co.: Exclusive Year-End Gifts",
+      "There’s less than 12 hours left to score this diamond bracelet for $87 at Macy’s",
+      "CDs make unlikely comeback as Gen Z buys music it may never play",
+      "China Consumption Tax Reform 2027: Changes and Implications",
+      "What’s Your Passion?",
       "USA Cabinet Store Fairfax Adopts Project Proof Record as Its 2027 Standard for Every Kitchen Remodeling Project",
-      "Gold holds ground ahead of US inflation data",
-      "More From Retail Insider",
-      "What Indian shoppers can expect at Dubai's Gold Souk this shopping festival season",
-      "Steadview Capital sells 18.94 lakh BlueStone shares worth Rs 139 crore via block deal; Franklin Templeton",
-      "Chandukaka Saraf Jewels Brings Festive Cheer with VYBE and AG+ across 27 Stores",
-      "Messi Jewelry Expands Custom and Ready-to-Ship Lab-Grown",
-      "2 Seattle men arrested in $300K Tacoma jewelry store robbery"
+      "Bianca Diamonds taps Mercedes-Benz fashion platform to build brand visibility, aid discovery",
+      "High gold prices drive opportunities for platinum jewellery, says PGI",
+      "Gold rate on December 24: Check how much 22k gold prices cost at Malabar Gold, Kalyan Jewellers, Tanishq across cities",
+      "Gold rate today Tanishq vs Malabar vs Kalyan Jewellers December 25, Christmas: How much does 22k gold cost in your city?",
+      "Kimirica Adds New Store to Its Retail Network in New Delhi",
+      "Orova Ransomware Group: Victims, Leak Site, TTPs & IOCs",
+      "Pomellato Nudo Mini Collection: The 57-Facet Cut, the New Sizes, and Price Facts",
+      "Alarm at Diamonds Direct jewelry store, Beachwood OH",
+      "Motion alarm at jewelry store sales area, Beachwood OH",
+      "Keemti Jewels Opens Its First Ahmedabad Store On CG Road - Newz Daddy",
+      "China's cheap diamonds challenge a luxury industry built on rarity"
     ]
   },
   {
     "source": "belgium",
     "status": "ok",
     "provider": "google_news",
-    "feed_items": 4,
-    "in_window": 1,
-    "kept": 0,
+    "feed_items": 6,
+    "in_window": 6,
+    "kept": 1,
     "rejected_headlines": [
-      "Mastek appoints Ms. Rupa Vora as independent woman director"
+      "Diamand Rush - Part 2",
+      "Diamand Rush - Part 2",
+      "Rupa Vora Appointed Independent Director at Mastek",
+      "Ex-KBC, Calyon Bank Executive Ms. Rupa Vora join Mastek board as Ind. Director"
     ]
   },
   {
     "source": "india",
     "status": "ok",
     "provider": "google_news",
-    "feed_items": 34,
-    "in_window": 6,
-    "kept": 0,
+    "feed_items": 13,
+    "in_window": 13,
+    "kept": 3,
     "rejected_headlines": [
-      "Rapaport Intelligence Report: New Routes for Russian Diamonds",
-      "India’s new trade deals could lift key sector exports to $63 bn, but Rs 45,000 cr influx needed—ICRA",
-      "India’s latest trade pacts may generate USD 6.6 billion in additional exports by FY31: ICRA",
-      "Indias exports to FTA partners surge nearly 89 pc over nine years: Commerce Ministry",
-      "IGI launches Diamond Trust Center to boost consumer confidence while buying diamonds",
-      "GST refund overhaul: Why jewellers once sought higher GST rates and how new rules could unlock working capital"
+      "When Botswana discovered diamonds aren’t forever",
+      "Indias steel consumption rises 8.5% in November, exports plunge 59.5%",
+      "26th December 2026",
+      "Tanishq expands Diamond Expertise Centre to 250 cities, gets Sachin Tendulkar to endorse it",
+      "A Christmas tree worth Rs 125 crore? You can see it at Delhi's Taj Palace until January 5",
+      "Goldiam International GOLDIAM ORIGEM 30th Store Jaipur",
+      "Goldiam International Share Price Target 2027, 2028, 2029, 2030: Revenue Up 42% and Profit Up 58% in Q2 FY27",
+      "Keemti Jewels Opens Its First Ahmedabad Store On CG Road - Newz Daddy"
     ]
   },
   {
     "source": "dubai",
     "status": "ok",
     "provider": "google_news",
-    "feed_items": 21,
-    "in_window": 9,
-    "kept": 0,
+    "feed_items": 29,
+    "in_window": 29,
+    "kept": 5,
     "rejected_headlines": [
-      "Hailey Bieber Put the Dangling Diamond Charm Ring on the Map",
-      "It looks like the holiday won’t meet industry expectations",
-      "What Indian shoppers can expect at Dubai's Gold Souk this shopping festival season",
-      "From UAE’s Year Of Resilience To Christmas Eve Supermoon, 5 GCC Updates",
-      "Jack Diamond: Wrexham interest revealed before January 2027",
-      "GenZone highlights three-tier Dubai residency service with next-day Emirates ID processing option",
-      "The UAE Announces 2027 As The Year Of Resilience",
-      "Last-Minute Delta Mileage Run to Dubai: Worth It?",
-      "Sharjah Road Accident: Indian Consul General Meets Injured Nationals, Assures Support After 14 Killed,"
+      "DMCC, eValuer Launch Digital Rough-Diamond Valuation System",
+      "Not Dubai or London but this hotel in India spent seven days building one worth $13 million, with a 50-carat diamond and a 55-carat Paraiba tourmaline.",
+      "CBI registers case against Shrenuj Dubai Multi Commodities Centre for bank fraud case of Rs 98.82 crore",
+      "American writer William Kennedy, author of 'Ironweed,' dies at 98",
+      "Wedding sets, gifts and something for yourself: planning a jewellery budget for DSF",
+      "CBI registers Rs 100-crore loan fraud case against UAE-based Shrenuj Dubai Multi Commodities Centre and i",
+      "Dubai Gears Up for Dubai Shopping Festival as Winter Jewellery Season Commences",
+      "All of the Jewelry Kate Middleton Inherited From Queen Elizabeth",
+      "Watch Deftones Return To Paraguay After 15 Years At Asunciónico 2026",
+      "CBI files Rs 98.72 crore bank fraud case, raids in Mumbai",
+      "Ain Gold Wallet celebrates first anniversary with cashback and Dh200 diamond vouchers",
+      "Offset Spoils Rumored GF Melanie Jayda With Birkin, Patek & Giant Ring",
+      "Mahnoor Safdar’s baraat look and Dubai diamond jewellery take over the internet",
+      "CBI registers Rs 98.72 crore bank fraud case against Shrenuj Dubai Multi Commodities Centre",
+      "CBI Books Case Against Shrenuj Group, Directors Over Alleged ₹98.72 Crore Fraud; Searches Conducted In",
+      "Buying gold in Dubai this DSF? Five checks that make it a smart buy",
+      "Gold Souk, Gold District Or Mall: Where To Shop For Jewellery In Dubai This DSF",
+      "From wedding gold to self-gifts: how women are changing jewellery shopping at DSF",
+      "Malome Vector – Early Morning ft. Blaq Diamond",
+      "The corset double standard is WILD! 😭 Kim was told it was affecting his soul, but his new wife wore one for their wedding. Kimberly Kardashian remains the blueprint! #KimKardashian #CelebrityDrama #FashionIcon",
+      "CBI registers 98.72-crore bank fraud case, conducts searches in Mumbai",
+      "LATEST MOBILE PHONES"
     ]
   },
   {
     "source": "israel",
     "status": "ok",
     "provider": "google_news",
-    "feed_items": 10,
-    "in_window": 2,
-    "kept": 0,
+    "feed_items": 13,
+    "in_window": 13,
+    "kept": 1,
     "rejected_headlines": [
-      "Hadassah to house Israel's quantum computing center",
-      "Minnesota Family Finds 3.82-Carat Diamond in Arkansas Park"
+      "I dropped acid the day after Israel's '22 election. That mad trip has just ended",
+      "India is threatening Israel's tech advantage, but it could also be its gateway to America",
+      "From the Olympics to ‘DWTS’: The top 10 Jewish sports moments of 2026",
+      "Thousands gather in Bethlehem’s Manger Square on Christmas Eve",
+      "Stolen credit card leads to arrest in Tiberias break-ins",
+      "Stronger academic ties, research collaboration with India in 2027, says Israel’s Ambassador-designate Sharon Bar-li",
+      "Upskilling is key amid AI change, says Marriott Vacations Worldwide CHRO",
+      "Israels Ambassador-designate Sharon Bar-li extends Christmas greetings",
+      "Trump says he plans to read chip export bill and sign it into law",
+      "China urges US to stop 'weaponizing' trade as Trump mulls chip bill approval",
+      "AI is ending the research grind in finance, says LSEG data expert",
+      "Israeli strikes in Gaza kill eight people, Palestinian officials say"
     ]
   },
   {
     "source": "prices",
     "status": "ok",
     "provider": "google_news",
-    "feed_items": 10,
-    "in_window": 2,
+    "feed_items": 4,
+    "in_window": 4,
     "kept": 0,
-    "rejected_headlines": [
-      "Rapaport Intelligence Report: New Routes for Russian Diamonds",
-      "India’s new trade deals could lift key sector exports to $63 bn, but Rs 45,000 cr influx needed—ICRA"
-    ]
+    "rejected_headlines": []
   },
   {
     "source": "supply",
     "status": "ok",
     "provider": "google_news",
-    "feed_items": 4,
-    "in_window": 2,
-    "kept": 0,
+    "feed_items": 11,
+    "in_window": 11,
+    "kept": 5,
     "rejected_headlines": [
-      "Unearthing Africa’s Untapped Carbon Assets"
+      "City to host India’s first foreign rough diamond auction"
     ]
   },
   {
     "source": "demand",
     "status": "ok",
     "provider": "google_news",
-    "feed_items": 20,
-    "in_window": 2,
-    "kept": 0,
+    "feed_items": 12,
+    "in_window": 12,
+    "kept": 5,
     "rejected_headlines": [
-      "10 Experts Predict What Jewelry and Watches Will Look Like in 2027",
-      "Anjali Labtech Ltd IPO Date: Check Issue Date, Price, Lot size, Subscription, News and Details - Moneycontrol"
+      "Plunging Lab-Grown Diamond Prices Fuel Demand for Bigger Engagement Rings"
     ]
   },
   {
     "source": "policy",
     "status": "ok",
     "provider": "google_news",
-    "feed_items": 15,
-    "in_window": 3,
-    "kept": 0,
+    "feed_items": 10,
+    "in_window": 10,
+    "kept": 1,
     "rejected_headlines": [
-      "Rapaport Intelligence Report: New Routes for Russian Diamonds",
-      "From UAE’s Year Of Resilience To Christmas Eve Supermoon, 5 GCC Updates",
-      "Minnesota Family Finds 3.82-Carat Diamond in Arkansas Park"
+      "DMCC, eValuer Launch Digital Rough-Diamond Valuation System",
+      "US-China trade deal extended as Trump and Xi delay tariff escalation",
+      "Will make our coal mines BOOM: Trump says 100% tariff imposed on anthracite coal imports",
+      "India's effective US tariff could fall to 11.5% after trade deal: RBI bulletin",
+      "Armenia Extends Wheat Export Ban Outside EAEU Through July 2027",
+      "India should seek 10% tariff parity with competing economies under US trade deal: IIFT VC",
+      "US-China trade truce extended despite technology export dispute",
+      "India-US trade deal: Will Indian exporters gain an edge as effective US tariffs fall to 11.5%?"
     ]
   }
 ]
