@@ -1,0 +1,170 @@
+[
+  {
+    "source": "rapaport",
+    "status": "ok",
+    "provider": "google_news",
+    "feed_items": 5,
+    "in_window": 4,
+    "kept": 1,
+    "rejected_headlines": [
+      "News Archives",
+      "Surat’s First Auction Marks New Era for India’s Rough-Diamond Sector",
+      "Chosen by You: The 10 Most-Read Stories of 2026"
+    ]
+  },
+  {
+    "source": "jck",
+    "status": "ok",
+    "provider": "google_news",
+    "feed_items": 2,
+    "in_window": 1,
+    "kept": 0,
+    "rejected_headlines": [
+      "Exhibitor Details"
+    ]
+  },
+  {
+    "source": "national_jeweler",
+    "status": "ok",
+    "provider": "google_news",
+    "feed_items": 0,
+    "in_window": 0,
+    "kept": 0,
+    "rejected_headlines": []
+  },
+  {
+    "source": "idex",
+    "status": "ok",
+    "provider": "google_news",
+    "feed_items": 2,
+    "in_window": 2,
+    "kept": 2,
+    "rejected_headlines": []
+  },
+  {
+    "source": "jewellery_outlook",
+    "status": "ok",
+    "provider": "google_news",
+    "feed_items": 4,
+    "in_window": 0,
+    "kept": 0,
+    "rejected_headlines": []
+  },
+  {
+    "source": "usa",
+    "status": "ok",
+    "provider": "google_news",
+    "feed_items": 35,
+    "in_window": 13,
+    "kept": 4,
+    "rejected_headlines": [
+      "Rare Carat",
+      "The Jewelry Wire Sunday list of links (week of Dec. 28)",
+      "Marissa Collections",
+      "London Jewelers",
+      "Fortunoff - Retail Brand Revival",
+      "Home Consignment Center",
+      "Jungle Jim's International Market",
+      "Orova Ransomware Group: Victims, Leak Site, TTPs & IOCs",
+      "China's cheap diamonds challenge a luxury industry built on rarity"
+    ]
+  },
+  {
+    "source": "belgium",
+    "status": "ok",
+    "provider": "google_news",
+    "feed_items": 6,
+    "in_window": 0,
+    "kept": 0,
+    "rejected_headlines": []
+  },
+  {
+    "source": "india",
+    "status": "ok",
+    "provider": "google_news",
+    "feed_items": 18,
+    "in_window": 8,
+    "kept": 3,
+    "rejected_headlines": [
+      "How China's lab-grown gems boom is putting pressure on Surat: What lies ahead for India's natural diamond trade?",
+      "The Jewelry Wire Sunday list of links (week of Dec. 28)",
+      "Indias economy grows nearly 8%, exports touch USD 860bn: PM lists Indias 2026 milestones in Mann Ki Baat",
+      "Indias exports may sustain growth momentum in FY27 as trade agreements widen market access: Govt"
+    ]
+  },
+  {
+    "source": "dubai",
+    "status": "ok",
+    "provider": "google_news",
+    "feed_items": 26,
+    "in_window": 4,
+    "kept": 0,
+    "rejected_headlines": [
+      "REWIND: Luiten shines brightest at Diamond CC",
+      "The Jewelry Wire Sunday list of links (week of Dec. 28)",
+      "How Much Did Rory McIlroy's Caddie Harry Diamond Earn in 2026?",
+      "Offset Spoils Rumored GF Melanie Jayda With Birkin, Patek & Giant Ring"
+    ]
+  },
+  {
+    "source": "israel",
+    "status": "ok",
+    "provider": "google_news",
+    "feed_items": 16,
+    "in_window": 8,
+    "kept": 2,
+    "rejected_headlines": [
+      "Israeli protest against new government turns violent as Eisenkot warns against incitement",
+      "Hezbollah Confirms Death of Chief of Staff in Israeli Strike",
+      "Eisenkot's government faces protests as Netanyahu-backed Tel Aviv rally turns violent",
+      "How China Is Turning Diamonds From Rare Luxury To Everyday Purchase | Explained",
+      "Israel says Hamas Judea and Samaria Chief Shakeeb Owewi killed in Gaza airstrike",
+      "Israel says Hezbollah Chief Of Staff Bilal Abu Issa killed in airstrike near Beirut"
+    ]
+  },
+  {
+    "source": "prices",
+    "status": "ok",
+    "provider": "google_news",
+    "feed_items": 9,
+    "in_window": 4,
+    "kept": 0,
+    "rejected_headlines": [
+      "How China's lab-grown gems boom is putting pressure on Surat: What lies ahead for India's natural diamond trade?"
+    ]
+  },
+  {
+    "source": "supply",
+    "status": "ok",
+    "provider": "google_news",
+    "feed_items": 13,
+    "in_window": 5,
+    "kept": 0,
+    "rejected_headlines": [
+      "Surat’s First Auction Marks New Era for India’s Rough-Diamond Sector"
+    ]
+  },
+  {
+    "source": "demand",
+    "status": "ok",
+    "provider": "google_news",
+    "feed_items": 13,
+    "in_window": 6,
+    "kept": 0,
+    "rejected_headlines": [
+      "How China's lab-grown gems boom is putting pressure on Surat: What lies ahead for India's natural diamond trade?",
+      "Gold, Silver and Diamond Rate Today in India: Which Is More…"
+    ]
+  },
+  {
+    "source": "policy",
+    "status": "ok",
+    "provider": "google_news",
+    "feed_items": 5,
+    "in_window": 1,
+    "kept": 0,
+    "rejected_headlines": [
+      "India’s US export tariff burden may fall to 11.5% under trade deal: RBI"
+    ]
+  }
+]

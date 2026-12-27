@@ -3,38 +3,31 @@
     "source": "rapaport",
     "status": "ok",
     "provider": "google_news",
-    "feed_items": 11,
-    "in_window": 10,
-    "kept": 0,
+    "feed_items": 5,
+    "in_window": 4,
+    "kept": 1,
     "rejected_headlines": [
-      "Market Comment: December 24, 2026",
       "News Archives",
-      "DMCC, eValuer Launch Digital Rough-Diamond Valuation System",
-      "Diamond Board of Namibia Names New Board Members",
-      "Frauds, Crimes, Scams and Scandals: The Cases That Headlined 2026",
-      "News Archives",
-      "- Rapaport",
-      "- Rapaport",
-      "- Rapaport",
-      "- Rapaport"
+      "Surat’s First Auction Marks New Era for India’s Rough-Diamond Sector",
+      "Chosen by You: The 10 Most-Read Stories of 2026"
     ]
   },
   {
     "source": "jck",
     "status": "ok",
     "provider": "google_news",
-    "feed_items": 1,
+    "feed_items": 2,
     "in_window": 1,
     "kept": 0,
     "rejected_headlines": [
-      "Product Details"
+      "Exhibitor Details"
     ]
   },
   {
     "source": "national_jeweler",
     "status": "ok",
     "provider": "google_news",
-    "feed_items": 10,
+    "feed_items": 0,
     "in_window": 0,
     "kept": 0,
     "rejected_headlines": []
@@ -45,17 +38,14 @@
     "provider": "google_news",
     "feed_items": 2,
     "in_window": 2,
-    "kept": 0,
-    "rejected_headlines": [
-      "Auction of Abbe Lane Jewelry Raises $2.8m",
-      "IGI Plans \"World's Biggest Grading Lab\" in Surat"
-    ]
+    "kept": 2,
+    "rejected_headlines": []
   },
   {
     "source": "jewellery_outlook",
     "status": "ok",
     "provider": "google_news",
-    "feed_items": 3,
+    "feed_items": 4,
     "in_window": 0,
     "kept": 0,
     "rejected_headlines": []
@@ -64,29 +54,18 @@
     "source": "usa",
     "status": "ok",
     "provider": "google_news",
-    "feed_items": 28,
-    "in_window": 28,
-    "kept": 7,
+    "feed_items": 35,
+    "in_window": 13,
+    "kept": 4,
     "rejected_headlines": [
-      "Lab-Grown Diamond Price Plunge Reshapes US Engagement Rings",
-      "Melania Trump ditches diamond wedding ring for $200 ruby sparkler from defunct QVC line",
-      "Lab-Grown Diamond Prices Fall 30% in a Year; American Couples Buy Bigger Engagement Rings — Will Smaller Natural Diamonds Make a Comeback?",
-      "Frank & co.: Exclusive Year-End Gifts",
-      "There’s less than 12 hours left to score this diamond bracelet for $87 at Macy’s",
-      "CDs make unlikely comeback as Gen Z buys music it may never play",
-      "China Consumption Tax Reform 2027: Changes and Implications",
-      "What’s Your Passion?",
-      "USA Cabinet Store Fairfax Adopts Project Proof Record as Its 2027 Standard for Every Kitchen Remodeling Project",
-      "Bianca Diamonds taps Mercedes-Benz fashion platform to build brand visibility, aid discovery",
-      "High gold prices drive opportunities for platinum jewellery, says PGI",
-      "Gold rate on December 24: Check how much 22k gold prices cost at Malabar Gold, Kalyan Jewellers, Tanishq across cities",
-      "Gold rate today Tanishq vs Malabar vs Kalyan Jewellers December 25, Christmas: How much does 22k gold cost in your city?",
-      "Kimirica Adds New Store to Its Retail Network in New Delhi",
+      "Rare Carat",
+      "The Jewelry Wire Sunday list of links (week of Dec. 28)",
+      "Marissa Collections",
+      "London Jewelers",
+      "Fortunoff - Retail Brand Revival",
+      "Home Consignment Center",
+      "Jungle Jim's International Market",
       "Orova Ransomware Group: Victims, Leak Site, TTPs & IOCs",
-      "Pomellato Nudo Mini Collection: The 57-Facet Cut, the New Sizes, and Price Facts",
-      "Alarm at Diamonds Direct jewelry store, Beachwood OH",
-      "Motion alarm at jewelry store sales area, Beachwood OH",
-      "Keemti Jewels Opens Its First Ahmedabad Store On CG Road - Newz Daddy",
       "China's cheap diamonds challenge a luxury industry built on rarity"
     ]
   },
@@ -95,134 +74,97 @@
     "status": "ok",
     "provider": "google_news",
     "feed_items": 6,
-    "in_window": 6,
-    "kept": 1,
-    "rejected_headlines": [
-      "Diamand Rush - Part 2",
-      "Diamand Rush - Part 2",
-      "Rupa Vora Appointed Independent Director at Mastek",
-      "Ex-KBC, Calyon Bank Executive Ms. Rupa Vora join Mastek board as Ind. Director"
-    ]
+    "in_window": 0,
+    "kept": 0,
+    "rejected_headlines": []
   },
   {
     "source": "india",
     "status": "ok",
     "provider": "google_news",
-    "feed_items": 13,
-    "in_window": 13,
+    "feed_items": 18,
+    "in_window": 8,
     "kept": 3,
     "rejected_headlines": [
-      "When Botswana discovered diamonds aren’t forever",
-      "Indias steel consumption rises 8.5% in November, exports plunge 59.5%",
-      "26th December 2026",
-      "Tanishq expands Diamond Expertise Centre to 250 cities, gets Sachin Tendulkar to endorse it",
-      "A Christmas tree worth Rs 125 crore? You can see it at Delhi's Taj Palace until January 5",
-      "Goldiam International GOLDIAM ORIGEM 30th Store Jaipur",
-      "Goldiam International Share Price Target 2027, 2028, 2029, 2030: Revenue Up 42% and Profit Up 58% in Q2 FY27",
-      "Keemti Jewels Opens Its First Ahmedabad Store On CG Road - Newz Daddy"
+      "How China's lab-grown gems boom is putting pressure on Surat: What lies ahead for India's natural diamond trade?",
+      "The Jewelry Wire Sunday list of links (week of Dec. 28)",
+      "Indias economy grows nearly 8%, exports touch USD 860bn: PM lists Indias 2026 milestones in Mann Ki Baat",
+      "Indias exports may sustain growth momentum in FY27 as trade agreements widen market access: Govt"
     ]
   },
   {
     "source": "dubai",
     "status": "ok",
     "provider": "google_news",
-    "feed_items": 29,
-    "in_window": 29,
-    "kept": 5,
+    "feed_items": 26,
+    "in_window": 4,
+    "kept": 0,
     "rejected_headlines": [
-      "DMCC, eValuer Launch Digital Rough-Diamond Valuation System",
-      "Not Dubai or London but this hotel in India spent seven days building one worth $13 million, with a 50-carat diamond and a 55-carat Paraiba tourmaline.",
-      "CBI registers case against Shrenuj Dubai Multi Commodities Centre for bank fraud case of Rs 98.82 crore",
-      "American writer William Kennedy, author of 'Ironweed,' dies at 98",
-      "Wedding sets, gifts and something for yourself: planning a jewellery budget for DSF",
-      "CBI registers Rs 100-crore loan fraud case against UAE-based Shrenuj Dubai Multi Commodities Centre and i",
-      "Dubai Gears Up for Dubai Shopping Festival as Winter Jewellery Season Commences",
-      "All of the Jewelry Kate Middleton Inherited From Queen Elizabeth",
-      "Watch Deftones Return To Paraguay After 15 Years At Asunciónico 2026",
-      "CBI files Rs 98.72 crore bank fraud case, raids in Mumbai",
-      "Ain Gold Wallet celebrates first anniversary with cashback and Dh200 diamond vouchers",
-      "Offset Spoils Rumored GF Melanie Jayda With Birkin, Patek & Giant Ring",
-      "Mahnoor Safdar’s baraat look and Dubai diamond jewellery take over the internet",
-      "CBI registers Rs 98.72 crore bank fraud case against Shrenuj Dubai Multi Commodities Centre",
-      "CBI Books Case Against Shrenuj Group, Directors Over Alleged ₹98.72 Crore Fraud; Searches Conducted In",
-      "Buying gold in Dubai this DSF? Five checks that make it a smart buy",
-      "Gold Souk, Gold District Or Mall: Where To Shop For Jewellery In Dubai This DSF",
-      "From wedding gold to self-gifts: how women are changing jewellery shopping at DSF",
-      "Malome Vector – Early Morning ft. Blaq Diamond",
-      "The corset double standard is WILD! 😭 Kim was told it was affecting his soul, but his new wife wore one for their wedding. Kimberly Kardashian remains the blueprint! #KimKardashian #CelebrityDrama #FashionIcon",
-      "CBI registers 98.72-crore bank fraud case, conducts searches in Mumbai",
-      "LATEST MOBILE PHONES"
+      "REWIND: Luiten shines brightest at Diamond CC",
+      "The Jewelry Wire Sunday list of links (week of Dec. 28)",
+      "How Much Did Rory McIlroy's Caddie Harry Diamond Earn in 2026?",
+      "Offset Spoils Rumored GF Melanie Jayda With Birkin, Patek & Giant Ring"
     ]
   },
   {
     "source": "israel",
     "status": "ok",
     "provider": "google_news",
-    "feed_items": 13,
-    "in_window": 13,
-    "kept": 1,
+    "feed_items": 16,
+    "in_window": 8,
+    "kept": 2,
     "rejected_headlines": [
-      "I dropped acid the day after Israel's '22 election. That mad trip has just ended",
-      "India is threatening Israel's tech advantage, but it could also be its gateway to America",
-      "From the Olympics to ‘DWTS’: The top 10 Jewish sports moments of 2026",
-      "Thousands gather in Bethlehem’s Manger Square on Christmas Eve",
-      "Stolen credit card leads to arrest in Tiberias break-ins",
-      "Stronger academic ties, research collaboration with India in 2027, says Israel’s Ambassador-designate Sharon Bar-li",
-      "Upskilling is key amid AI change, says Marriott Vacations Worldwide CHRO",
-      "Israels Ambassador-designate Sharon Bar-li extends Christmas greetings",
-      "Trump says he plans to read chip export bill and sign it into law",
-      "China urges US to stop 'weaponizing' trade as Trump mulls chip bill approval",
-      "AI is ending the research grind in finance, says LSEG data expert",
-      "Israeli strikes in Gaza kill eight people, Palestinian officials say"
+      "Israeli protest against new government turns violent as Eisenkot warns against incitement",
+      "Hezbollah Confirms Death of Chief of Staff in Israeli Strike",
+      "Eisenkot's government faces protests as Netanyahu-backed Tel Aviv rally turns violent",
+      "How China Is Turning Diamonds From Rare Luxury To Everyday Purchase | Explained",
+      "Israel says Hamas Judea and Samaria Chief Shakeeb Owewi killed in Gaza airstrike",
+      "Israel says Hezbollah Chief Of Staff Bilal Abu Issa killed in airstrike near Beirut"
     ]
   },
   {
     "source": "prices",
     "status": "ok",
     "provider": "google_news",
-    "feed_items": 4,
+    "feed_items": 9,
     "in_window": 4,
     "kept": 0,
-    "rejected_headlines": []
+    "rejected_headlines": [
+      "How China's lab-grown gems boom is putting pressure on Surat: What lies ahead for India's natural diamond trade?"
+    ]
   },
   {
     "source": "supply",
     "status": "ok",
     "provider": "google_news",
-    "feed_items": 11,
-    "in_window": 11,
-    "kept": 5,
+    "feed_items": 13,
+    "in_window": 5,
+    "kept": 0,
     "rejected_headlines": [
-      "City to host India’s first foreign rough diamond auction"
+      "Surat’s First Auction Marks New Era for India’s Rough-Diamond Sector"
     ]
   },
   {
     "source": "demand",
     "status": "ok",
     "provider": "google_news",
-    "feed_items": 12,
-    "in_window": 12,
-    "kept": 5,
+    "feed_items": 13,
+    "in_window": 6,
+    "kept": 0,
     "rejected_headlines": [
-      "Plunging Lab-Grown Diamond Prices Fuel Demand for Bigger Engagement Rings"
+      "How China's lab-grown gems boom is putting pressure on Surat: What lies ahead for India's natural diamond trade?",
+      "Gold, Silver and Diamond Rate Today in India: Which Is More…"
     ]
   },
   {
     "source": "policy",
     "status": "ok",
     "provider": "google_news",
-    "feed_items": 10,
-    "in_window": 10,
-    "kept": 1,
+    "feed_items": 5,
+    "in_window": 1,
+    "kept": 0,
     "rejected_headlines": [
-      "DMCC, eValuer Launch Digital Rough-Diamond Valuation System",
-      "US-China trade deal extended as Trump and Xi delay tariff escalation",
-      "Will make our coal mines BOOM: Trump says 100% tariff imposed on anthracite coal imports",
-      "India's effective US tariff could fall to 11.5% after trade deal: RBI bulletin",
-      "Armenia Extends Wheat Export Ban Outside EAEU Through July 2027",
-      "India should seek 10% tariff parity with competing economies under US trade deal: IIFT VC",
-      "US-China trade truce extended despite technology export dispute",
-      "India-US trade deal: Will Indian exporters gain an edge as effective US tariffs fall to 11.5%?"
+      "India’s US export tariff burden may fall to 11.5% under trade deal: RBI"
     ]
   }
 ]
