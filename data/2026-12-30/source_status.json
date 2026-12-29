@@ -1,0 +1,199 @@
+[
+  {
+    "source": "rapaport",
+    "status": "ok",
+    "provider": "google_news",
+    "feed_items": 10,
+    "in_window": 3,
+    "kept": 1,
+    "rejected_headlines": [
+      "A Look Back at 2026’s Most Interesting Auction Items",
+      "The Best Feel-Good Diamond Stories of the Year"
+    ]
+  },
+  {
+    "source": "jck",
+    "status": "ok",
+    "provider": "google_news",
+    "feed_items": 1,
+    "in_window": 0,
+    "kept": 0,
+    "rejected_headlines": []
+  },
+  {
+    "source": "national_jeweler",
+    "status": "ok",
+    "provider": "google_news",
+    "feed_items": 24,
+    "in_window": 4,
+    "kept": 0,
+    "rejected_headlines": [
+      "Sy Kessler Highlights Its Electronic Gold Testers",
+      "Jewelry Designer Helen Ficalora, a Courageous Creative, Dies at 66",
+      "These Jewelry Brands, Watches Have the Best Resale Value, Says Rebag",
+      "Resolutions Fade, Data Habits Compound"
+    ]
+  },
+  {
+    "source": "idex",
+    "status": "ok",
+    "provider": "google_news",
+    "feed_items": 6,
+    "in_window": 1,
+    "kept": 0,
+    "rejected_headlines": [
+      "Botswana Diamond Sector Contracts 18%"
+    ]
+  },
+  {
+    "source": "jewellery_outlook",
+    "status": "ok",
+    "provider": "google_news",
+    "feed_items": 5,
+    "in_window": 0,
+    "kept": 0,
+    "rejected_headlines": []
+  },
+  {
+    "source": "usa",
+    "status": "ok",
+    "provider": "google_news",
+    "feed_items": 46,
+    "in_window": 19,
+    "kept": 2,
+    "rejected_headlines": [
+      "15 Jewelry Store Mascots, Including a Costumed Diamond",
+      "Nishka Momentous Jewellery takes ‘Diamonds Are for Everyone’ campaign to UAE market after India",
+      "These Jewelry Brands, Watches Have the Best Resale Value, Says Rebag",
+      "Claire’s",
+      "Singer Jennifer Lopez, 57, Wore a Cartier Panthère Ring Reportedly From Ex-Fiancé Alex Rodriguez in Instagram Photos, Then Its $173,000 Price From 2018 Had Climbed to About $293,000",
+      "Dubai Diamond Dazzle: How to make the most of DSF’S 9 days diamond offers",
+      "Anjali LabTech shares retreat 4% after rallying 55% in stellar D-Street debut",
+      "Orova Ransomware Group: Victims, Leak Site, TTPs & IOCs",
+      "Gold rate today Tanishq vs Malabar vs Kalyan Jewellers December 29, Tuesday: Check 22k gold prices ahead of New Year",
+      "Tiffany & Co. Time for Speed Desk Clock: 1 of 30, With 18 Carats of Diamonds, at Auction",
+      "How Indriya is Crafting a New Chapter in India’s Jewellery Retail",
+      "Aurya Diamonds Taps Olympic Champion Manu Bhaker for Brand Campaign",
+      "P N Gadgil Jewellers Opens New YOOU Store In Gurugram, Totaling 88 Stores",
+      "Braedon Price, Known as \"The Don,\" Leads The Don Jeweler Past 40,000 Sales in Eight Months",
+      "China's cheap diamonds challenge a luxury industry built on rarity",
+      "Aurya Diamonds signs Olympic champion Manu Bhaker as Brand Ambassador",
+      "Future Of Premium Jewellery Retail: Technology, Trust And Personalisation"
+    ]
+  },
+  {
+    "source": "belgium",
+    "status": "ok",
+    "provider": "google_news",
+    "feed_items": 4,
+    "in_window": 2,
+    "kept": 1,
+    "rejected_headlines": [
+      "Gujarat’s diamond firm gifts 70 cars, including six BMWs, to employees at silver jubilee celebration"
+    ]
+  },
+  {
+    "source": "india",
+    "status": "ok",
+    "provider": "google_news",
+    "feed_items": 23,
+    "in_window": 11,
+    "kept": 0,
+    "rejected_headlines": [
+      "India eyes trade boosts as US, EU, Canada deals open avenues",
+      "Indias electronics exports surge nearly 30% to Rs 4.24 lakh crore in FY26 as manufacturing expands",
+      "Dubai Diamond Dazzle: How to make the most of DSF’S 9 days diamond offers",
+      "Malabar Gold & Diamonds launches sixteenth edition of its flagship ‘Brides of India’ campaign",
+      "West Asia conflict reshapes Indias trade; exports to seven major regional markets fall 10%: Report",
+      "From euphoria to rout: Gold and silver suffer a spectacular reversal in 2026",
+      "Aurya Diamonds signs Olympic champion Manu Bhaker as Brand Ambassador",
+      "Pothys Swarna Mahal features actor Jyotika in VYRA campaign to promote diamond jewellery",
+      "Tanishq expands Diamond Expertise Centre to 250 cities, gets Sachin Tendulkar to endorse it",
+      "Gujarat Emerges as India’s Top Exporting and Manufacturing State: RBI Data"
+    ]
+  },
+  {
+    "source": "dubai",
+    "status": "ok",
+    "provider": "google_news",
+    "feed_items": 23,
+    "in_window": 13,
+    "kept": 2,
+    "rejected_headlines": [
+      "Dubai Diamond Dazzle: How to make the most of DSF’S 9 days diamond offers",
+      "Ronaldo’s diamond emblazoned trophy",
+      "Nishka Momentous Jewellery takes ‘Diamonds Are for Everyone’ campaign to UAE market after India",
+      "India hosts ‘landmark’ rough-diamond sale",
+      "Surat Diamond Bourse holds first-ever rough diamond auction: UAE company conducts sale; local traders to sa...",
+      "Buying gold in Dubai this DSF? Five checks that make it a smart buy",
+      "Why smartphones got more expensive in 2026: Will prices rise further in 2027? | ET TechPulse",
+      "Top 10 microcap stocks turn multibaggers with gains of up to 400% in 2026! How many do you have?",
+      "A new Rs 12 crore Rolls-Royce for his 61st birthday! Former Haryana minister Gopal Kanda arrives in Sirsa",
+      "Best Luxury Investment Jewelry in 2027: Van Cleef & Arpels, Cartier, and Bvlgari Value Guide"
+    ]
+  },
+  {
+    "source": "israel",
+    "status": "ok",
+    "provider": "google_news",
+    "feed_items": 17,
+    "in_window": 7,
+    "kept": 0,
+    "rejected_headlines": [
+      "The Mogen David Diamond, One Of The World's Rarest Gems, Is Set For Its First-Ever Private Sale",
+      "Press Release",
+      "King: The Diamond-Structured Platform In Shah Rukh Khan's King Opening Scene Actually Exists In Real Life!",
+      "Ramon.Space - Programmable Computers in Orbit",
+      "Shah Rukh Khan’s King opening scene resembles Georgia’s stunning diamond glass bridge suspended over...",
+      "Why did Bengaluru EV startup Shoffr collapse? Co-founder Vikas Bardia reveals"
+    ]
+  },
+  {
+    "source": "prices",
+    "status": "ok",
+    "provider": "google_news",
+    "feed_items": 8,
+    "in_window": 1,
+    "kept": 0,
+    "rejected_headlines": []
+  },
+  {
+    "source": "supply",
+    "status": "ok",
+    "provider": "google_news",
+    "feed_items": 14,
+    "in_window": 4,
+    "kept": 0,
+    "rejected_headlines": [
+      "India hosts ‘landmark’ rough-diamond sale",
+      "Surat Diamond Bourse holds first-ever rough diamond auction: UAE company conducts sale; local traders to sa...",
+      "Chinese nickel producers shelve Indonesian output cuts as margins improve, sources say"
+    ]
+  },
+  {
+    "source": "demand",
+    "status": "ok",
+    "provider": "google_news",
+    "feed_items": 39,
+    "in_window": 6,
+    "kept": 0,
+    "rejected_headlines": [
+      "Chinese nickel producers shelve Indonesian output cuts as margins improve, sources say",
+      "Anjali LabTech shares retreat 4% after rallying 55% in stellar D-Street debut",
+      "How are lab grown diamonds changing the market?",
+      "China's cheap diamonds challenge a luxury industry built on rarity"
+    ]
+  },
+  {
+    "source": "policy",
+    "status": "ok",
+    "provider": "google_news",
+    "feed_items": 10,
+    "in_window": 3,
+    "kept": 0,
+    "rejected_headlines": [
+      "India eyes trade boosts as US, EU, Canada deals open avenues",
+      "Mexico Doubles Down on Cuba, Asks To Speak Before U.N. Security Council"
+    ]
+  }
+]
