@@ -1,0 +1,184 @@
+[
+  {
+    "source": "rapaport",
+    "status": "ok",
+    "provider": "google_news",
+    "feed_items": 8,
+    "in_window": 4,
+    "kept": 0,
+    "rejected_headlines": [
+      "2026’s Greatest Hits: The Buzzwords That Kept Making News",
+      "Jewelry Designer Helen Ficalora Dies at 66",
+      "Surat’s First Auction Marks New Era for India’s Rough-Diamond Sector",
+      "Feeling the Click: This Year’s Most-Viewed Social Media Posts"
+    ]
+  },
+  {
+    "source": "jck",
+    "status": "ok",
+    "provider": "google_news",
+    "feed_items": 2,
+    "in_window": 0,
+    "kept": 0,
+    "rejected_headlines": []
+  },
+  {
+    "source": "national_jeweler",
+    "status": "ok",
+    "provider": "google_news",
+    "feed_items": 6,
+    "in_window": 2,
+    "kept": 0,
+    "rejected_headlines": [
+      "Jewelers Mutual Study Digs Into Heirloom Jewelry",
+      "The Best Jewelry Collections, Debuts, and Ads of 2026"
+    ]
+  },
+  {
+    "source": "idex",
+    "status": "ok",
+    "provider": "google_news",
+    "feed_items": 4,
+    "in_window": 2,
+    "kept": 0,
+    "rejected_headlines": [
+      "US Jewelry Sales Disappoint: Just 1% Holiday Growth",
+      "Hole-in-Wall Thieves Rent Shop Next Door to Steal Gold and Silver"
+    ]
+  },
+  {
+    "source": "jewellery_outlook",
+    "status": "ok",
+    "provider": "google_news",
+    "feed_items": 2,
+    "in_window": 0,
+    "kept": 0,
+    "rejected_headlines": []
+  },
+  {
+    "source": "usa",
+    "status": "ok",
+    "provider": "google_news",
+    "feed_items": 37,
+    "in_window": 15,
+    "kept": 3,
+    "rejected_headlines": [
+      "2026’s Greatest Hits: The Buzzwords That Kept Making News",
+      "Jennifer Lopez’s glam Christmas look includes six-figure diamonds, sequins and feathers",
+      "Rolling Stones mark Weston resident Keith Richards’ birthday with new video and jewelry line",
+      "3 international retail brands plan Orlando debuts at The Florida Mall",
+      "The Best Jewelry Collections, Debuts, and Ads of 2026",
+      "Feeling the Click: This Year’s Most-Viewed Social Media Posts",
+      "Opera Jeweller Newyork Design Indian Style | Jubileehills | Hyderabad  7774966666",
+      "Last minute diamond deals! Score 60% off this tennis bracelet for the New Year",
+      "Attic Salt - A gift shop with personality",
+      "Chandukaka Saraf Jewels Introduces an Exclusive Jewellery Learning Experience for Students",
+      "Surat emerges as ‘Global Trade Hub’ with $10.55 bn exports",
+      "China's cheap diamonds challenge a luxury industry built on rarity"
+    ]
+  },
+  {
+    "source": "belgium",
+    "status": "ok",
+    "provider": "google_news",
+    "feed_items": 5,
+    "in_window": 1,
+    "kept": 1,
+    "rejected_headlines": []
+  },
+  {
+    "source": "india",
+    "status": "ok",
+    "provider": "google_news",
+    "feed_items": 19,
+    "in_window": 4,
+    "kept": 0,
+    "rejected_headlines": [
+      "What the world's biggest economies make the most money from exporting | lovemoney.com",
+      "2026’s Greatest Hits: The Buzzwords That Kept Making News",
+      "Surat emerges as ‘Global Trade Hub’ with $10.55 bn exports",
+      "From euphoria to rout: Gold and silver suffer a spectacular reversal in 2026"
+    ]
+  },
+  {
+    "source": "dubai",
+    "status": "ok",
+    "provider": "google_news",
+    "feed_items": 20,
+    "in_window": 4,
+    "kept": 0,
+    "rejected_headlines": [
+      "Meet Ailes, the Dubai fine jewellery house",
+      "India hosts ‘landmark’ rough-diamond sale",
+      "Buying gold in Dubai this DSF? Five checks that make it a smart buy"
+    ]
+  },
+  {
+    "source": "israel",
+    "status": "ok",
+    "provider": "google_news",
+    "feed_items": 13,
+    "in_window": 3,
+    "kept": 0,
+    "rejected_headlines": [
+      "2026’s Greatest Hits: The Buzzwords That Kept Making News",
+      "Gaza's Health Ministry: Palestinian death toll from the Israel-Hamas war has reached 75,000",
+      "Surat emerges as ‘Global Trade Hub’ with $10.55 bn exports"
+    ]
+  },
+  {
+    "source": "prices",
+    "status": "ok",
+    "provider": "google_news",
+    "feed_items": 11,
+    "in_window": 4,
+    "kept": 0,
+    "rejected_headlines": [
+      "Anjali LabTech Share Price Up 55% on Listing Day",
+      "News by CNBC TV18 on TradingView, 2026-12-28 — cnbctv:2d9530b50094b:0",
+      "Anjali Labtech IPO Listing: Stock Jumps 53% On D-Street Debut",
+      "Anjali Labtech IPO Listing at 49.8% Premium: Price, Financials"
+    ]
+  },
+  {
+    "source": "supply",
+    "status": "ok",
+    "provider": "google_news",
+    "feed_items": 18,
+    "in_window": 6,
+    "kept": 2,
+    "rejected_headlines": [
+      "India hosts ‘landmark’ rough-diamond sale",
+      "Surat’s First Auction Marks New Era for India’s Rough-Diamond Sector",
+      "Chinese nickel producers shelve Indonesian output cuts as margins improve, sources say",
+      "Firm dollar and Fed rate hike bets pressure gold prices"
+    ]
+  },
+  {
+    "source": "demand",
+    "status": "ok",
+    "provider": "google_news",
+    "feed_items": 15,
+    "in_window": 2,
+    "kept": 1,
+    "rejected_headlines": [
+      "Gold, silver to remain volatile amid thin holiday trade; investors eye Fed minutes: Analysts"
+    ]
+  },
+  {
+    "source": "policy",
+    "status": "ok",
+    "provider": "google_news",
+    "feed_items": 7,
+    "in_window": 6,
+    "kept": 0,
+    "rejected_headlines": [
+      "2026’s Greatest Hits: The Buzzwords That Kept Making News",
+      "FACTBOX: Key mineral exports from Cuba",
+      "FDA Advisory No.2026-1979 || Public Health Warning Against the Purchase and Use of the Unauthorized Toy and Childcare Article (TCCA) Product “CANDYTIDE MALTOSE SQUEEZE ICE DIAMOND SQUISHY”",
+      "India-US interim trade deal gives competitive edge to labour-intensive sectors despite tariff: Jitan Ram Manjhi",
+      "Care as a form of strength",
+      "LMP: Nayarit Jaguars Demand Sanctions Against Jalisco Charros Over Alleged PitchCom Fiasco"
+    ]
+  }
+]

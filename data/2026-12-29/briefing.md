@@ -1,0 +1,23 @@
+# Diamond news candidates | 2026-12-29
+
+Collection state: sources_responded. Lookback: 24 hours. Stories kept: 7.
+Headlines only. The email step verifies each story before using it.
+
+- **Gold, silver prices today, 28 Dec, Monday: Here’s how much 22k gold costs at Malabar Gold, Kalyan Jewellers, Tanishq** (Livemint)
+  https://news.google.com/rss/articles/CBMi8wFBVV95cUxQTHlrUEdVUXF2dHU2ZlhVZEtDSF9wRnRUckJoVUo5U2JWYUtqYS01UFcxaGxiTEl2V2Q3ZE1OMll1eFJLZHI5UHl0cVdMRko4VlVxdVRSRjhhZnhpd0daZkFxODVWZDhNZG82RmZBak5HVjJBSjdReW9SNVY1RElBNlVqeGw0ZzR3V2NGNllaMVI3djVZbEpwTy1HSG5MY3o0QlRja1VkekNVU3pCbk1sbXdldmR6dkZOcjNuOWRjN0xaalJqQXVzWWFzbXpSWmFwdlcwR0l3ZlI4NDRvd3RwTFl6UXhEcDIydGJBRWs2XzFkSXfSAfgBQVVfeXFMTnUxZVNMdW1rSVA5eE5RR01nMU9ZYUpoX2tqd1M1eVZwcFFDSko2bEM3ZTloYTFqZWVrYWo3UW9PbzNZbXJyakxOUXJMVm95Y0lHb2hmUWVNZjRFZTMxNjZyY3N0WW1tYXM2QVFZR3N1RkRybHhQNDFzNTYzaFh0TFBpeVJiMUJXR2dHQ0laMDd3N2NaMW8yTnpGamNPOFlPZnJlN2FfOTZFbVcwLUlnR3llenV1SWQwYzU2MWFVQ2NYaEZkRmJvUWhDVnp2Z0R4MDE5YjFvcWZmQ2ZLdnB0VFRYWkxlUTJIdFFSYmFBWHBMY3pPNXVKXzQ?oc=5
+- **Emmanuel Mwamba. . Lab-grown Diamonds
+
+There goes economies of Botswana, Sieera Leone and South Africa!
+
+The phenomenal speed and scale of production in China’s booming lab-diamond industry have been matched by plummeting wholesale prices – down by more than 90 per cent over seven years – which have turned a carat into a cheap commodity.** (Facebook)
+  https://news.google.com/rss/articles/CBMi4wFBVV95cUxNNDVtSGc1UHk2YVdIY2VrNzJqMW1nbjFqeFVfdmY5dnZhYnk5RTVVQy1SRzlJTmMyUU9FYUc4cXVYYW16U2NESkdrY0gza3hLb01qR2RsZ1NONWVIelItMm5ZcU1wdUY5dUs5eGNDRmRMR2ZtZDBnUm1zbG54Y3pTbG1FNWw1TGxzdWZ0MTI1ZVQyelJUVy01cFVfdXFMUGllNVNEb2Y3Sm41b0JlVlRFb3R1VGZja2FZaDNMUXFNR2dIbGE4TFJYZUFDUk5EX0xnaVRnV3E3WnpUS09Dd0JzNzlTOA?oc=5
+- **India-EU Trade Pact: GJEPC Targets US$ 5 Billion Jewellery Exports in 3 Years** (Indian Jeweller)
+  https://news.google.com/rss/articles/CBMi0AFBVV95cUxQN2E3dVZJcmpDNUJGSGwzMVZlQjJxb09BbTY1VW0tb3pqY0lxUVBGM1pEVlBOS0g0aXMxQmxWY2NJemZkbE0xNnRkVGRjUGZXQV96S2hGNjhMcWdHTHVkTXFCQkw0Y3FiYmpsTDA5QnI5VGlCVElYQlBkWEpQZnNFZ01SaGl0WlJKZl81LXVjU1BxczVLdzZsaVJQSlpXNUNabVg5ZTQ4RnlldlJBYzBKb2x2OU5JQ1JTdmpSalN0TFFmZ282UWRtOFROdFl1S1dt?oc=5
+- **SDB set to host India’s first rough diamond sale** (The Times of India)
+  https://news.google.com/rss/articles/CBMivAFBVV95cUxNSXlESWtnT2lpLTU4M0N6cUYzSXBLbTNJcmMwZDdhYXg4ZnNZZzBVM0d3SV9ET1ktN0w4cDdDbU1uR1pKV0EtMVBuSGZ1Rk1aNUhsMGNTSmRmdlNZT1lxOGtXMmhZYTJ1aGRtd0RjM0pHMmYxN1BCUDBQS1lrSGw5TVN3NTFZQlpwd2hqa05WSG1OSjJMSTlRZUNtQlh4SjlGTVJENGt0Y1JUVXFJMVo1ZkZWNTluMVZ1V3ZFetIBwgFBVV95cUxOcjB6aXNXdWNzRnhkT1NNazNUQVNUckRSbG1sNG9wY2JySkE0eGZpSEpzX29adGZBT2pwNUlLYUI1V19IS09paGh5dHNwUWdQQXBEV0FNR0hUZmhkVFFidVNzUUZ3M05xaHJicjhHWGo3WThmd3lKUEE5VnBNZDh1LTc1TFdwZGpvTGswRzVFd2JJbWREaWtSSXdrWmNwYno2V0YxNGJkVmkxV2N6QWNURGo5enJ3R2VqQ0ZpMk56ZkE5QQ?oc=5
+- **China's Lab-Grown Diamonds Undercut Natural Stones by 90%** (Seoul Economic Daily)
+  https://news.google.com/rss/articles/CBMingFBVV95cUxOUWwzenlWYkU5c1ppTDJaZTNRdXNCVGYyaTltOTM4TmMweEo4QVo3YkpxbHl5WGdUb25wc3lMdl8xX1BhR2QzT2VyV1d2TVktRWp2LTVvU3dSWmRpMno0UkdUZkUwN3hUR1ZHalVSQXdIeGhWSFFpbFBLS0FvM05BY281VTlPeDA3WkVLai1PZWgybnpZbFE3VDVJbFZKdw?oc=5
+- **Diamonds aren't forever: De Beers' fall from grace** (thenational.co.za)
+  https://news.google.com/rss/articles/CBMilgFBVV95cUxPcFYwTXpaWFZQVndmMGk2MmFUcURDWTI2M3pPV3ZOOXc4UFJwOVRKMFZ6R01vQ2NCZ3lwYWc0aXNpZXp6WDdZdVRuSzhYb3dWNVM1UU5CZDNBRVVLcHZUS3RPM2hNRHhTWUZmOURqX0lRU2RjdGhDT2Q2RFYwaGVHX2ExbXNmWGtvLVA2clphTmJjVHg1a1E?oc=5
+- **China’s Lab-Grown Diamond Surge Squeezes Natural Diamond Sellers Worldwide** (Hypefresh Magazine, Inc.)
+  https://news.google.com/rss/articles/CBMiogFBVV95cUxNclBxV0hac0c5WUl4YlNCSWdENkFKQXNibjc1OURjNFljT21SU2ZMSGlHWl9uemdmaTdIV0dBcGk4bkZkNU9TcXBWeHBwcmZEVnNmRXNXUGh0TU9fN0JjY1JLQlZXVEpWRE9JLUhTYlpaemVnTWVyMFhUTjBOMHlJWjd1Y21MSVhGLVFJTzA5OUVIRVhjTi1XcnMwd2F4V3c2RkE?oc=5
