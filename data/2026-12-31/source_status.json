@@ -1,0 +1,181 @@
+[
+  {
+    "source": "rapaport",
+    "status": "ok",
+    "provider": "google_news",
+    "feed_items": 10,
+    "in_window": 4,
+    "kept": 0,
+    "rejected_headlines": [
+      "The Best Feel-Good Diamond Stories of the Year",
+      "Who’s In and Who’s Out in the Diamond Industry?",
+      "Brilliant or a Bit Rough? Test Your Knowledge of 2026",
+      "The Year’s Strangest Industry News from Around the Web"
+    ]
+  },
+  {
+    "source": "jck",
+    "status": "ok",
+    "provider": "google_news",
+    "feed_items": 0,
+    "in_window": 0,
+    "kept": 0,
+    "rejected_headlines": []
+  },
+  {
+    "source": "national_jeweler",
+    "status": "ok",
+    "provider": "google_news",
+    "feed_items": 41,
+    "in_window": 3,
+    "kept": 0,
+    "rejected_headlines": [
+      "In Memoriam: Friends and Colleagues the Jewelry Industry Lost in 2026",
+      "Stuller Honors 6 S.E.R.V.E. Stars in 2026",
+      "Ocean-Inspired Jewelry Exhibition Coming to Bruce Museum"
+    ]
+  },
+  {
+    "source": "idex",
+    "status": "ok",
+    "provider": "google_news",
+    "feed_items": 7,
+    "in_window": 3,
+    "kept": 2,
+    "rejected_headlines": [
+      "Kering CEO Sparks Backlash Over \"Crazy\" Clients"
+    ]
+  },
+  {
+    "source": "jewellery_outlook",
+    "status": "ok",
+    "provider": "google_news",
+    "feed_items": 4,
+    "in_window": 0,
+    "kept": 0,
+    "rejected_headlines": []
+  },
+  {
+    "source": "usa",
+    "status": "ok",
+    "provider": "google_news",
+    "feed_items": 42,
+    "in_window": 11,
+    "kept": 0,
+    "rejected_headlines": [
+      "In Memoriam: Friends and Colleagues the Jewelry Industry Lost in 2026",
+      "SIG Valuation: Is Signet Jewelers Fairly Valued?",
+      "Charles & Colvard",
+      "The Diamond Collective: Many hands make light work",
+      "Signet Jewelers (NYSE:SIG) Given a $130.00 Price Target at UBS Group",
+      "Banjara Trail Opens First Flagship Store in Sultanpur, Delhi",
+      "Jennifer Lopez's Christmas Haul Includes Spiritual Enlightenment and Very NSFW Socks",
+      "Sharif Fine Jewelers Plans a Bigger Folsom Store",
+      "With Clarity Announces New Year's Sale with 25% Off Select Jewelry",
+      "Gold rate today (December 30, 2026): Check 24k, 22k, 20k and 18k gold jewellery prices from IBJA, Malabar",
+      "Engagement Rings in Houston for Valentine's Day: Compare"
+    ]
+  },
+  {
+    "source": "belgium",
+    "status": "ok",
+    "provider": "google_news",
+    "feed_items": 5,
+    "in_window": 2,
+    "kept": 1,
+    "rejected_headlines": [
+      "US Jewelry Spending Rises as Unit Sales Fall"
+    ]
+  },
+  {
+    "source": "india",
+    "status": "ok",
+    "provider": "google_news",
+    "feed_items": 22,
+    "in_window": 8,
+    "kept": 2,
+    "rejected_headlines": [
+      "US Jewelry Spending Rises as Unit Sales Fall",
+      "Jewel Tone: Christie's Max Fawcett on what makes a diamond priceless and a jewel truly special",
+      "CT Round-Up: 5 Most-Watched Curly Tales India Videos That Our Fans Loved In 2026",
+      "Malabar Gold & Diamonds launches sixteenth edition of its flagship ‘Brides of India’ campaign",
+      "Aurya Diamonds appoints Olympic medallist shooter Manu Bhaker as its brand ambassador"
+    ]
+  },
+  {
+    "source": "dubai",
+    "status": "ok",
+    "provider": "google_news",
+    "feed_items": 27,
+    "in_window": 9,
+    "kept": 2,
+    "rejected_headlines": [
+      "Year-in-Review: Kip Keino Classic: From continental meet to Diamond League ambition",
+      "Dubai Gold Souk: How Gold Is Priced, Haggling and the Deira Souks Walk",
+      "Rolex Daytona ‘Giraffe’ To Jacob & Co: The Watches Worn By Lamine Yamal And Ronaldo",
+      "Brigid Kosgei, Alphonce Simbu lead star-studded Dubai Half Marathon field",
+      "Beatrice Chepkoech leads star cast for Spain's Noche de San Antón 10K",
+      "Georgina Rodriguez Matches Gucci Leather Micro Miniskirt With Unzipped Jacket"
+    ]
+  },
+  {
+    "source": "israel",
+    "status": "ok",
+    "provider": "google_news",
+    "feed_items": 14,
+    "in_window": 4,
+    "kept": 1,
+    "rejected_headlines": [
+      "Intel is developing an AI accelerator in Israel as the industry shifts to AI agents",
+      "Cyberattack on Israeli accounting software cripples businesses as tax year draws to a close",
+      "EAM Jaishankar likely to visit Jordan, Palestine, Israel in January 2027: Sources"
+    ]
+  },
+  {
+    "source": "prices",
+    "status": "ok",
+    "provider": "google_news",
+    "feed_items": 7,
+    "in_window": 2,
+    "kept": 0,
+    "rejected_headlines": [
+      "US Jewelry Spending Rises as Unit Sales Fall"
+    ]
+  },
+  {
+    "source": "supply",
+    "status": "ok",
+    "provider": "google_news",
+    "feed_items": 14,
+    "in_window": 4,
+    "kept": 0,
+    "rejected_headlines": [
+      "Letšeng gets 10-year lease renewal as govt cuts royalties"
+    ]
+  },
+  {
+    "source": "demand",
+    "status": "ok",
+    "provider": "google_news",
+    "feed_items": 31,
+    "in_window": 4,
+    "kept": 2,
+    "rejected_headlines": [
+      "US Jewelry Spending Rises as Unit Sales Fall",
+      "The Diamond Collective: Many hands make light work"
+    ]
+  },
+  {
+    "source": "policy",
+    "status": "ok",
+    "provider": "google_news",
+    "feed_items": 10,
+    "in_window": 3,
+    "kept": 0,
+    "rejected_headlines": [
+      "Sherritt chief hopes US will lift sanctions on Cuba mine soon, shares soar",
+      "Zelenskyy calls for more air defence, tougher sanctions after massive Russian attack on Ukraine",
+      "Aurya Diamonds appoints Olympic medallist shooter Manu Bhaker as its brand ambassador"
+    ]
+  }
+]
